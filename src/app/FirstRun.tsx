@@ -7,6 +7,8 @@ import { go, useStore } from './store';
 import { startLookAround } from './actions';
 import { BringProgress } from '../ui/MoveProgress';
 import { CastFace } from '../ui/Cast';
+import { PeepImg } from '../ui/Peep';
+import { rivals } from '../data/content';
 import { Confetti } from '../ui/Confetti';
 
 const DAYS = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'];
@@ -21,13 +23,15 @@ const SUBJECT_CARDS = [
 function StepHead({ step, onBack, tone }: { step: number; onBack: () => void; tone: string }) {
   return (
     <div class={`fr-head ${tone}`}>
+      <svg class="fr-wave" viewBox="0 0 400 120" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M0 0H400V78C340 112 270 64 200 86C130 108 60 118 0 92Z" />
+      </svg>
       <button class="fr-back" onClick={onBack} aria-label="Back">
         <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /></svg>
       </button>
       <div class="fr-progress" aria-label={`Step ${step} of 3`}>
-        {[1, 2, 3].map((i) => <i key={i} class={i < step ? 'done' : i === step ? 'on' : ''} />)}
+        {[1, 2, 3].map((i) => <i key={i} class={i < step ? 'done' : i === step ? 'on' : ''}>{i < step ? '\u2713' : i}</i>)}
       </div>
-      <span class="fr-count">{step}/3</span>
     </div>
   );
 }
@@ -58,13 +62,17 @@ export function FirstRun() {
         {step === 0 && (
           <>
             <div class="fr-hero">
-              <div class="fr-fan" aria-hidden="true">
+              <svg class="fr-blob" viewBox="0 0 400 300" preserveAspectRatio="none" aria-hidden="true">
+                <path d="M0 0H400V232C352 284 284 250 214 268C140 287 72 300 0 262Z" />
+              </svg>
+              <div class="fr-orbit" aria-hidden="true">
                 {SUBJECT_CARDS.map((c, i) => (
-                  <div key={c.cls} class={`fr-card ${c.cls}`} style={{ '--tilt': `${c.tilt}deg`, '--i': i } as unknown as string}>
-                    <span>{c.name}</span>
-                  </div>
+                  <span key={c.cls} class={`fr-sticker ${c.cls}`} style={{ '--i': i, '--tilt': `${c.tilt}deg` } as unknown as string}>{c.name}</span>
                 ))}
                 <div class="fr-face"><CastFace id="bisi" /></div>
+                {rivals.slice(0, 3).map((r, i) => (
+                  <span key={r.id} class="fr-peek" style={{ '--i': i } as unknown as string}><PeepImg look={r.look} alt="" class="face small" /></span>
+                ))}
               </div>
               <div class="fr-brand">Re:Fun</div>
             </div>
@@ -73,9 +81,14 @@ export function FirstRun() {
             <button class="btn main fr-go" onClick={() => setStep(1)}>Let's set it up</button>
             <p class="fr-small">Three quick questions. Under a minute.</p>
             <div class="fr-bring">
-              <b>Used Re:Fun before?</b>
-              <p class="small" style={{ margin: '2px 0 8px' }}>On another phone, or at another web address. Bring your progress across with a backup file or a transfer code.</p>
-              {bring ? <BringProgress /> : <button class="btn wide" onClick={() => setBring(true)}>Bring my progress</button>}
+              {bring ? (
+                <>
+                  <p class="small" style={{ margin: '0 0 8px' }}>Bring your progress from another phone or web address, with a backup file or a transfer code.</p>
+                  <BringProgress />
+                </>
+              ) : (
+                <button class="fr-pill" onClick={() => setBring(true)}>Used Re:Fun before? <b>Bring my progress</b></button>
+              )}
             </div>
           </>
         )}
@@ -85,9 +98,8 @@ export function FirstRun() {
             <StepHead step={1} onBack={() => setStep(0)} tone="tone-english" />
             <h1 class="fr-title">When is your exam?</h1>
             <p>Plan for 15 March, the earliest day. Change it when your slip arrives.</p>
-            <div class="fr-count-card paperstack" aria-live="polite">
-              <span class="kicker">Days to go</span>
-              <div class="fr-bignum" key={left}>{examDay ? left : '?'}</div>
+            <div class="fr-count-card" aria-live="polite">
+              <div class="fr-bubble"><div class="fr-bignum" key={left}>{examDay ? left : '?'}</div><span class="kicker">days to go</span></div>
               <span class="fr-under">{examDay ? `About ${weeks} week${weeks === 1 ? '' : 's'}. Plenty, if you start today.` : 'Pick a date below.'}</span>
             </div>
             <label class="field"><span>Exam date</span>
@@ -117,10 +129,7 @@ export function FirstRun() {
                 );
               })}
             </div>
-            <div class="fr-stat paperstack">
-              <div><b class="fr-statnum">{days.length}</b><span>days a week</span></div>
-              <div><b class="fr-statnum">{days.length ? sessions : 0}</b><span>sessions before the exam</span></div>
-            </div>
+            <p class="fr-stat"><b class="fr-statnum" key={days.length}>{days.length}</b> days a week, about <b class="fr-statnum" key={`s${sessions}`}>{days.length ? sessions : 0}</b> sessions before the exam.</p>
             <button class="btn main fr-go" disabled={!days.length} onClick={() => setStep(3)}>Next</button>
           </>
         )}
@@ -147,11 +156,12 @@ export function FirstRun() {
         {step === 4 && (
           <>
             <div class="fr-hero small">
-              <div class="fr-fan open" aria-hidden="true">
+              <svg class="fr-blob" viewBox="0 0 400 300" preserveAspectRatio="none" aria-hidden="true">
+                <path d="M0 0H400V222C340 276 270 238 200 258C130 278 60 290 0 250Z" />
+              </svg>
+              <div class="fr-five" aria-hidden="true">
                 {SUBJECT_CARDS.map((c, i) => (
-                  <div key={c.cls} class={`fr-card ${c.cls}`} style={{ '--tilt': `${(i - 1.5) * 12}deg`, '--i': i } as unknown as string}>
-                    <span>5</span>
-                  </div>
+                  <span key={c.cls} class={`fr-ball ${c.cls}`} style={{ '--i': i } as unknown as string}>5<small>{c.name.replace('Use of ', '')}</small></span>
                 ))}
               </div>
             </div>

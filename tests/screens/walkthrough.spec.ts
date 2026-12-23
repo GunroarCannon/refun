@@ -24,8 +24,23 @@ async function startToday(page: Page, shotName?: string) {
   await expect(page.locator('.stem')).toBeVisible();
 }
 
+/** Closes the encouragement panel if it shows before the next question, with a screenshot the first time each kind shows. */
+const cheerShots = new Set<string>();
+async function passCheer(page: Page) {
+  const go = page.getByRole('button', { name: 'Keep going' });
+  // The last answer's explanation leaves first, so the old question is not mistaken for the next one.
+  await page.locator('.split').waitFor({ state: 'detached', timeout: 5000 }).catch(() => {});
+  await Promise.race([go.waitFor(), page.locator('.stem').waitFor()]);
+  if (await go.isVisible()) {
+    const kind = (await page.locator('.cheer').getAttribute('class'))?.includes('sixty') ? 'sixty' : 'quarter';
+    if (!cheerShots.has(kind)) { cheerShots.add(kind); await page.waitForTimeout(1300); await shot(page, kind === 'quarter' ? '49-cheer-quarter' : '50-cheer-sixty'); }
+    await go.click();
+  }
+}
+
 /** Answers whatever question is showing: the first option, then Sure if asked, then Next. */
 async function answerOne(page: Page, pick = 0) {
+  await passCheer(page);
   const show = page.getByRole('button', { name: 'Show options' });
   if (await show.isVisible()) await show.click();
   await page.locator('.opt').nth(pick).click();

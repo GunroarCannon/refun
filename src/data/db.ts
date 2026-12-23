@@ -19,6 +19,8 @@ export interface SavedSession {
   status: 'running' | 'done';
   startedAt: number;
   updatedAt: number;
+  /** Encouragement panels already shown in this session (owner, round 4). */
+  cheers?: ('quarter' | 'sixty')[];
 }
 
 export interface Report {

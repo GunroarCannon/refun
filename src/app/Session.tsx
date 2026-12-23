@@ -11,10 +11,12 @@ import { questionById, topicByCode, topics } from '../data/content';
 import type { SavedSession } from '../data/db';
 import { addReport, getKV, getSession, newId, saveSession, setKV } from '../data/repo';
 import { Ritual } from '../ui/Ritual';
+import { Cheer, cheerAt } from '../ui/Cheer';
 import { CastSays, line } from '../ui/Cast';
 import { Confetti } from '../ui/Confetti';
 import { IconClose } from '../ui/icons';
 import { QuestionView } from '../ui/QuestionView';
+import { CountUp } from '../ui/CountUp';
 import { sound } from '../ui/sound';
 import { makeAttempt, startSession } from './actions';
 import { go, now, useStore } from './store';
@@ -80,6 +82,18 @@ export function Session({ id }: { id: string }) {
   }
 
   const total = s.items.length;
+  const cheer = cheerAt(s.position, total, s.cheers ?? []);
+  if (cheer) {
+    return (
+      <main class="screen bare" style={{ ['--loud' as string]: `var(--${q.subject})` }}>
+        <Cheer kind={cheer} seed={s.id} position={s.position} total={total} onDone={async () => {
+          const updated = { ...s, cheers: [...(s.cheers ?? []), cheer, ...(cheer === 'sixty' ? ['quarter' as const] : [])] };
+          await saveSession(updated);
+          setS(updated);
+        }} />
+      </main>
+    );
+  }
   return (
     <main class="screen bare" data-quiet style={{ ['--loud' as string]: `var(--${q.subject})` }}>
       <div class="qtop">
@@ -136,7 +150,7 @@ function SessionEnd({ s, before, earlier }: { s: SavedSession; before: Map<strin
       {newlySolid.length > 0 && <Confetti />}
       <h1>Done</h1>
       {newlySolid.map((t) => <p key={t} class="title" style={{ fontSize: '1.4rem' }}>{line('solid', `${s.id}|${t}`, { topic: t })}</p>)}
-      <p>{sum.answered} answered.{sum.regained > 0 ? ` ${sum.regained === 1 ? 'One' : sum.regained} you missed before, right today.` : ''}</p>
+      <p><b class="donecount"><CountUp to={sum.answered} /></b> answered.{sum.regained > 0 ? ` ${sum.regained === 1 ? 'One' : sum.regained} you missed before, right today.` : ''}</p>
       {sum.comingBack.length > 0 && (
         <p class="quiet">Coming back: {sum.comingBack.map(([d, n]) => `${n} ${prettyDay(d, store.today)}`).join(', ')}.</p>
       )}

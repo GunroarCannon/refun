@@ -1,4 +1,5 @@
 // Today: one suggested session, ready to start (docs/03, docs/04 Home).
+import { CountUp } from '../ui/CountUp';
 import { useEffect, useState } from 'preact/hooks';
 import { addDays, daysBetween, mondayOf, prettyDay } from '../core/dates';
 import { dueReviews } from '../core/ladder';
@@ -60,7 +61,7 @@ export function Home() {
       <main class="screen">
         <div class="spread">
           <div>
-            <div class="big-number">{left > 0 ? left : 0}</div>
+            <div class="big-number"><CountUp to={left > 0 ? left : 0} /></div>
             <div class="kicker">{left === 1 ? 'DAY TO THE EXAM' : 'DAYS TO THE EXAM'}</div>
           </div>
           <div class="row">

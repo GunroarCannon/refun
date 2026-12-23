@@ -335,6 +335,27 @@
       "{name} spent this morning on {topic}.",
       "{name} says {topic} is easy now. We will see.",
       "{name} did two sessions on {topic} today."
+    ],
+    "quarterWay": [
+      "A quarter done already. The hardest part was starting, and that is behind you.",
+      "Look at that, one quarter gone. Keep the same pace.",
+      "Quarter of the way. Your brain is warmed up now, so the next ones come easier.",
+      "Nice start. One quarter in, three to go.",
+      "That is a quarter. Breathe out, then carry on."
+    ],
+    "sixtyWay": [
+      "Past halfway. Sixty per cent done, and the end is in sight.",
+      "More than half behind you. Finish strong.",
+      "Sixty per cent. This is the part where most people stop. You are not most people.",
+      "Over the hump. A few more and you are done for today.",
+      "Look how far you came. Keep going, nearly there."
+    ],
+    "rivalCheer": [
+      "{name}: Oya, keep going!",
+      "{name}: Don't slow down now.",
+      "{name}: I see you!",
+      "{name}: Nice one. My turn next.",
+      "{name}: Steady, steady."
     ]
   },
   "rivals": [
