@@ -5,7 +5,8 @@ test('a broken app file shows the "could not start" help, not a blank page', asy
   await page.route(/\/assets\/index-[^/]*\.js$/, (r) => r.fulfill({ contentType: 'text/javascript', body: 'export const x = }{;' }));
   await page.goto('./');
   await expect(page.getByRole('heading', { name: 'Re:Fun could not start' })).toBeVisible();
-  await expect(page.getByText('Your progress is safe.')).toBeVisible();
+  await expect(page.getByText('Your progress is safe.')).toBeInViewport();
+  await expect(page.getByRole('button', { name: 'Load a fresh copy' })).toBeInViewport();
   await page.screenshot({ path: 'screenshots/56-could-not-start.png' });
 });
 

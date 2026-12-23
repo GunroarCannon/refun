@@ -33,6 +33,7 @@
           var app = document.getElementById('app');
           if (app && app.children.length) return;
           shown = true;
+          if (app) app.style.display = 'none';
           document.getElementById('boot-fail').hidden = false;
           var v = navigator.userAgent.match(/OS (\d+)_(\d+)/);
           document.getElementById('boot-why').textContent = (why || 'It did not start in time.') + (v ? ' iOS ' + v[1] + '.' + v[2] + '.' : '');
