@@ -62,7 +62,9 @@ C. KINDNESS RULES
 -------------------------------------------------------------------------------
 C1. No streak that can be lost. No guilt messages. No sad mascot.
     Count days studied, never days missed.
-C2. No leaderboard, no hearts or lives, no paying or waiting to continue.
+C2. No leaderboard of real people, no hearts or lives, no paying or waiting to
+    continue. Made-up rivals who get smarter over time are allowed (the owner
+    asked for them, docs/00 decision 29). They never mock her or take anything.
 C3. The jokes are about the characters, the topic or the exam. Never about
     her, her score, or being slow.
 C4. Never promise a score or show a fake "predicted JAMB score". Show what is

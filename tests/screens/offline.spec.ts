@@ -2,8 +2,7 @@
 // the phone test (installed, airplane mode, fully closed) still has to be done by hand (docs/07).
 import { expect, test } from '@playwright/test';
 
-test('opens with no internet after the first load', async ({ page, context, browserName }) => {
-  test.skip(browserName === 'webkit' && !!process.env.CI && !process.env.SW_IN_WEBKIT, 'Playwright WebKit on Linux may not run service workers; set SW_IN_WEBKIT=1 to try');
+test('opens with no internet after the first load, including the lab and the drawings', async ({ page, context }) => {
   await page.addInitScript(() => Object.defineProperty(navigator, 'standalone', { get: () => true }));
   await page.goto('./');
   await page.evaluate(async () => { await navigator.serviceWorker.ready; });
@@ -15,4 +14,14 @@ test('opens with no internet after the first load', async ({ page, context, brow
   await expect(page.getByRole('heading', { name: 'When is your exam?' })).toBeVisible();
   await page.goto('./#/hall');
   await expect(page.getByRole('heading', { name: 'When is your exam?' })).toBeVisible();
+  // Every file the app needs is in the offline cache, the drawing code included.
+  const missing = await page.evaluate(async () => {
+    const urls = [...document.querySelectorAll('script[src], link[rel=stylesheet]')].map((e) => (e as HTMLScriptElement).src || (e as HTMLLinkElement).href);
+    const out: string[] = [];
+    for (const u of urls) if (!(await caches.match(u))) out.push(u);
+    const keys = (await Promise.all((await caches.keys()).map(async (k) => (await (await caches.open(k)).keys()).map((r) => r.url)))).flat();
+    if (!keys.some((k) => /\/assets\/lib-[^/]+\.js$/.test(k))) out.push('the Open Peeps drawing code');
+    return out;
+  });
+  expect(missing).toEqual([]);
 });

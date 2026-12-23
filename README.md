@@ -13,12 +13,14 @@ A plan for an iPhone study app for JAMB (UTME) 2027: Use of English, Biology, Ch
 
 ## Put it on an iPhone
 
-1. Open **https://gunroarcannon.github.io/refun/** in **Safari** (not Chrome), with data on.
+1. Open the Vercel address (such as **https://refun.vercel.app**, whatever Vercel gave the project) in **Safari** (not Chrome), with data on.
 2. Tap **Share** (the square with an arrow, at the bottom of the screen).
 3. Scroll down, tap **Add to Home Screen**, then **Add**.
 4. Close Safari and open **Re:Fun** from the Home Screen. Study only from the icon: progress made in the Safari tab does not carry over.
 
-The address only works once GitHub Pages is turned on (Settings, Pages, Source: GitHub Actions) and the code is on `main`. Do not change the address or the repository name later: her progress is tied to it.
+Hosting: import this repository into Vercel (Add New, Project, pick `refun`). Framework preset Vite, build command `npm run build`, output directory `dist`, install command `npm ci`. `vercel.json` already says all of this. Every push to `main` then updates the site.
+
+Do not change the address later: her progress is tied to it. If you ever also use GitHub Pages, that is a different address with its own, separate progress.
 
 ## What is in here
 

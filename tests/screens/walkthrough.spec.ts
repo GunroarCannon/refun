@@ -40,7 +40,8 @@ async function firstRun(page: Page, answerAll = true) {
 
 test('not installed: the picture guide, and studying is blocked', async ({ page }) => {
   await page.goto('./');
-  await expect(page.getByRole('heading', { name: 'Put it on your Home Screen first' })).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'Put Re:Fun on your Home Screen' })).toBeVisible();
+  await page.waitForTimeout(700);
   await shot(page, '01-install-guide');
 });
 
@@ -51,6 +52,7 @@ test('from the link to the first question, then every main screen', async ({ pag
   await page.getByRole('button', { name: 'Next' }).click();
   await page.getByRole('button', { name: 'Next' }).click();
   await page.getByRole('button', { name: 'I eat' }).click();
+  await page.waitForTimeout(500);
   await shot(page, '03-first-run-cue');
   await page.getByRole('button', { name: 'Next' }).click();
   await page.getByRole('button', { name: 'Start the look around' }).click();
@@ -93,6 +95,7 @@ test('from the link to the first question, then every main screen', async ({ pag
   await page.goto('./#/topic/P3');
   await shot(page, '11-topic-page');
   await page.goto('./#/play');
+  await page.waitForTimeout(700);
   await shot(page, '12-play');
   await page.goto('./#/settings');
   await shot(page, '13-settings');
@@ -147,10 +150,33 @@ test('games open and end with the why', async ({ page }) => {
   await page.getByRole('button', { name: 'Untimed' }).click();
   await shot(page, '22-which-formula');
   await page.goto('./#/play/village-people');
+  await page.waitForTimeout(600);
   await shot(page, '23-village-people');
   await page.getByRole('button', { name: 'Collect them' }).click();
   await answerOne(page, 0);
   await page.locator('.btn.main').click();
+});
+
+test('rivals and the lab', async ({ page }) => {
+  await installed(page);
+  await firstRun(page);
+  await page.getByRole('button', { name: 'Skip for now' }).click();
+  await page.goto('./#/play/duel');
+  await page.waitForTimeout(600);
+  await shot(page, '25-rivals');
+  await page.locator('.rivalcard').first().click();
+  await answerOne(page, 0);
+  await shot(page, '26-duel');
+  for (const [id, n] of [['projectile', '27'], ['gas', '28'], ['waves', '29'], ['circuit', '30'], ['pendulum', '31'], ['lens', '32'], ['half-life', '33'], ['ph', '34']]) {
+    await page.goto(`./#/play/lab/${id}`);
+    await page.locator('.opt').first().click();
+    await expect(page.locator('.simframe')).toBeVisible();
+    await page.waitForTimeout(900);
+    await shot(page, `${n}-lab-${id}`);
+  }
+  await page.goto('./#/today');
+  await page.waitForTimeout(900);
+  await shot(page, '35-today-with-rivals');
 });
 
 test('larger text and dark mode still fit', async ({ page }) => {

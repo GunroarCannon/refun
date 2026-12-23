@@ -41,6 +41,12 @@ Each is the simplest option that keeps the rules. Change any of them here.
 | 26 | The Hall has a "practice run" of 20 practice questions in 15 minutes, labelled as not a mock | She can learn the keys before Mock 1 exists (rule B8). No mock question is used |
 | 27 | The 40 samples moved to `content/practice/`, one file per topic, with their ids unchanged | docs/08's folder layout |
 
+| 28 | Hosted on Vercel, from `main`, at the site root. The GitHub Pages copy only runs by hand | The owner asked for Vercel. Pick one address for her and never change it, because progress is tied to the address |
+| 29 | Rivals: three made-up students (in `content/cast.json`) who get a little smarter every week, with a Duel game | The owner asked for them. Principle: a reason to keep going (rule B, spacing works only if she comes back). Cost: one screen and a game. We will know it helped if days studied per week rise. Rule C2 updated |
+| 30 | The Lab: eight simulations (projectiles, gas laws, waves, cell and lamp, pendulum, converging lens, half-life, pH), predict first, then slide | The owner asked for simulations now. Slider Lab was planned for later. All drawn in SVG here, so they work offline and add no download |
+| 31 | Sounds are made on the phone with Web Audio, and oral English questions can be heard with the phone's own voice after answering | No audio files to download. The phone's voice is only a helper: the answer comes from checked content |
+| 32 | Her Peep offers 35 head styles, not all 48 | Hats, grey styles and the one-sided ones looked odd at phone size |
+
 ## Questions only you can answer
 
 Work can start without these. The "until then" column is what the plan assumes.
