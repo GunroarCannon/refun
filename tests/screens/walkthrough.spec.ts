@@ -55,6 +55,7 @@ test('a backup moves to a fresh copy with a transfer code', async ({ page, brows
   await firstRun(page);
   await page.getByRole('button', { name: 'Skip for now' }).click();
   await page.goto('./#/details');
+  await expect(page.locator('pre')).toContainText('Answers saved');
   const saved = (await page.locator('pre').textContent())!.match(/Answers saved: (\d+)/)![1];
   // Make the code the way the app does, through the page.
   await page.goto('./#/settings');
