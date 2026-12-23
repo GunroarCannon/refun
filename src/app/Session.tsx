@@ -86,6 +86,10 @@ export function Session({ id }: { id: string }) {
   if (cheer) {
     return (
       <main class="screen bare" style={{ ['--loud' as string]: `var(--${q.subject})` }}>
+        <div class="qtop">
+          <button class="quit" aria-label="Stop for now" onClick={() => go('today')}><IconClose /></button>
+          <div class="progress" role="progressbar" aria-valuemin={0} aria-valuemax={total} aria-valuenow={s.position}><i style={{ width: `${(s.position / total) * 100}%` }} /></div>
+        </div>
         <Cheer kind={cheer} seed={s.id} position={s.position} total={total} onDone={async () => {
           const updated = { ...s, cheers: [...(s.cheers ?? []), cheer, ...(cheer === 'sixty' ? ['quarter' as const] : [])] };
           await saveSession(updated);

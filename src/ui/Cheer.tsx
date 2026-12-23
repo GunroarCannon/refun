@@ -1,5 +1,5 @@
-// The encouragement panel: shown between questions at a quarter and at 60% of a session (owner, round 4).
-// Bisi and the rivals cheer. One tap anywhere closes it. Never inside a timed mock, which stays like the real exam.
+// The encouragement step: at a quarter and at 60% of a session it takes the place of the next question, as a
+// card in the flow, not a popup (owner, round 5). Bisi and a rival cheer. Never inside a timed mock.
 import { useEffect } from 'preact/hooks';
 import { pick } from '../core/random';
 import { rivals } from '../data/content';
@@ -29,9 +29,9 @@ export function Cheer({ kind, seed, position, total, onDone }: { kind: CheerKind
   const r = 46;
   const circ = 2 * Math.PI * r;
   return (
-    <div class={`cheer cheer-${kind}`} role="dialog" aria-label={kind === 'quarter' ? 'A quarter done' : '60 per cent done'} onClick={onDone}>
+    <section class={`cheer cheer-${kind}`} aria-label={kind === 'quarter' ? 'A quarter done' : '60 per cent done'}>
       <div class="cheer-burst" aria-hidden="true">{Array.from({ length: 12 }, (_, i) => <i key={i} style={{ '--a': `${i * 30}deg`, '--d': `${(i % 4) * 60}ms` } as unknown as string} />)}</div>
-      <div class="cheer-card" onClick={(e) => e.stopPropagation()}>
+      <div class="cheer-card">
         <div class="cheer-ring" aria-hidden="true">
           <svg viewBox="0 0 110 110" width="132" height="132">
             <circle cx="55" cy="55" r={r} fill="none" stroke="currentColor" stroke-opacity="0.15" stroke-width="12" />
@@ -51,8 +51,10 @@ export function Cheer({ kind, seed, position, total, onDone }: { kind: CheerKind
             <span class="bubble small-bubble">{line('rivalCheer', `${seed}|${kind}|r`, { name: rival.name })}</span>
           </div>
         )}
-        <button class="btn main cheer-go" onClick={onDone} autoFocus>Keep going</button>
       </div>
-    </div>
+      <div class="nextbar">
+        <button class="btn main wide cheer-go" onClick={onDone} autoFocus>Next question</button>
+      </div>
+    </section>
   );
 }

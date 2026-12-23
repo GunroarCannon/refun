@@ -3,6 +3,7 @@
 import { caseFiles, formulaQuestions, putInOrder, rivals, stressWords, twoDoors } from '../data/content';
 import { SIMS } from '../game/lab';
 import { PeepImg } from '../ui/Peep';
+import { Kiki } from '../game/Teach';
 import { Tabs } from '../ui/Tabs';
 
 const GAMES = [
@@ -37,6 +38,12 @@ export function Play() {
         <a class="card tapcard rivalcard" href="#/play/duel" style={{ textDecoration: 'none' }}>
           <span class="row" style={{ gap: '0' }}>{rivals.map((r, i) => <span key={r.id} style={{ marginLeft: i ? '-14px' : 0 }}><PeepImg look={r.look} alt={r.name} class="face small" /></span>)}</span>
           <span class="rival-text"><b>Duel a rival</b><span class="small quiet" style={{ display: 'block' }}>Ten questions each. They get smarter every week.</span></span>
+        </a>
+
+        <h2>Teach</h2>
+        <a class="card tapcard teachcard" href="#/play/teach" style={{ textDecoration: 'none' }}>
+          <span class="teachcard-face" aria-hidden="true"><Kiki mood="idle" size={64} /></span>
+          <span class="rival-text"><b>Teach Kiki</b><span class="small quiet" style={{ display: 'block' }}>Kiki knows nothing. Explain a topic by talking or typing, then Kiki sits a quiz on your words. Its score is your score.</span></span>
         </a>
 
         <h2>Lab</h2>

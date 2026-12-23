@@ -27,7 +27,7 @@ async function startToday(page: Page, shotName?: string) {
 /** Closes the encouragement panel if it shows before the next question, with a screenshot the first time each kind shows. */
 const cheerShots = new Set<string>();
 async function passCheer(page: Page) {
-  const go = page.getByRole('button', { name: 'Keep going' });
+  const go = page.getByRole('button', { name: 'Next question' });
   // The last answer's explanation leaves first, so the old question is not mistaken for the next one.
   await page.locator('.split').waitFor({ state: 'detached', timeout: 5000 }).catch(() => {});
   await Promise.race([go.waitFor(), page.locator('.stem').waitFor()]);

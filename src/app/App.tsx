@@ -7,6 +7,7 @@ import { TwoDoors } from '../game/TwoDoors';
 import { VillagePeople } from '../game/VillagePeople';
 import { WhichFormula } from '../game/WhichFormula';
 import { Duel } from '../game/Duel';
+import { Teach } from '../game/Teach';
 import { SIMS } from '../game/lab';
 import { setSound } from '../ui/sound';
 import { FirstRun } from './FirstRun';
@@ -54,6 +55,7 @@ export function App() {
         case 'stress-test': return <StressTest />;
         case 'case-file': return <CaseFile />;
         case 'duel': return <Duel />;
+        case 'teach': return <Teach />;
         case 'lab': { const sim = SIMS.find((x) => x.meta.id === route[2]); return sim ? <sim.View /> : <Play />; }
         default: return <Play />;
       }

@@ -54,6 +54,12 @@ const PARTS: Part[] = [
     source: 'Gollwitzer and Sheeran, 2006',
   },
   {
+    title: 'Teach Kiki',
+    what: 'You explain a topic to a made-up student who knows nothing. Kiki answers a quiz using only the words you gave it, so its score shows what your explanation covered and what it left out.',
+    why: 'This is called the protégé effect: people learn more when they study in order to teach, and more again when they actually explain without notes. Much of the gain seems to come from having to pull the ideas out of memory and put them in your own words, which is retrieval practice in another form. Students who taught a computer character also tried harder for it than for themselves. Kiki is not clever on purpose: it only matches your words, so a vague or wrong explanation shows up straight away.',
+    source: 'Nestojko and others, 2014; Fiorella and Mayer, 2013; Koh, Lee and Lim, 2018; Chase and others, 2009',
+  },
+  {
     title: 'Rivals, games and the cast',
     what: 'Made-up rivals who get smarter each week, games that use the same questions, and characters who stand for common mistakes.',
     why: 'Games give a modest lift to learning and motivation. Leaderboards against real people can backfire, so your rivals are made up and never mock you. Each character is a real mistake, so the joke carries the lesson.',

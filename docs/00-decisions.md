@@ -56,6 +56,8 @@ Each is the simplest option that keeps the rules. Change any of them here.
 | 40 | The backup file is version 2: raw lists plus a documented, read-only `derived` section, time per answer, and a CSV of answers (docs/export-format.md) | The owner asked for an export a developer can use |
 | 41 | Sessions of 8 or more questions show an encouragement panel at 25% and 60%, between questions. Not in timed mocks, which stay like the real exam | The owner asked for it |
 | 42 | Audio and speech wake on the first touch; Hear the words prefers a voice stored on the phone and says plainly when there is none | Sounds started late on the owner's Android phone |
+| 43 | The 25% and 60% cheers are a step in the question flow, with the progress bar and a Next question button, not a popup | The owner asked for it |
+| 44 | Teach Kiki: she explains a topic by talking or typing, and a made-up student answers a 5-question quiz by matching her words only (src/core/teach.ts). No language model, so it is free, offline and the same every time. Its score is her score; it does not count as her own answers. Talking uses the browser's speech typing, which usually needs internet, so typing is always offered | The owner asked for a learning-by-teaching mode without LLM usage |
 
 ## Questions only you can answer
 
