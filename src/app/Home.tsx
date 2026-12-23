@@ -1,0 +1,116 @@
+// Today: one suggested session, ready to start (docs/03, docs/04 Home).
+import { useEffect, useState } from 'preact/hooks';
+import { addDays, daysBetween, mondayOf, prettyDay } from '../core/dates';
+import { dueReviews } from '../core/ladder';
+import { suggestTopic } from '../core/plan';
+import { topicStatus } from '../core/status';
+import { SUBJECT_NAMES } from '../core/types';
+import { practice, readyCount, skillWeight, topicByCode, topics } from '../data/content';
+import type { SavedSession } from '../data/db';
+import { getKV, runningSession, setKV } from '../data/repo';
+import { CastSays, line } from '../ui/Cast';
+import { IconSettings } from '../ui/icons';
+import { PeepImg, lookFromPeep } from '../ui/Peep';
+import { Tabs } from '../ui/Tabs';
+import { startSession } from './actions';
+import { go, now, useStore } from './store';
+
+const WEEK = ['M', 'T', 'W', 'T', 'F', 'S', 'S'];
+
+export function Home() {
+  const store = useStore();
+  const { settings, attempts, today, states } = store;
+  const [running, setRunning] = useState<SavedSession | undefined>();
+  const [sleepShown, setSleepShown] = useState<string>('');
+  useEffect(() => { runningSession().then(setRunning); getKV('sleepNudge', '').then(setSleepShown); }, []);
+
+  const left = daysBetween(today, settings.examDay);
+  const studied = new Set(attempts.map((a) => a.day));
+  const monday = mondayOf(today);
+  const lastDay = [...studied].filter((d) => d < today).sort().pop();
+  const gap = lastDay ? daysBetween(lastDay, today) : 0;
+
+  const lastSubject = attempts.length ? attempts.reduce((a, b) => (b.at > a.at ? b : a)).subject : null;
+  const topic = suggestTopic(today, topics, readyCount, (c) => topicStatus(attempts, c), lastSubject);
+  const t = topic ? topicByCode.get(topic) : null;
+  const skillsWithQuestions = new Set(practice.map((q) => q.skill));
+  const reviews = dueReviews(states, today, { weight: skillWeight, available: (s) => skillsWithQuestions.has(s) }).served.length;
+  const fresh = topic ? Math.min(12, readyCount(topic)) : 0;
+
+  // Late at night the app suggests sleep once, then leaves her alone (rule C5).
+  const hour = new Date(now()).getHours();
+  const late = hour >= 23 || hour < 4;
+  const showSleep = late && sleepShown !== today;
+  useEffect(() => { if (showSleep) void setKV('sleepNudge', today); }, [showSleep]);
+
+  const weekday = (new Date(now()).getDay() + 6) % 7;
+  const humour = settings.humour;
+  const bisiLine = showSleep ? line('sleep', today) : gap >= 3 ? line('backAfterGap', today) : line('home', today);
+
+  return (
+    <>
+      <main class="screen">
+        <div class="spread">
+          <div>
+            <div class="days">{left > 0 ? left : 0}</div>
+            <div class="quiet">{left === 1 ? 'day to the exam' : 'days to the exam'}</div>
+          </div>
+          <div class="row">
+            {settings.peep && <PeepImg look={lookFromPeep(settings.peep)} alt="Your Peep" class="face small" />}
+            <a class="btn quietbtn" href="#/settings" aria-label="Settings" style={{ textDecoration: 'none' }}><IconSettings /></a>
+          </div>
+        </div>
+
+        {humour === 'full' ? <CastSays id="bisi" text={bisiLine} /> : showSleep ? <p class="quiet">{line('sleep', today)}</p> : <div style={{ height: '16px' }} />}
+
+        {running && (
+          <a class="card tapcard" href={`#/session/${running.id}`} style={{ textDecoration: 'none', marginBottom: '14px' }}>
+            <div class="small quiet">Carry on where you stopped</div>
+            <b>{running.kind === 'lookaround' ? 'The look around' : running.topic ? topicByCode.get(running.topic)?.title : 'Your session'}: {Math.min(running.position, running.items.length)} of {running.items.length} done</b>
+          </a>
+        )}
+
+        <section class="stack" aria-label="Today">
+          <h2 style={{ marginTop: '6px' }}>Today</h2>
+          {weekday === 4 && attempts.some((a) => !a.correct && daysBetween(a.day, today) < 7) && (
+            <a class="card tapcard" href="#/play/village-people" style={{ textDecoration: 'none' }}>
+              <b>Friday: Village People</b>
+              <div class="quiet small">This week's missed questions, as a boss round.</div>
+            </a>
+          )}
+          {weekday === 5 && (
+            <a class="card tapcard" href="#/hall" style={{ textDecoration: 'none' }}>
+              <b>Saturday: mock in the Hall</b>
+              <div class="quiet small">On a computer if you can. Then look through every wrong answer tomorrow.</div>
+            </a>
+          )}
+          <div>
+            <div class="title" style={{ fontSize: '1.5rem' }}>{t ? t.title : reviews ? 'Reviews' : 'Pick a topic'}</div>
+            <div class="quiet">
+              {t ? `${SUBJECT_NAMES[t.subject]}. ` : ''}
+              {[reviews ? `${Math.min(5, reviews)} to remember` : '', fresh ? `${fresh} on the topic` : '', '5 mixed'].filter(Boolean).join(', ')}
+            </div>
+          </div>
+          <button class="btn main" onClick={async () => go(`session/${await startSession(store, topic)}`)} disabled={!practice.length}>Start</button>
+          <a class="btn quietbtn wide" href="#/topics">Pick something else</a>
+          {settings.ifThen && <p class="quiet small center">After {settings.ifThen}, one session.</p>}
+        </section>
+
+        <h2>This week</h2>
+        <div class="week" aria-label="Days studied this week">
+          {WEEK.map((d, i) => {
+            const day = addDays(monday, i);
+            return (
+              <div key={i}>
+                <div class="d">{d}</div>
+                <div class={`m${studied.has(day) ? ' on' : ''}${day === today ? ' today' : ''}`} aria-label={`${prettyDay(day)}${studied.has(day) ? ', studied' : ''}`}>{studied.has(day) ? <b aria-hidden="true">x</b> : null}</div>
+              </div>
+            );
+          })}
+        </div>
+        <p class="quiet small" style={{ marginTop: '10px' }}>{studied.size === 1 ? '1 day studied so far.' : `${studied.size} days studied so far.`}</p>
+      </main>
+      <Tabs here="today" />
+    </>
+  );
+}

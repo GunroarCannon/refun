@@ -1,0 +1,73 @@
+// First time, after installing: three questions only (docs/03). No account, no email, no name.
+import { useState } from 'preact/hooks';
+import { daysBetween } from '../core/dates';
+import { askToPersist } from '../data/repo';
+import { go, useStore } from './store';
+import { startLookAround } from './actions';
+
+const DAYS = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'];
+const CUES = ['I eat', 'I get home from school', 'I bathe', 'I wash the plates'];
+
+export function FirstRun() {
+  const store = useStore();
+  const { settings } = store;
+  const [step, setStep] = useState(0);
+  const [examDay, setExamDay] = useState(settings.examDay);
+  const [days, setDays] = useState<number[]>(settings.studyDays);
+  const [cue, setCue] = useState(settings.ifThen);
+
+  async function finish() {
+    await askToPersist();
+    await store.saveSettings({ examDay, studyDays: days, ifThen: cue.trim(), firstRunDone: true });
+  }
+
+  return (
+    <main class="screen bare">
+      <p class="quiet small">{step + 1} of 3</p>
+      {step === 0 && (
+        <>
+          <h1>When is your exam?</h1>
+          <p>Plan for 15 March, the earliest day. Change it when your slip arrives.</p>
+          <label class="field"><span>Exam date</span>
+            <input class="input" type="date" value={examDay} min={store.today} onInput={(e) => setExamDay((e.target as HTMLInputElement).value)} />
+          </label>
+          {examDay && <p class="quiet">{daysBetween(store.today, examDay)} days from today.</p>}
+          <button class="btn main" disabled={!examDay} onClick={() => setStep(1)}>Next</button>
+        </>
+      )}
+      {step === 1 && (
+        <>
+          <h1>Which days can you study?</h1>
+          <p>Pick the days that are realistic. Rest days are part of the plan.</p>
+          <div class="row wrap" style={{ margin: '16px 0' }} role="group" aria-label="Study days">
+            {DAYS.map((d, i) => (
+              <button key={d} class="chip" aria-pressed={days.includes(i)} onClick={() => setDays(days.includes(i) ? days.filter((x) => x !== i) : [...days, i].sort())}>{d}</button>
+            ))}
+          </div>
+          <button class="btn main" disabled={!days.length} onClick={() => setStep(2)}>Next</button>
+        </>
+      )}
+      {step === 2 && (
+        <>
+          <h1>Pick a cue</h1>
+          <p>A fixed cue beats waiting to feel like it.</p>
+          <label class="field"><span>After ___, I will do one session.</span>
+            <input class="input" value={cue} placeholder="I eat" onInput={(e) => setCue((e.target as HTMLInputElement).value)} />
+          </label>
+          <div class="row wrap">{CUES.map((c) => <button key={c} class="chip" aria-pressed={cue === c} onClick={() => setCue(c)}>{c}</button>)}</div>
+          <p class="quiet small" style={{ marginTop: '14px' }}>Tip: put the same sentence in your phone's Reminders app. Re:Fun cannot send reminders.</p>
+          <button class="btn main" style={{ marginTop: '10px' }} onClick={async () => { await finish(); setStep(3); }}>Next</button>
+        </>
+      )}
+      {step === 3 && (
+        <>
+          <h1>A look around</h1>
+          <p>Twenty questions, five from each subject. This is to find out where to start. You are meant to not know some.</p>
+          <p class="quiet">No score at the end. Everything you miss comes back later.</p>
+          <button class="btn main" onClick={async () => go(`session/${await startLookAround(store)}`)}>Start the look around</button>
+          <button class="btn quietbtn wide" onClick={async () => { await store.saveSettings({ lookAroundDone: true }); go('peep'); }}>Skip it for now</button>
+        </>
+      )}
+    </main>
+  );
+}
