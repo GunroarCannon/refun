@@ -79,6 +79,8 @@ export interface Attempt {
   source: AttemptSource;
   sessionId?: string;
   mockId?: string;
+  /** Milliseconds from seeing the options to answering. Missing for older answers and mocks. */
+  ms?: number;
 }
 
 export interface SkillState {

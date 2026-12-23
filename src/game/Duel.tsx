@@ -88,7 +88,7 @@ export function Duel() {
       </div>
       <QuestionView key={`${duelId}-${i}`} q={q} seed={duelId} humour={store.settings.humour} compact
         onAnswered={async (a) => {
-          await store.record(makeAttempt(q, a, { day: store.today, source: 'game' }));
+          await store.record(makeAttempt(q, a, { day: store.today, source: 'game', sessionId: `duel-${rival.id}-${duelId}` }));
           setMine((m) => [...m, a.correct]);
           setTheirs((t) => [...t, rivalAnswers(rival, q.id, q.subject, duelId, since, store.today)]);
           setShown(true);

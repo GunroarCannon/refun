@@ -1,6 +1,6 @@
 // One question, step by step (docs/03): recall first if asked, pick, how sure, then the split.
 // While she is solving: no animation, no cast, no jokes, no score (rule B5).
-import { useMemo, useState } from 'preact/hooks';
+import { useMemo, useRef, useState } from 'preact/hooks';
 import { shuffle } from '../core/random';
 import type { Question } from '../core/types';
 import type { Humour } from '../data/settings';
@@ -17,6 +17,8 @@ export interface Answered {
   chosen: string;
   correct: boolean;
   sure: boolean | null;
+  /** Milliseconds from seeing the options to picking one. */
+  ms?: number;
 }
 
 interface Props {
@@ -47,6 +49,8 @@ export function QuestionView({ q, seed, recallFirst, askSure, fade = 2, humour, 
   const [another, setAnother] = useState(false);
   const [reported, setReported] = useState(false);
   const [hearMsg, setHearMsg] = useState('');
+  const shownAt = useRef(performance.now());
+  const tookMs = useRef<number | undefined>(undefined);
 
   const right = q.options.find((o) => o.id === q.answer)!;
   const picked = q.options.find((o) => o.id === chosen);
@@ -55,7 +59,7 @@ export function QuestionView({ q, seed, recallFirst, askSure, fade = 2, humour, 
 
   async function finish(s: boolean | null) {
     setSure(s);
-    await onAnswered({ chosen: chosen!, correct, sure: s });
+    await onAnswered({ chosen: chosen!, correct, sure: s, ms: tookMs.current });
     setPhase('done');
     (correct ? sound.pop : sound.thud)();
   }
@@ -63,6 +67,7 @@ export function QuestionView({ q, seed, recallFirst, askSure, fade = 2, humour, 
   function choose(id: string) {
     if (phase === 'done') return;
     setChosen(id);
+    tookMs.current = Math.round(performance.now() - shownAt.current);
     setPhase('sure');
   }
 
@@ -72,7 +77,7 @@ export function QuestionView({ q, seed, recallFirst, askSure, fade = 2, humour, 
     setChosen(id);
     const c = id === q.answer;
     setSure(null);
-    await onAnswered({ chosen: id, correct: c, sure: null });
+    await onAnswered({ chosen: id, correct: c, sure: null, ms: Math.round(performance.now() - shownAt.current) });
     setPhase('done');
     (c ? sound.pop : sound.thud)();
   }
@@ -92,7 +97,7 @@ export function QuestionView({ q, seed, recallFirst, askSure, fade = 2, humour, 
       {!shown ? (
         <div class="stack">
           <p class="quiet">Try to recall the answer first.</p>
-          <button class="btn wide" onClick={() => { sound.tap(); setShown(true); }}>Show options</button>
+          <button class="btn wide" onClick={() => { sound.tap(); shownAt.current = performance.now(); setShown(true); }}>Show options</button>
         </div>
       ) : (
         <div class="options" role="group" aria-label="Options">

@@ -55,3 +55,7 @@ Do not change the address later: her progress is tied to it. If it ever has to c
 - **What it never does:** punish a missed day, promise a score, or show an unchecked question.
 
 People drawings: [Open Peeps](https://www.openpeeps.com) by Pablo Stanley, CC0.
+
+## Export format
+
+The backup file, transfer code and CSV are documented in [docs/export-format.md](docs/export-format.md).

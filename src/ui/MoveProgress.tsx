@@ -4,6 +4,7 @@
 import { useState } from 'preact/hooks';
 import { localDay } from '../core/dates';
 import { backupFileName, makeBackup, parseBackup, restoreBackup, type Backup } from '../data/backup';
+import { attemptsCsv, withDerived } from '../data/export';
 import { setKV } from '../data/repo';
 import { decodeTransfer, encodeTransfer } from '../data/transfer';
 import { now, useStore } from '../app/store';
@@ -25,8 +26,8 @@ export async function shareFile(name: string, text: string, type = 'application/
 
 export async function saveBackupFile(): Promise<string> {
   try {
-    const b = await makeBackup(__APP_VERSION__, now());
-    const r = await shareFile(backupFileName(localDay(new Date(now()))), JSON.stringify(b));
+    const b = withDerived(await makeBackup(__APP_VERSION__, now()), localDay(new Date(now())));
+    const r = await shareFile(backupFileName(localDay(new Date(now()))), JSON.stringify(b, null, 2));
     if (r === 'cancelled') return 'The backup was not saved.';
     await setKV('lastBackup', now());
     return 'Backup ready. Keep it in Files, or send it to yourself.';
@@ -53,6 +54,11 @@ export function SaveProgress() {
     <div class="stack">
       <button class="btn main" onClick={async () => setMsg(await saveBackupFile())}>Save a backup file</button>
       <button class="btn wide" onClick={copyCode}>Share a transfer code</button>
+      <button class="btn quietbtn wide" onClick={async () => {
+        const b = await makeBackup(__APP_VERSION__, now());
+        const r = await shareFile(`refun-answers-${localDay(new Date(now()))}.csv`, attemptsCsv(b.attempts), 'text/csv');
+        setMsg(r === 'cancelled' ? 'The spreadsheet was not saved.' : 'Spreadsheet of every answer ready. It opens in Excel, Sheets or Numbers.');
+      }}>Save answers as a spreadsheet (CSV)</button>
       {msg && <p role="status"><b>{msg}</b></p>}
     </div>
   );

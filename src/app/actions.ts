@@ -23,6 +23,7 @@ export function makeAttempt(q: { id: string; skill: string; topic: string; subje
     source: opts.source,
     sessionId: opts.sessionId,
     mockId: opts.mockId,
+    ...(typeof a.ms === 'number' ? { ms: a.ms } : {}),
   };
 }
 

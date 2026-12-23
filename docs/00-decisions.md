@@ -52,7 +52,10 @@ Each is the simplest option that keeps the rules. Change any of them here.
 | 36 | Mocks use blind-checked questions without waiting for a person's approval. Two original 180-question papers, plus a mixed paper drawn from practice. All mock files are saved for offline at first open | The owner asked for full mocks now. The novel's 10 questions are replaced by 10 grammar questions until someone who has read the book writes them |
 | 37 | The app no longer blocks a browser tab. A computer goes straight in; an iPhone in Safari sees the Home Screen guide with "Use it here in Safari for now" | The owner could not get past the guide on a laptop. A transfer code now moves progress to the installed app |
 | 38 | The Hall sets its own light colours, so dark mode cannot turn its text pale | The owner found mock text hard to read |
-| 39 | First run: a welcome screen, coloured step headers with a back button, a big day count and week tiles | The owner found the intro bland |
+| 39 | First run: a welcome screen on a wavy blob with round subject stickers and the cast, wavy step headers with a back button, a big day-count bubble and round day bubbles | The owner found the intro bland, then too blocky |
+| 40 | The backup file is version 2: raw lists plus a documented, read-only `derived` section, time per answer, and a CSV of answers (docs/export-format.md) | The owner asked for an export a developer can use |
+| 41 | Sessions of 8 or more questions show an encouragement panel at 25% and 60%, between questions. Not in timed mocks, which stay like the real exam | The owner asked for it |
+| 42 | Audio and speech wake on the first touch; Hear the words prefers a voice stored on the phone and says plainly when there is none | Sounds started late on the owner's Android phone |
 
 ## Questions only you can answer
 
