@@ -30,6 +30,7 @@ test('teach Kiki a topic and see its score', async ({ page }) => {
   await quiz.click();
 
   await expect(page.locator('.kiki-think')).toBeVisible();
+  await page.waitForTimeout(650);
   await page.screenshot({ path: 'screenshots/53-teach-thinking.png' });
   await expect(page.locator('.teach-why')).toBeVisible();
   await page.waitForTimeout(500);
