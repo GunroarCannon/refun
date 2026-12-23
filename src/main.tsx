@@ -14,5 +14,7 @@ window.addEventListener('error', (e) => { try { localStorage.setItem('refun-last
 window.addEventListener('unhandledrejection', (e) => { try { localStorage.setItem('refun-last-error', `${new Date().toISOString()} ${String(e.reason)}`); } catch { /* full */ } });
 
 render(<StoreProvider><App /></StoreProvider>, document.getElementById('app')!);
+(window as unknown as { __refunStarted?: boolean }).__refunStarted = true;
+document.getElementById('boot-fail')?.remove();
 void registerPWA();
 installTapSounds();

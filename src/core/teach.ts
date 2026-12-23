@@ -66,7 +66,8 @@ export function learn(notes: string): Lesson {
   const known = new Map<string, string>();
   const together = new Set<string>();
   const freq = new Map<string, number>();
-  const sentences = notes.split(/(?<=[.!?\n])\s+|\n+/).map((s) => s.trim()).filter(Boolean);
+  // No look-behind in this pattern: iPhones before iOS 16.4 cannot read it, and the whole app then fails to start.
+  const sentences = notes.replace(/([.!?])\s+/g, '$1\n').split(/\n+/).map((s) => s.trim()).filter(Boolean);
   for (const s of sentences) {
     const raw = plainText(s).toLowerCase().replace(/[’']/g, '').split(/[^a-z0-9.]+/).filter(Boolean);
     const ws = words(s);

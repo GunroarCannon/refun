@@ -58,6 +58,7 @@ Each is the simplest option that keeps the rules. Change any of them here.
 | 42 | Audio and speech wake on the first touch; Hear the words prefers a voice stored on the phone and says plainly when there is none | Sounds started late on the owner's Android phone |
 | 43 | The 25% and 60% cheers are a step in the question flow, with the progress bar and a Next question button, not a popup | The owner asked for it |
 | 44 | Teach Kiki: she explains a topic by talking or typing, and a made-up student answers a 5-question quiz by matching her words only (src/core/teach.ts). No language model, so it is free, offline and the same every time. Its score is her score; it does not count as her own answers. Talking uses the browser's speech typing, which usually needs internet, so typing is always offered | The owner asked for a learning-by-teaching mode without LLM usage |
+| 45 | No regular expression look-behind in app code (tools/check-bundle.mjs fails CI on it), and index.html carries a plain-script "could not start" page with a fresh-copy button that clears the cached copy but never the progress | A look-behind in Teach Kiki stopped the whole app loading on iPhones before iOS 16.4 |
 
 ## Questions only you can answer
 

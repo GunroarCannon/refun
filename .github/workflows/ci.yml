@@ -30,6 +30,8 @@ jobs:
         run: npm run content:check
       - name: Build
         run: npm run build
+      - name: Older iPhones can load the app code
+        run: node tools/check-bundle.mjs
       - name: Size of the app code
         run: |
           echo "Compressed JavaScript and CSS (limit 150 KB of app code, docs/07):"

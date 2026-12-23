@@ -16,6 +16,42 @@
   <body>
     <div id="app"></div>
     <noscript>Re:Fun needs JavaScript. Open it in Safari.</noscript>
+    <!-- If the app cannot start (an old copy stuck, or a phone that cannot read the code), say so and offer a
+         fresh copy. Plain old JavaScript on purpose, so it runs where the app does not. Progress is never touched. -->
+    <div id="boot-fail" hidden style="font-family:-apple-system,system-ui,sans-serif;max-width:420px;margin:0 auto;padding:48px 22px;color:#141414;line-height:1.45">
+      <h1 style="font-size:26px;margin:0 0 10px">Re:Fun could not start</h1>
+      <p style="margin:0 0 10px">This can happen when an old copy is stuck on the phone, or on an older iPhone.</p>
+      <p style="margin:0 0 18px"><b>Your progress is safe.</b> It stays on this phone.</p>
+      <button id="boot-fresh" style="font:inherit;font-weight:700;font-size:18px;width:100%;padding:14px;border-radius:16px;border:3px solid #141414;background:#9ee05a;color:#141414">Load a fresh copy</button>
+      <p id="boot-why" style="margin:18px 0 0;font-size:13px;color:#555"></p>
+    </div>
+    <script>
+      (function () {
+        var shown = false;
+        function fail(why) {
+          if (shown || window.__refunStarted) return;
+          var app = document.getElementById('app');
+          if (app && app.children.length) return;
+          shown = true;
+          document.getElementById('boot-fail').hidden = false;
+          var v = navigator.userAgent.match(/OS (\d+)_(\d+)/);
+          document.getElementById('boot-why').textContent = (why || 'It did not start in time.') + (v ? ' iOS ' + v[1] + '.' + v[2] + '.' : '');
+        }
+        window.addEventListener('error', function (e) { fail(e && e.message); });
+        setTimeout(function () { fail(); }, 15000);
+        document.getElementById('boot-fresh').onclick = function () {
+          var done = function () { location.reload(); };
+          var jobs = [];
+          if (navigator.serviceWorker && navigator.serviceWorker.getRegistrations) {
+            jobs.push(navigator.serviceWorker.getRegistrations().then(function (rs) { return Promise.all(rs.map(function (r) { return r.unregister(); })); }));
+          }
+          if (window.caches && caches.keys) {
+            jobs.push(caches.keys().then(function (ks) { return Promise.all(ks.map(function (k) { return caches.delete(k); })); }));
+          }
+          Promise.all(jobs).then(done, done);
+        };
+      })();
+    </script>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>
