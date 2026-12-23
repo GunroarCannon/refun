@@ -14,3 +14,5 @@ private/
 screenshots/
 test-results/
 playwright-report/
+.vercel
+.env*
