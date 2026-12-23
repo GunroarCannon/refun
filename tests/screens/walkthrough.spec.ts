@@ -1,0 +1,169 @@
+// A walk from the link to the first question and through every main screen, at 375 px wide.
+// It saves screenshots to screenshots/ for review on a phone (docs/12, "for screens").
+import { expect, test, type Page } from '@playwright/test';
+
+/** Saves a screenshot, and checks nothing is wider than the phone. */
+async function shot(page: Page, name: string) {
+  await page.screenshot({ path: `screenshots/${name}.png`, fullPage: false });
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth), `${name} is wider than the screen`).toBe(true);
+}
+
+async function installed(page: Page) {
+  await page.addInitScript(() => Object.defineProperty(navigator, 'standalone', { get: () => true }));
+}
+
+/** Answers whatever question is showing: the first option, then Sure if asked, then Next. */
+async function answerOne(page: Page, pick = 0) {
+  const show = page.getByRole('button', { name: 'Show options' });
+  if (await show.isVisible()) await show.click();
+  await page.locator('.opt').nth(pick).click();
+  const sure = page.getByRole('button', { name: 'Sure', exact: true });
+  if (await sure.isVisible({ timeout: 300 }).catch(() => false)) await sure.click();
+  await expect(page.locator('.split')).toBeVisible();
+}
+
+async function firstRun(page: Page, answerAll = true) {
+  await page.goto('./');
+  await expect(page.getByRole('heading', { name: 'When is your exam?' })).toBeVisible();
+  await page.getByRole('button', { name: 'Next' }).click();
+  await page.getByRole('button', { name: 'Next' }).click();
+  await page.getByRole('button', { name: 'I eat' }).click();
+  await page.getByRole('button', { name: 'Next' }).click();
+  await page.getByRole('button', { name: 'Start the look around' }).click();
+  for (let i = 0; i < 20; i++) {
+    await answerOne(page, answerAll ? (i % 3 === 0 ? 1 : 0) : 0);
+    await page.locator('.btn.main').click();
+  }
+  await expect(page.getByRole('heading', { name: 'That was the look around' })).toBeVisible();
+  await page.getByRole('button', { name: 'Next' }).click();
+}
+
+test('not installed: the picture guide, and studying is blocked', async ({ page }) => {
+  await page.goto('./');
+  await expect(page.getByRole('heading', { name: 'Put it on your Home Screen first' })).toBeVisible();
+  await shot(page, '01-install-guide');
+});
+
+test('from the link to the first question, then every main screen', async ({ page }) => {
+  await installed(page);
+  await page.goto('./');
+  await shot(page, '02-first-run-exam-date');
+  await page.getByRole('button', { name: 'Next' }).click();
+  await page.getByRole('button', { name: 'Next' }).click();
+  await page.getByRole('button', { name: 'I eat' }).click();
+  await shot(page, '03-first-run-cue');
+  await page.getByRole('button', { name: 'Next' }).click();
+  await page.getByRole('button', { name: 'Start the look around' }).click();
+  await expect(page.locator('.stem')).toBeVisible();
+  await shot(page, '04-question');
+  for (let i = 0; i < 20; i++) {
+    await answerOne(page, i % 3 === 0 ? 1 : 0);
+    if (i === 0) await shot(page, '05-split-wrong');
+    await page.locator('.btn.main').click();
+  }
+  await page.getByRole('button', { name: 'Next' }).click();
+
+  // Her Peep.
+  await expect(page.getByRole('heading', { name: 'Make your Peep' })).toBeVisible();
+  await page.waitForTimeout(800);
+  await shot(page, '06-peep');
+  await page.getByRole('button', { name: 'Save' }).click();
+
+  // Today.
+  await expect(page.getByRole('button', { name: 'Start' })).toBeVisible();
+  await page.waitForTimeout(500);
+  await shot(page, '07-today');
+
+  // A session: warm-up with options hidden first, then the split.
+  await page.getByRole('button', { name: 'Start' }).click();
+  await expect(page.locator('.stem')).toBeVisible();
+  await shot(page, '08-session-question');
+  await answerOne(page, 0);
+  await page.waitForTimeout(400);
+  await shot(page, '09-session-split');
+
+  // Force-quit straight after an answer: it is still there.
+  await page.goto('./#/details');
+  await expect(page.locator('pre')).toContainText('Answers saved: 21');
+  await page.reload();
+  await expect(page.locator('pre')).toContainText('Answers saved: 21');
+
+  await page.goto('./#/topics/physics');
+  await shot(page, '10-topics');
+  await page.goto('./#/topic/P3');
+  await shot(page, '11-topic-page');
+  await page.goto('./#/play');
+  await shot(page, '12-play');
+  await page.goto('./#/settings');
+  await shot(page, '13-settings');
+  await page.goto('./#/hall');
+  await shot(page, '14-hall');
+});
+
+test('the Hall: a practice run with the keyboard only, and a result to copy', async ({ page }) => {
+  await installed(page);
+  await firstRun(page);
+  await page.getByRole('button', { name: 'Skip for now' }).click();
+  await page.goto('./#/hall');
+  await page.getByRole('button', { name: /Start a practice run/ }).click();
+  await expect(page.locator('.timer')).toBeVisible();
+  await page.keyboard.press('b');
+  await page.keyboard.press('n');
+  await page.keyboard.press('a');
+  await shot(page, '15-hall-run');
+  await page.getByRole('button', { name: 'Calculator' }).click();
+  await shot(page, '16-hall-calculator');
+  await page.getByRole('button', { name: 'Close' }).click();
+  await page.keyboard.press('s');
+  await expect(page.getByRole('alertdialog')).toBeVisible();
+  await page.keyboard.press('r');
+  await expect(page.getByRole('alertdialog')).toBeHidden();
+  await page.keyboard.press('s');
+  await page.keyboard.press('y');
+  await expect(page.getByRole('button', { name: 'Copy result' })).toBeVisible();
+  await shot(page, '17-hall-result');
+});
+
+test('games open and end with the why', async ({ page }) => {
+  await installed(page);
+  await firstRun(page);
+  await page.getByRole('button', { name: 'Skip for now' }).click();
+  await page.goto('./#/play/two-doors');
+  await page.locator('.btn.wide').first().click();
+  await page.getByRole('button', { name: 'Untimed' }).click();
+  await page.locator('.door').first().click();
+  await shot(page, '18-two-doors');
+  await page.goto('./#/play/stress-test');
+  await page.locator('.syl').first().click();
+  await shot(page, '19-stress-test');
+  await page.goto('./#/play/case-file');
+  await page.locator('.btn.wide').first().click();
+  await page.getByRole('button', { name: 'Another clue' }).click();
+  await shot(page, '20-case-file');
+  await page.goto('./#/play/put-in-order');
+  await page.locator('.btn.wide').first().click();
+  await shot(page, '21-put-in-order');
+  await page.goto('./#/play/which-formula');
+  await page.getByRole('button', { name: 'Untimed' }).click();
+  await shot(page, '22-which-formula');
+  await page.goto('./#/play/village-people');
+  await shot(page, '23-village-people');
+  await page.getByRole('button', { name: 'Collect them' }).click();
+  await answerOne(page, 0);
+  await page.locator('.btn.main').click();
+});
+
+test('larger text and dark mode still fit', async ({ page }) => {
+  await installed(page);
+  await firstRun(page);
+  await page.getByRole('button', { name: 'Skip for now' }).click();
+  await page.goto('./#/settings');
+  await page.getByRole('button', { name: 'Larger' }).click();
+  await page.getByRole('button', { name: 'On', exact: true }).first().click();
+  await page.goto('./#/today');
+  await page.getByRole('button', { name: 'Start' }).click();
+  await answerOne(page, 1);
+  await shot(page, '24-large-text-dark');
+  const overflow = await page.evaluate(() => document.documentElement.scrollWidth > window.innerWidth);
+  expect(overflow).toBe(false);
+});
