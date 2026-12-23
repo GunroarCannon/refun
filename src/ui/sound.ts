@@ -10,17 +10,55 @@ export function soundOn() {
   return enabled;
 }
 
-function ac(): AudioContext | null {
-  if (!enabled) return null;
+// Android Chrome starts audio late the first time: the context is made suspended, and the speaker
+// takes a moment to wake. So the context is made and woken on the very first touch anywhere, with a
+// silent sound, and kept awake; each sound then plays at once (owner, round 4: "it started late").
+function makeContext(): AudioContext | null {
   try {
     const AC = window.AudioContext || (window as unknown as { webkitAudioContext: typeof AudioContext }).webkitAudioContext;
     if (!AC) return null;
-    ctx = ctx ?? new AC();
-    if (ctx.state === 'suspended') void ctx.resume();
+    ctx = ctx ?? new AC({ latencyHint: 'interactive' });
     return ctx;
   } catch {
     return null;
   }
+}
+
+function ac(): AudioContext | null {
+  if (!enabled) return null;
+  return makeContext();
+}
+
+/** Wakes audio and speech inside the first touch, which is the only time a phone allows it. */
+export function unlockAudio() {
+  const c = makeContext();
+  if (c) {
+    if (c.state !== 'running') void c.resume();
+    const b = c.createBuffer(1, 1, c.sampleRate);
+    const src = c.createBufferSource();
+    src.buffer = b;
+    src.connect(c.destination);
+    src.start(0);
+  }
+  warmSpeech();
+}
+
+let voices: SpeechSynthesisVoice[] = [];
+let speechWarm = false;
+function loadVoices() {
+  if ('speechSynthesis' in window) voices = speechSynthesis.getVoices();
+}
+/** Loads the voice list early and speaks one silent word, so the first real word is not slow. */
+function warmSpeech() {
+  if (speechWarm || !('speechSynthesis' in window)) return;
+  speechWarm = true;
+  loadVoices();
+  speechSynthesis.addEventListener?.('voiceschanged', loadVoices);
+  try {
+    const u = new SpeechSynthesisUtterance(' ');
+    u.volume = 0;
+    speechSynthesis.speak(u);
+  } catch { /* some browsers refuse; the real word still works */ }
 }
 
 interface Note { f: number; at?: number; ms: number; type?: OscillatorType; gain?: number; to?: number }
@@ -28,6 +66,12 @@ interface Note { f: number; at?: number; ms: number; type?: OscillatorType; gain
 function play(notes: Note[]) {
   const c = ac();
   if (!c) return;
+  // If the phone put audio to sleep, wake it and play straight after, not at an old time.
+  if (c.state !== 'running') { void c.resume().then(() => schedule(c, notes)); return; }
+  schedule(c, notes);
+}
+
+function schedule(c: AudioContext, notes: Note[]) {
   const t0 = c.currentTime + 0.005;
   for (const n of notes) {
     const o = c.createOscillator();
@@ -88,21 +132,39 @@ export const sound = {
   tick: () => play([{ f: 1200, ms: 30, type: 'square', gain: 0.02 }]),
 };
 
-/** Reads words with the phone's own voice (it works offline on iPhone). Prefers a British voice. */
-export function say(text: string) {
-  if (!enabled || !('speechSynthesis' in window)) return;
-  const voices = speechSynthesis.getVoices();
-  const voice = voices.find((v) => v.lang === 'en-GB') ?? voices.find((v) => v.lang.startsWith('en'));
+/** Can this phone read words aloud? */
+export function canSpeak(): boolean {
+  return 'speechSynthesis' in window;
+}
+
+/**
+ * Reads words with the phone's own voice. Prefers a voice stored on the phone (works offline),
+ * then a British one. Returns false when it cannot speak, so the screen can say so.
+ */
+export function say(text: string): boolean {
+  if (!enabled || !canSpeak()) return false;
+  if (!voices.length) loadVoices();
+  const english = voices.filter((v) => v.lang.toLowerCase().startsWith('en'));
+  const voice = english.find((v) => v.localService && /en[-_]GB/i.test(v.lang))
+    ?? english.find((v) => v.localService)
+    ?? english.find((v) => /en[-_]GB/i.test(v.lang))
+    ?? english[0];
   const u = new SpeechSynthesisUtterance(text);
   if (voice) u.voice = voice;
   u.lang = voice?.lang ?? 'en-GB';
   u.rate = 0.85;
-  speechSynthesis.cancel();
+  // Cancelling when nothing is playing makes Chrome on Android wait before the next word.
+  if (speechSynthesis.speaking || speechSynthesis.pending) speechSynthesis.cancel();
+  speechSynthesis.resume();
   speechSynthesis.speak(u);
+  return true;
 }
 
 /** Every button and tappable card ticks softly when pressed, except where a screen asks for quiet. */
 export function installTapSounds() {
+  const first = () => { unlockAudio(); document.removeEventListener('pointerdown', first, true); document.removeEventListener('keydown', first, true); };
+  document.addEventListener('pointerdown', first, true);
+  document.addEventListener('keydown', first, true);
   document.addEventListener('pointerdown', (e) => {
     const el = (e.target as HTMLElement | null)?.closest?.('.btn, .chip, .tabs a, .tapcard, .swatch, .heads button, .palette button, .stop, .syl, .door, .ordercard button, .simctl');
     if (!el || el.closest('[data-quiet]') || (el as HTMLButtonElement).disabled) return;

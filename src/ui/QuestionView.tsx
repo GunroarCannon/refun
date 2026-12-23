@@ -7,7 +7,7 @@ import type { Humour } from '../data/settings';
 import { castById } from '../data/content';
 import { RichText } from './RichText';
 import { CastFace, line } from './Cast';
-import { say, sound } from './sound';
+import { say, sound, soundOn } from './sound';
 import { plainText } from '../core/markup';
 
 /** Oral English: after answering she can hear the words in the phone's own voice. */
@@ -46,6 +46,7 @@ export function QuestionView({ q, seed, recallFirst, askSure, fade = 2, humour, 
   const [hint, setHint] = useState(false);
   const [another, setAnother] = useState(false);
   const [reported, setReported] = useState(false);
+  const [hearMsg, setHearMsg] = useState('');
 
   const right = q.options.find((o) => o.id === q.answer)!;
   const picked = q.options.find((o) => o.id === chosen);
@@ -157,9 +158,13 @@ export function QuestionView({ q, seed, recallFirst, askSure, fade = 2, humour, 
             </div>
           </div>
           <div class="row wrap" style={{ marginTop: '6px' }}>
-            {ORAL.has(q.topic) && 'speechSynthesis' in window && (
-              <button class="linkbtn" onClick={() => say(q.options.map((o) => plainText(o.text)).filter((t) => t.split(' ').length <= 3).join('. ') || plainText(right.text))}>Hear the words</button>
+            {ORAL.has(q.topic) && (
+              <button class="linkbtn" onClick={() => {
+                const ok = say(q.options.map((o) => plainText(o.text)).filter((t) => t.split(' ').length <= 3).join('. ') || plainText(right.text));
+                setHearMsg(ok ? '' : soundOn() ? 'This phone has no voice for reading aloud yet. On Android, add an English voice in Settings, Text-to-speech.' : 'Sound is off. Turn it on in Settings to hear the words.');
+              }}>Hear the words</button>
             )}
+            {hearMsg && <span class="small quiet" role="status">{hearMsg}</span>}
             {!correct && picked?.why2 && !another && <button class="linkbtn" onClick={() => setAnother(true)}>Explain it another way</button>}
             {onReport && (reported ? <span class="small quiet">Saved. Thank you.</span> : <button class="linkbtn" onClick={() => { onReport(chosen); setReported(true); }}>This looks wrong</button>)}
           </div>
