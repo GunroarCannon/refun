@@ -6,7 +6,7 @@ import { go, useStore } from './store';
 import { startLookAround } from './actions';
 
 const DAYS = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'];
-const CUES = ['I eat', 'I get home from school', 'I bathe', 'I wash the plates'];
+const CUES = ['I eat', 'I get home from school', 'I bathe', 'I wash the plates', 'I finish my homework'];
 
 export function FirstRun() {
   const store = useStore();
@@ -23,7 +23,7 @@ export function FirstRun() {
 
   return (
     <main class="screen bare">
-      <p class="quiet small">{step + 1} of 3</p>
+      <div class="dots" aria-label={`Step ${Math.min(step + 1, 3)} of 3`}>{[0, 1, 2].map((i) => <i key={i} class={i <= step ? 'on' : ''} />)}</div>
       {step === 0 && (
         <>
           <h1>When is your exam?</h1>
@@ -49,14 +49,19 @@ export function FirstRun() {
       )}
       {step === 2 && (
         <>
-          <h1>Pick a cue</h1>
-          <p>A fixed cue beats waiting to feel like it.</p>
-          <label class="field"><span>After ___, I will do one session.</span>
-            <input class="input" value={cue} placeholder="I eat" onInput={(e) => setCue((e.target as HTMLInputElement).value)} />
+          <h1>When will you study?</h1>
+          <p>Tie it to something you already do every day. Then you don't have to wait until you feel like it.</p>
+          <div class="paperstack cue-card" aria-live="polite">
+            <span class="kicker">Your plan</span>
+            <p class="cue-line">After <span class={`cue-slot${cue.trim() ? ' filled' : ''}`}>{cue.trim() || '...'}</span>, I do one session.</p>
+          </div>
+          <p class="small quiet" style={{ marginTop: '22px' }}>Pick one, or write your own.</p>
+          <div class="cue-chips">{CUES.map((c) => <button key={c} class="chip" aria-pressed={cue === c} onClick={() => setCue(c)}>{c}</button>)}</div>
+          <label class="field"><span class="sr-only">Your own cue</span>
+            <input class="input" value={CUES.includes(cue) ? '' : cue} placeholder="Write your own, such as: I finish my chores" onInput={(e) => setCue((e.target as HTMLInputElement).value)} />
           </label>
-          <div class="row wrap">{CUES.map((c) => <button key={c} class="chip" aria-pressed={cue === c} onClick={() => setCue(c)}>{c}</button>)}</div>
-          <p class="quiet small" style={{ marginTop: '14px' }}>Tip: put the same sentence in your phone's Reminders app. Re:Fun cannot send reminders.</p>
-          <button class="btn main" style={{ marginTop: '10px' }} onClick={async () => { await finish(); setStep(3); }}>Next</button>
+          <p class="quiet small">Put the same sentence in your phone's Reminders app too. Re:Fun cannot send reminders.</p>
+          <button class="btn main" style={{ marginTop: '10px' }} disabled={!cue.trim()} onClick={async () => { await finish(); setStep(3); }}>Next</button>
         </>
       )}
       {step === 3 && (

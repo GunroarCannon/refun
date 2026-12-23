@@ -5,7 +5,8 @@ import type { PeepLook } from '../data/settings';
 import { PeepImg, lookFromPeep } from '../ui/Peep';
 import { go, useStore } from './store';
 
-const HEADS = 'afro bangs bangs2 bantuKnots bear bun bun2 buns cornrows cornrows2 dreads1 dreads2 flatTop flatTopLong grayBun grayMedium grayShort hatBeanie hatHip hijab long longAfro longBangs longCurly medium1 medium2 medium3 mediumBangs mediumBangs2 mediumBangs3 mediumStraight mohawk mohawk2 noHair1 noHair2 noHair3 pomp shaved1 shaved2 shaved3 short1 short2 short3 short4 short5 turban twists twists2'.split(' ');
+// Styles that read well at phone size. Left out: hats, grey styles for older people, the half-shaved and one-sided ones.
+const HEADS = 'bantuKnots cornrows cornrows2 afro longAfro twists twists2 dreads1 dreads2 buns bun bun2 hijab turban longCurly medium1 medium2 medium3 mediumBangs mediumBangs3 mediumStraight bangs bangs2 longBangs short1 short2 short3 short5 shaved1 shaved2 flatTop flatTopLong pomp mohawk noHair1'.split(' ');
 const FACES = ['smile', 'calm', 'cheeky', 'smileBig', 'cute', 'driven', 'explaining', 'serious', 'solemn', 'awe', 'smileTeethGap', 'eyesClosed'];
 // A wide range of real skin tones, with no "default" one.
 const SKIN = ['#3b2219', '#4f2d1f', '#694d3d', '#7a4a2b', '#8d5524', '#ae5d29', '#c68642', '#d08b5b', '#e0ac69', '#edb98a', '#f1c27d', '#ffdbb4'];

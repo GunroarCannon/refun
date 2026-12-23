@@ -1,6 +1,5 @@
 // First time in Safari: studying is blocked until it is installed, because progress made in the
 // Safari tab does not carry over to the installed app (docs/03, docs/07 trap 1).
-import { IconAddSquare, IconShare } from '../ui/icons';
 import { setKV } from '../data/repo';
 
 export function isInstalled(): boolean {
@@ -8,36 +7,83 @@ export function isInstalled(): boolean {
   return nav.standalone === true || window.matchMedia?.('(display-mode: standalone)').matches;
 }
 
+const ink = '#141414';
+
+/** Safari's bottom bar, with Share circled. */
+function PicShare() {
+  return (
+    <svg viewBox="0 0 280 96" width="100%" role="img" aria-label="Safari's bottom bar with the Share button circled">
+      <rect x="8" y="6" width="264" height="84" rx="18" fill="#fff" stroke={ink} stroke-width="3" />
+      <rect x="30" y="18" width="220" height="24" rx="12" fill="#eee" stroke={ink} stroke-width="2" />
+      <text x="140" y="35" text-anchor="middle" font-size="12" font-weight="700" fill="#555">refun</text>
+      {[48, 92, 184, 228].map((x) => <rect key={x} x={x - 8} y="58" width="16" height="16" rx="4" fill="none" stroke="#999" stroke-width="2.5" />)}
+      <g transform="translate(128 52)" fill="none" stroke={ink} stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M12 3v14M7 8l5-5 5 5" /><path d="M5 12H3v12h18V12h-2" />
+      </g>
+      <circle cx="140" cy="66" r="20" fill="none" stroke="#C62F36" stroke-width="3.5" stroke-dasharray="5 4" />
+    </svg>
+  );
+}
+
+/** The share sheet, with "Add to Home Screen" picked out. */
+function PicAdd() {
+  return (
+    <svg viewBox="0 0 280 96" width="100%" role="img" aria-label="The share menu with Add to Home Screen picked out">
+      <rect x="8" y="6" width="264" height="84" rx="18" fill="#fff" stroke={ink} stroke-width="3" />
+      <rect x="22" y="16" width="236" height="20" rx="8" fill="#f1f1f1" />
+      <text x="34" y="30" font-size="11" font-weight="700" fill="#777">Copy</text>
+      <rect x="18" y="42" width="244" height="36" rx="10" fill="#FFC81E" stroke={ink} stroke-width="3" />
+      <text x="34" y="65" font-size="14" font-weight="800" fill={ink}>Add to Home Screen</text>
+      <g transform="translate(226 48)" fill="none" stroke={ink} stroke-width="2.6"><rect x="1" y="1" width="22" height="22" rx="5" /><path d="M12 6v12M6 12h12" /></g>
+    </svg>
+  );
+}
+
+/** The last screen, with Add circled and the new icon. */
+function PicDone() {
+  return (
+    <svg viewBox="0 0 280 96" width="100%" role="img" aria-label="Tap Add at the top right, and the Re:Fun icon appears">
+      <rect x="8" y="6" width="264" height="84" rx="18" fill="#fff" stroke={ink} stroke-width="3" />
+      <text x="26" y="30" font-size="12" font-weight="700" fill="#777">Cancel</text>
+      <text x="226" y="30" font-size="13" font-weight="800" fill={ink}>Add</text>
+      <circle cx="239" cy="26" r="18" fill="none" stroke="#C62F36" stroke-width="3.5" stroke-dasharray="5 4" />
+      <rect x="26" y="42" width="40" height="40" rx="10" fill="#FFC81E" stroke={ink} stroke-width="3" />
+      <text x="33" y="68" font-size="15" font-weight="900" fill={ink}>Re:</text>
+      <text x="78" y="62" font-size="14" font-weight="800" fill={ink}>Re:Fun</text>
+    </svg>
+  );
+}
+
+const STEPS = [
+  { pic: <PicShare />, title: 'Tap Share', text: 'In Safari, the square with an arrow, at the bottom of the screen.' },
+  { pic: <PicAdd />, title: 'Tap Add to Home Screen', text: 'Scroll down the list to find it. Tap Edit Actions or View More if it is hidden.' },
+  { pic: <PicDone />, title: 'Tap Add', text: 'Then close Safari and open Re:Fun from its new icon.' },
+];
+
 export function Install({ onComputer }: { onComputer: () => void }) {
   return (
-    <main class="screen bare">
-      <div class="row" style={{ gap: '14px', marginTop: '10px' }}>
-        <img src={`${import.meta.env.BASE_URL}icon-192.png`} width={64} height={64} alt="" style={{ borderRadius: '16px', border: '2.5px solid var(--ink)' }} />
-        <h1 style={{ margin: 0 }}>Re:Fun</h1>
+    <main class="screen bare install">
+      <div class="install-hero">
+        <img class="install-icon floaty" src={`${import.meta.env.BASE_URL}icon-192.png`} width={96} height={96} alt="" />
+        <div>
+          <div class="kicker">One minute, once</div>
+          <h1 style={{ margin: '2px 0 0' }}>Put Re:Fun on your Home Screen</h1>
+        </div>
       </div>
-      <h2>Put it on your Home Screen first</h2>
-      <p>Then it works with no data and no light, and your progress stays safe. Progress made here in Safari does not carry over, so start studying from the icon.</p>
-      <ol class="steps">
-        <li>
-          <span class="pic" aria-hidden="true">
-            <svg viewBox="0 0 120 70" width="100%"><rect x="4" y="4" width="112" height="62" rx="10" fill="none" stroke="currentColor" stroke-width="2.5" /><line x1="4" y1="46" x2="116" y2="46" stroke="currentColor" stroke-width="2" /><g transform="translate(48 47) scale(0.9)"><path d="M12 3v12M8 7l4-4 4 4M6 11H5v10h14V11h-1" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /></g><circle cx="60" cy="57" r="13" fill="none" stroke="var(--wrong)" stroke-width="2.5" /></svg>
-          </span>
-          <span><b>1.</b> In Safari, tap Share <span style={{ display: 'inline-block', width: '22px', verticalAlign: 'middle' }}><IconShare /></span> at the bottom of the screen (on iPad, the top).</span>
-        </li>
-        <li>
-          <span class="pic" aria-hidden="true">
-            <svg viewBox="0 0 120 70" width="100%"><rect x="4" y="8" width="112" height="22" rx="6" fill="none" stroke="currentColor" stroke-width="2" /><rect x="4" y="36" width="112" height="26" rx="6" fill="var(--loud)" stroke="currentColor" stroke-width="2.5" /><text x="10" y="53" font-size="9" font-weight="800" fill="#141414">Add to Home Screen</text><g transform="translate(94 41) scale(0.65)"><rect x="4" y="4" width="16" height="16" rx="3" fill="none" stroke="#141414" stroke-width="2.5" /><path d="M12 8v8M8 12h8" stroke="#141414" stroke-width="2.5" /></g></svg>
-          </span>
-          <span><b>2.</b> Scroll down and tap <b>Add to Home Screen</b> <span style={{ display: 'inline-block', width: '22px', verticalAlign: 'middle' }}><IconAddSquare /></span>. If you cannot see it, tap <b>View More</b> first.</span>
-        </li>
-        <li>
-          <span class="pic" aria-hidden="true">
-            <svg viewBox="0 0 120 70" width="100%"><rect x="4" y="4" width="112" height="62" rx="10" fill="none" stroke="currentColor" stroke-width="2.5" /><text x="84" y="22" font-size="12" font-weight="800" fill="currentColor">Add</text><circle cx="95" cy="18" r="14" fill="none" stroke="var(--wrong)" stroke-width="2.5" /><rect x="14" y="32" width="26" height="26" rx="6" fill="#FFC81E" stroke="currentColor" stroke-width="2" /><text x="18" y="50" font-size="11" font-weight="800" fill="#141414">Re:</text></svg>
-          </span>
-          <span><b>3.</b> Tap <b>Add</b> at the top. Then close Safari and open Re:Fun from your Home Screen.</span>
-        </li>
+      <p class="lead">Then it opens like an app, works with no data and no light, and keeps your progress safe.</p>
+      <ol class="install-steps stagger">
+        {STEPS.map((s, i) => (
+          <li key={i} class="card install-step">
+            <span class="step-badge" aria-hidden="true">{i + 1}</span>
+            <div class="step-pic">{s.pic}</div>
+            <b class="step-title">{s.title}</b>
+            <p class="quiet small" style={{ margin: '2px 0 0' }}>{s.text}</p>
+          </li>
+        ))}
       </ol>
-      <p class="quiet small">Opening it once with data saves everything it needs. After that, no internet is needed.</p>
+      <div class="install-note">
+        <b>Why not study here?</b> Answers saved in this Safari tab stay in the tab. The Home Screen app keeps its own, so start from the icon.
+      </div>
       <button class="linkbtn" onClick={async () => { await setKV('computerMode', true); onComputer(); }}>I am on a computer, for a mock</button>
     </main>
   );

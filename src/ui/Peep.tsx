@@ -9,7 +9,7 @@ const cache = new Map<string, string>();
 
 function load() {
   lib = lib ?? Promise.all([import('@dicebear/core'), import('@dicebear/open-peeps')]).then(([core, style]) => ({
-    draw: (look: Look) => core.createAvatar(style, { seed: 'refun', facialHairProbability: 0, maskProbability: 0, accessoriesProbability: 0, ...look } as never).toDataUri(),
+    draw: (look: Look) => core.createAvatar(style, { seed: 'refun', facialHairProbability: 0, maskProbability: 0, accessoriesProbability: 0, scale: 82, translateY: 4, ...look } as never).toDataUri(),
   }));
   return lib;
 }
