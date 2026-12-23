@@ -6,6 +6,7 @@ import { questionById } from '../data/content';
 import { CastFace, line } from '../ui/Cast';
 import { QuestionView } from '../ui/QuestionView';
 import { makeAttempt } from '../app/actions';
+import { sound } from '../ui/sound';
 import { useStore } from '../app/store';
 import { GameEnd, GameShell, type Missed } from './common';
 
@@ -58,7 +59,7 @@ export function VillagePeople() {
 
   const q = questionById.get(queue[0])!;
   return (
-    <GameShell title="Village People" loud={q.subject}>
+    <GameShell title="Village People" loud={q.subject} quiet>
       <p class="small quiet">Marks back: {back} of {total}</p>
       <QuestionView
         key={key}
@@ -76,7 +77,7 @@ export function VillagePeople() {
         }}
         onNext={() => {
           const [head, ...rest] = queue;
-          if (last) { setBack(back + 1); setQueue(rest); } else setQueue([...rest, head]);
+          if (last) { setBack(back + 1); setQueue(rest); sound.coin(); } else setQueue([...rest, head]);
           setLast(null);
           setKey(key + 1);
         }}

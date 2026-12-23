@@ -33,7 +33,7 @@ export function WhichFormula() {
   }
   const q = formulaQuestions.find((x) => x.id === items[i])!;
   return (
-    <GameShell title="Which Formula?" loud={q.subject}>
+    <GameShell title="Which Formula?" loud={q.subject} quiet>
       <div class="spread small quiet"><span>{i + 1} of {items.length}</span>{timed && <span>{Math.max(0, Math.ceil((endAt - clock) / 1000))} s</span>}</div>
       <QuestionView key={`${round}-${i}`} q={q} seed={`wf${round}`} humour={store.settings.humour} compact
         onAnswered={async (a) => {

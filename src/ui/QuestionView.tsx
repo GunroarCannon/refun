@@ -7,7 +7,11 @@ import type { Humour } from '../data/settings';
 import { castById } from '../data/content';
 import { RichText } from './RichText';
 import { CastFace, line } from './Cast';
-import { sound } from './sound';
+import { say, sound } from './sound';
+import { plainText } from '../core/markup';
+
+/** Oral English: after answering she can hear the words in the phone's own voice. */
+const ORAL = new Set(['E8', 'E9', 'E10', 'E11']);
 
 export interface Answered {
   chosen: string;
@@ -132,8 +136,8 @@ export function QuestionView({ q, seed, recallFirst, askSure, fade = 2, humour, 
           <div class={`split${correct ? '' : ' two'}`} role="status">
             {!correct && picked && (
               <div class="half ink">
-                <div class="verdict"><span aria-hidden="true">x</span> Not this one</div>
-                <h3>You said <RichText text={picked.text} /></h3>
+                <div class="verdict"><span aria-hidden="true">x</span> Your answer</div>
+                <h3><RichText text={picked.text} /></h3>
                 <p><RichText text={another && picked.why2 ? picked.why2 : picked.why} /></p>
                 {castId && !compact && (
                   <div class="castpeek">
@@ -147,12 +151,15 @@ export function QuestionView({ q, seed, recallFirst, askSure, fade = 2, humour, 
               </div>
             )}
             <div class="half paperhalf">
-              <div class="verdict"><span aria-hidden="true">{correct ? '\u2713' : '\u2192'}</span> {correct ? 'Right' : 'The answer'}</div>
-              <h3>{correct ? 'Yes. ' : 'It is '}<RichText text={right.text} /></h3>
+              <div class="verdict"><span aria-hidden="true">{correct ? '\u2713' : '\u2192'}</span> {correct ? 'Right' : 'The right answer'}</div>
+              <h3><RichText text={right.text} /></h3>
               <p><RichText text={right.why} /></p>
             </div>
           </div>
           <div class="row wrap" style={{ marginTop: '6px' }}>
+            {ORAL.has(q.topic) && 'speechSynthesis' in window && (
+              <button class="linkbtn" onClick={() => say(q.options.map((o) => plainText(o.text)).filter((t) => t.split(' ').length <= 3).join('. ') || plainText(right.text))}>Hear the words</button>
+            )}
             {!correct && picked?.why2 && !another && <button class="linkbtn" onClick={() => setAnother(true)}>Explain it another way</button>}
             {onReport && (reported ? <span class="small quiet">Saved. Thank you.</span> : <button class="linkbtn" onClick={() => { onReport(chosen); setReported(true); }}>This looks wrong</button>)}
           </div>

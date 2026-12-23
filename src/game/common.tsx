@@ -1,12 +1,14 @@
+import { useEffect } from 'preact/hooks';
+import { sound } from '../ui/sound';
 import type { ComponentChildren } from 'preact';
 import { IconClose } from '../ui/icons';
 import { go } from '../app/store';
 
 export interface Missed { text: string; answer: string; why: string }
 
-export function GameShell({ title, children, loud = 'app' }: { title: string; children: ComponentChildren; loud?: string }) {
+export function GameShell({ title, children, loud = 'app', quiet }: { title: string; children: ComponentChildren; loud?: string; quiet?: boolean }) {
   return (
-    <main class="screen bare" style={{ ['--loud' as string]: `var(--${loud})` }}>
+    <main class="screen bare" data-quiet={quiet ? '' : undefined} style={{ ['--loud' as string]: `var(--${loud})` }}>
       <div class="qtop">
         <button class="quit" aria-label="Leave the game" onClick={() => go('play')}><IconClose /></button>
         <b>{title}</b>
@@ -18,6 +20,7 @@ export function GameShell({ title, children, loud = 'app' }: { title: string; ch
 
 /** Every game ends with the why for anything missed (docs/05). */
 export function GameEnd({ headline, missed, again }: { headline: string; missed: Missed[]; again: () => void }) {
+  useEffect(() => { sound.done(); }, []);
   return (
     <div class="stack">
       <h1>{headline}</h1>

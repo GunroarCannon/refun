@@ -14,6 +14,7 @@ import { CastSays, line } from '../ui/Cast';
 import { Confetti } from '../ui/Confetti';
 import { IconClose } from '../ui/icons';
 import { QuestionView } from '../ui/QuestionView';
+import { sound } from '../ui/sound';
 import { makeAttempt, startSession } from './actions';
 import { go, now, useStore } from './store';
 
@@ -69,7 +70,7 @@ export function Session({ id }: { id: string }) {
 
   const total = s.items.length;
   return (
-    <main class="screen bare" style={{ ['--loud' as string]: `var(--${q.subject})` }}>
+    <main class="screen bare" data-quiet style={{ ['--loud' as string]: `var(--${q.subject})` }}>
       <div class="qtop">
         <button class="quit" aria-label="Stop for now" onClick={() => go('today')}><IconClose /></button>
         <div class="progress" role="progressbar" aria-valuemin={0} aria-valuemax={total} aria-valuenow={s.position}><i style={{ width: `${(s.position / total) * 100}%` }} /></div>
@@ -107,7 +108,7 @@ function SessionEnd({ s, before, earlier }: { s: SavedSession; before: Map<strin
   const after = allStatuses(store.attempts, topics.map((t) => t.code));
   const newlySolid = [...after.entries()].filter(([code, st]) => st === 'solid' && before.get(code) !== 'solid').map(([code]) => topicByCode.get(code)!.title);
 
-  useEffect(() => { if (s.status !== 'done') void saveSession({ ...s, status: 'done' }); }, []);
+  useEffect(() => { if (s.status !== 'done') void saveSession({ ...s, status: 'done' }); (newlySolid.length ? sound.fanfare : sound.done)(); }, []);
 
   if (s.kind === 'lookaround') {
     return (

@@ -88,7 +88,7 @@ export function MockRun({ id }: { id: string }) {
 
   return (
     <div class="hall">
-      <main class="screen bare">
+      <main class="screen bare" data-quiet>
         <div class="hallbar">
           <b>{m.label}</b>
           <span class="timer" aria-label="Time left">{formatClock(left)}</span>

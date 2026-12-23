@@ -44,7 +44,7 @@ export function TwoDoors() {
   async function pickSide(side: 'left' | 'right') {
     if (feedback) return;
     const ok = side === item.side;
-    sound.tap();
+    sound.door();
     await store.record(makeAttempt({ id: `${deck!.id}:${item.id}`, skill: deck!.skill, topic: deck!.topic, subject: deck!.subject }, { chosen: side, correct: ok, sure: null }, { day: store.today, source: 'game' }));
     const doorName = item.side === 'left' ? deck!.left.label : deck!.right.label;
     if (!ok) setMissed((m) => [...m, { text: item.text, answer: doorName, why: item.why }]);

@@ -7,6 +7,7 @@ import './styles.css';
 import { App } from './app/App';
 import { StoreProvider } from './app/store';
 import { registerPWA } from './app/pwa';
+import { installTapSounds } from './ui/sound';
 
 // Keep the last error for the "Show details" page, so she can send it.
 window.addEventListener('error', (e) => { try { localStorage.setItem('refun-last-error', `${new Date().toISOString()} ${e.message}`); } catch { /* full */ } });
@@ -14,3 +15,4 @@ window.addEventListener('unhandledrejection', (e) => { try { localStorage.setIte
 
 render(<StoreProvider><App /></StoreProvider>, document.getElementById('app')!);
 void registerPWA();
+installTapSounds();
