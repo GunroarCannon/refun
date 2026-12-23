@@ -1,16 +1,230 @@
 {
   "note": "Names, lines and looks live here so anything can be swapped without touching code (docs/04). If a name matches someone she knows, change it. Art: Open Peeps by Pablo Stanley (CC0), drawn with the @dicebear/open-peeps package until the prepared smartpants busts are copied in.",
   "characters": [
-    { "id": "bisi", "name": "Bisi", "is": "The guide. Has already done this, and is slightly too relaxed about it.", "look": { "head": ["bantuKnots"], "face": ["calm"], "skinColor": ["ae5d29"], "headContrastColor": ["2c1b18"], "clothingColor": ["ffcf77"] } },
-    { "id": "inspector", "name": "Inspector Why", "is": "Curiosity. Hosts Case File.", "look": { "head": ["hatHip"], "face": ["smileLOL"], "skinColor": ["694d3d"], "headContrastColor": ["2c1b18"], "clothingColor": ["8fa7df"] } },
-    { "id": "units", "name": "Madam Units", "is": "Forgetting units or conversions.", "look": { "head": ["bun2"], "face": ["suspicious"], "skinColor": ["d08b5b"], "headContrastColor": ["4a312c"], "clothingColor": ["e78276"] } },
-    { "id": "sure", "name": "Aunty Sure", "is": "Overconfidence.", "look": { "head": ["afro"], "face": ["cheeky"], "skinColor": ["ae5d29"], "headContrastColor": ["2c1b18"], "clothingColor": ["e279c7"], "accessories": ["sunglasses"], "accessoriesProbability": 100 } },
-    { "id": "almost", "name": "Mr Almost", "is": "Falling for the first option that looks nice.", "look": { "head": ["short3"], "face": ["lovingGrin1"], "skinColor": ["694d3d"], "headContrastColor": ["2c1b18"], "clothingColor": ["9ddadb"] } },
-    { "id": "skim", "name": "Skim", "is": "Not reading the whole question.", "look": { "head": ["mediumBangs"], "face": ["blank"], "skinColor": ["edb98a"], "headContrastColor": ["a55728"], "clothingColor": ["78e185"] } },
-    { "id": "lastminute", "name": "Last-Minute", "is": "Cramming.", "look": { "head": ["dreads1"], "face": ["hectic"], "skinColor": ["694d3d"], "headContrastColor": ["2c1b18"], "clothingColor": ["fdea6b"] } },
-    { "id": "fiveminutes", "name": "Five Minutes", "is": "Drifting off.", "look": { "head": ["flatTop"], "face": ["tired"], "skinColor": ["ae5d29"], "headContrastColor": ["2c1b18"], "clothingColor": ["8fa7df"] } },
-    { "id": "village", "name": "Village People", "is": "Every question she has missed, still following her.", "look": { "head": ["shaved2"], "face": ["cyclops"], "skinColor": ["d08b5b"], "headContrastColor": ["2c1b18"], "clothingColor": ["e78276"] } },
-    { "id": "village2", "name": "Village People", "is": "The other one.", "look": { "head": ["mohawk"], "face": ["angryWithFang"], "skinColor": ["694d3d"], "headContrastColor": ["2c1b18"], "clothingColor": ["9ddadb"] } }
+    {
+      "id": "bisi",
+      "name": "Bisi",
+      "is": "The guide. Has already done this, and is slightly too relaxed about it.",
+      "look": {
+        "head": [
+          "bantuKnots"
+        ],
+        "face": [
+          "calm"
+        ],
+        "skinColor": [
+          "ae5d29"
+        ],
+        "headContrastColor": [
+          "2c1b18"
+        ],
+        "clothingColor": [
+          "ffcf77"
+        ]
+      }
+    },
+    {
+      "id": "inspector",
+      "name": "Inspector Why",
+      "is": "Curiosity. Hosts Case File.",
+      "look": {
+        "head": [
+          "hatHip"
+        ],
+        "face": [
+          "smileLOL"
+        ],
+        "skinColor": [
+          "694d3d"
+        ],
+        "headContrastColor": [
+          "2c1b18"
+        ],
+        "clothingColor": [
+          "8fa7df"
+        ]
+      }
+    },
+    {
+      "id": "units",
+      "name": "Madam Units",
+      "is": "Forgetting units or conversions.",
+      "look": {
+        "head": [
+          "bun2"
+        ],
+        "face": [
+          "suspicious"
+        ],
+        "skinColor": [
+          "d08b5b"
+        ],
+        "headContrastColor": [
+          "4a312c"
+        ],
+        "clothingColor": [
+          "e78276"
+        ]
+      }
+    },
+    {
+      "id": "sure",
+      "name": "Aunty Sure",
+      "is": "Overconfidence.",
+      "look": {
+        "head": [
+          "afro"
+        ],
+        "face": [
+          "cheeky"
+        ],
+        "skinColor": [
+          "ae5d29"
+        ],
+        "headContrastColor": [
+          "2c1b18"
+        ],
+        "clothingColor": [
+          "e279c7"
+        ],
+        "accessories": [
+          "sunglasses"
+        ],
+        "accessoriesProbability": 100
+      }
+    },
+    {
+      "id": "almost",
+      "name": "Mr Almost",
+      "is": "Falling for the first option that looks nice.",
+      "look": {
+        "head": [
+          "short3"
+        ],
+        "face": [
+          "lovingGrin1"
+        ],
+        "skinColor": [
+          "694d3d"
+        ],
+        "headContrastColor": [
+          "2c1b18"
+        ],
+        "clothingColor": [
+          "9ddadb"
+        ]
+      }
+    },
+    {
+      "id": "skim",
+      "name": "Skim",
+      "is": "Not reading the whole question.",
+      "look": {
+        "head": [
+          "mediumBangs"
+        ],
+        "face": [
+          "blank"
+        ],
+        "skinColor": [
+          "edb98a"
+        ],
+        "headContrastColor": [
+          "a55728"
+        ],
+        "clothingColor": [
+          "78e185"
+        ]
+      }
+    },
+    {
+      "id": "lastminute",
+      "name": "Last-Minute",
+      "is": "Cramming.",
+      "look": {
+        "head": [
+          "dreads1"
+        ],
+        "face": [
+          "hectic"
+        ],
+        "skinColor": [
+          "694d3d"
+        ],
+        "headContrastColor": [
+          "2c1b18"
+        ],
+        "clothingColor": [
+          "fdea6b"
+        ]
+      }
+    },
+    {
+      "id": "fiveminutes",
+      "name": "Five Minutes",
+      "is": "Drifting off.",
+      "look": {
+        "head": [
+          "flatTop"
+        ],
+        "face": [
+          "tired"
+        ],
+        "skinColor": [
+          "ae5d29"
+        ],
+        "headContrastColor": [
+          "2c1b18"
+        ],
+        "clothingColor": [
+          "8fa7df"
+        ]
+      }
+    },
+    {
+      "id": "village",
+      "name": "Village People",
+      "is": "Every question she has missed, still following her.",
+      "look": {
+        "head": [
+          "shaved2"
+        ],
+        "face": [
+          "cyclops"
+        ],
+        "skinColor": [
+          "d08b5b"
+        ],
+        "headContrastColor": [
+          "2c1b18"
+        ],
+        "clothingColor": [
+          "e78276"
+        ]
+      }
+    },
+    {
+      "id": "village2",
+      "name": "Village People",
+      "is": "The other one.",
+      "look": {
+        "head": [
+          "mohawk"
+        ],
+        "face": [
+          "angryWithFang"
+        ],
+        "skinColor": [
+          "694d3d"
+        ],
+        "headContrastColor": [
+          "2c1b18"
+        ],
+        "clothingColor": [
+          "9ddadb"
+        ]
+      }
+    }
   ],
   "lines": {
     "home": [
@@ -82,7 +296,11 @@
       "The question was longer than I thought.",
       "Read it to the full stop. Noted."
     ],
-    "solid": ["{topic}: handled.", "{topic}: sorted.", "{topic}: done and dusted."],
+    "solid": [
+      "{topic}: handled.",
+      "{topic}: sorted.",
+      "{topic}: done and dusted."
+    ],
     "villageStart": [
       "They took {n} marks this week. Time to collect.",
       "{n} marks went missing. We know who has them."
@@ -94,6 +312,112 @@
     "caseIntro": [
       "Another mystery. Bring your brain.",
       "Clues first. Guessing later. Or never."
+    ],
+    "rivalWin": [
+      "Ah. You were ready today. Rematch tomorrow.",
+      "Fine. I am going back to my notes.",
+      "You have been practising. I can tell.",
+      "Noted. I will remember this one.",
+      "Okay, okay. Well done."
+    ],
+    "rivalLose": [
+      "I revised this last night. Your turn tomorrow.",
+      "Close one. Same time tomorrow?",
+      "I only won because of {topic}. You know what to do.",
+      "Not bad at all. I am still getting smarter, though.",
+      "Good game. The misses are on your list now."
+    ],
+    "rivalDraw": [
+      "Level. Nobody goes home happy.",
+      "A draw. Tomorrow decides it."
+    ],
+    "rivalNews": [
+      "{name} spent this morning on {topic}.",
+      "{name} says {topic} is easy now. We will see.",
+      "{name} did two sessions on {topic} today."
     ]
-  }
+  },
+  "rivals": [
+    {
+      "id": "tobi",
+      "name": "Tobi",
+      "about": "Loves physics. Thinks English will sort itself out.",
+      "start": 0.42,
+      "perWeek": 0.035,
+      "cap": 0.86,
+      "strong": "physics",
+      "weak": "english",
+      "look": {
+        "head": [
+          "short2"
+        ],
+        "face": [
+          "driven"
+        ],
+        "skinColor": [
+          "694d3d"
+        ],
+        "headContrastColor": [
+          "2c1b18"
+        ],
+        "clothingColor": [
+          "8fa7df"
+        ]
+      }
+    },
+    {
+      "id": "zainab",
+      "name": "Zainab",
+      "about": "Steady. Revises every day, even on Sundays.",
+      "start": 0.5,
+      "perWeek": 0.03,
+      "cap": 0.88,
+      "strong": "biology",
+      "weak": "physics",
+      "look": {
+        "head": [
+          "hijab"
+        ],
+        "face": [
+          "calm"
+        ],
+        "skinColor": [
+          "ae5d29"
+        ],
+        "headContrastColor": [
+          "2c1b18"
+        ],
+        "clothingColor": [
+          "78e185"
+        ]
+      }
+    },
+    {
+      "id": "kelechi",
+      "name": "Kelechi",
+      "about": "Fast and very sure. Sometimes too sure.",
+      "start": 0.38,
+      "perWeek": 0.045,
+      "cap": 0.9,
+      "strong": "chemistry",
+      "weak": "biology",
+      "look": {
+        "head": [
+          "dreads2"
+        ],
+        "face": [
+          "cheeky"
+        ],
+        "skinColor": [
+          "d08b5b"
+        ],
+        "headContrastColor": [
+          "2c1b18"
+        ],
+        "clothingColor": [
+          "e78276"
+        ]
+      }
+    }
+  ]
 }

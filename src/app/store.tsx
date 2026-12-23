@@ -36,6 +36,11 @@ export function todayDay(): string {
   return localDay(new Date(now()));
 }
 
+/** The day she started: rivals count their weeks from here. */
+export function startedOn(attempts: Attempt[], today: string): string {
+  return attempts.reduce((m, a) => (a.day < m ? a.day : m), today);
+}
+
 export function applyLook(s: Settings) {
   const root = document.documentElement;
   const p = PALETTES.find((x) => x.id === s.palette) ?? PALETTES[0];

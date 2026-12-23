@@ -2,10 +2,12 @@
 import { useEffect, useState } from 'preact/hooks';
 import { addDays, daysBetween, mondayOf, prettyDay } from '../core/dates';
 import { dueReviews } from '../core/ladder';
-import { suggestTopic } from '../core/plan';
+import { plannedThisWeek, suggestTopic } from '../core/plan';
+import { hash } from '../core/random';
+import { rivalNews } from '../core/rivals';
 import { topicStatus } from '../core/status';
 import { SUBJECT_NAMES } from '../core/types';
-import { practice, readyCount, skillWeight, topicByCode, topics } from '../data/content';
+import { practice, readyCount, rivals, skillWeight, topicByCode, topics } from '../data/content';
 import type { SavedSession } from '../data/db';
 import { getKV, runningSession, setKV } from '../data/repo';
 import { CastSays, line } from '../ui/Cast';
@@ -44,6 +46,9 @@ export function Home() {
   useEffect(() => { if (showSleep) void setKV('sleepNudge', today); }, [showSleep]);
 
   const weekday = (new Date(now()).getDay() + 6) % 7;
+  const rival = rivals.length ? rivals[hash(today) % rivals.length] : null;
+  const newsTopic = rival ? rivalNews(rival, plannedThisWeek(today).filter((c) => topicByCode.has(c)), today) : null;
+  const news = rival ? (newsTopic ? line('rivalNews', today, { name: rival.name, topic: topicByCode.get(newsTopic)!.title }) : `${rival.name} is revising. They get a bit smarter every week.`) : '';
   const humour = settings.humour;
   const bisiLine = showSleep ? line('sleep', today) : gap >= 3 ? line('backAfterGap', today) : line('home', today);
 
@@ -52,8 +57,8 @@ export function Home() {
       <main class="screen">
         <div class="spread">
           <div>
-            <div class="days">{left > 0 ? left : 0}</div>
-            <div class="quiet">{left === 1 ? 'day to the exam' : 'days to the exam'}</div>
+            <div class="big-number">{left > 0 ? left : 0}</div>
+            <div class="kicker">{left === 1 ? 'DAY TO THE EXAM' : 'DAYS TO THE EXAM'}</div>
           </div>
           <div class="row">
             {settings.peep && <PeepImg look={lookFromPeep(settings.peep)} alt="Your Peep" class="face small" />}
@@ -84,17 +89,30 @@ export function Home() {
               <div class="quiet small">On a computer if you can. Then look through every wrong answer tomorrow.</div>
             </a>
           )}
-          <div>
-            <div class="title" style={{ fontSize: '1.5rem' }}>{t ? t.title : reviews ? 'Reviews' : 'Pick a topic'}</div>
-            <div class="quiet">
-              {t ? `${SUBJECT_NAMES[t.subject]}. ` : ''}
-              {[reviews ? `${Math.min(5, reviews)} to remember` : '', fresh ? `${fresh} on the topic` : '', '5 mixed'].filter(Boolean).join(', ')}
+          <div class="paperstack today-card" style={{ ['--loud' as string]: t ? `var(--${t.subject})` : 'var(--app)' }}>
+            <span class="tag loud">{t ? SUBJECT_NAMES[t.subject] : 'Today'}</span>
+            <div class="title" style={{ fontSize: '1.7rem', margin: '10px 0 4px' }}>{t ? t.title : reviews ? 'Reviews' : 'Pick a topic'}</div>
+            <div class="today-parts">
+              {reviews ? <span><b>{Math.min(5, reviews)}</b> to remember</span> : null}
+              {fresh ? <span><b>{fresh}</b> on the topic</span> : null}
+              <span><b>5</b> mixed</span>
             </div>
+            <button class="btn main" style={{ marginTop: '14px' }} onClick={async () => go(`session/${await startSession(store, topic)}`)} disabled={!practice.length}>Start</button>
           </div>
-          <button class="btn main" onClick={async () => go(`session/${await startSession(store, topic)}`)} disabled={!practice.length}>Start</button>
           <a class="btn quietbtn wide" href="#/topics">Pick something else</a>
           {settings.ifThen && <p class="quiet small center">After {settings.ifThen}, one session.</p>}
         </section>
+
+        {rivals.length > 0 && (
+          <a class="card tapcard rivals-strip" href="#/play/duel" style={{ textDecoration: 'none' }}>
+            <span class="row" style={{ gap: 0 }}>{rivals.map((r, i) => <span key={r.id} style={{ marginLeft: i ? '-12px' : 0 }}><PeepImg look={r.look} alt={r.name} class="face small" /></span>)}</span>
+            <span style={{ flex: 1, minWidth: 0 }}>
+              <span class="kicker">YOUR RIVALS</span>
+              <span style={{ display: 'block' }}>{news}</span>
+            </span>
+            <span class="tag">Duel</span>
+          </a>
+        )}
 
         <h2>This week</h2>
         <div class="week" aria-label="Days studied this week">

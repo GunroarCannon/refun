@@ -2,6 +2,7 @@
 import topicsFile from '../../content/topics.json';
 import castFile from '../../content/cast.json';
 import type { Question, Subject, Topic } from '../core/types';
+import type { Rival } from '../core/rivals';
 
 const SHOWN = new Set(['checked', 'approved']);
 
@@ -47,7 +48,8 @@ export const stressWords = gameFile<StressWord>('stress-test');
 export const caseFiles = gameFile<CaseFile>('case-file');
 
 export interface CastCharacter { id: string; name: string; is: string; look: Record<string, unknown> }
-export const cast = castFile as { characters: CastCharacter[]; lines: Record<string, string[]> };
+export const cast = castFile as unknown as { characters: CastCharacter[]; lines: Record<string, string[]>; rivals: Rival[] };
+export const rivals: Rival[] = cast.rivals ?? [];
 export const castById = new Map(cast.characters.map((c) => [c.id, c]));
 
 export const mockIds: string[] = Object.keys(mockFiles).map((p) => p.split('/').pop()!.replace('.json', '')).sort();
