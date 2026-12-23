@@ -1,0 +1,12 @@
+# JAMB PDFs and other source files. Keep on this computer, do not publish.
+sources/
+
+node_modules/
+dist/
+.env
+.env.*
+*.log
+
+# Backups of the learner's progress
+*.refun-backup.json
+private/

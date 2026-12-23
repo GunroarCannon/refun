@@ -1,0 +1,49 @@
+# 00. Decisions and open questions
+
+To change a decision, edit this file in its own pull request and say why (rule F8).
+
+## Decided
+
+| # | Decision | Why | What would change it |
+|---|---|---|---|
+| 1 | A web app added to the iPhone Home Screen | No Mac, no App Store, no 99 dollars | Nothing in this project |
+| 2 | Not Godot, even though crackd is | A Godot web export is a big download with weaker text, zoom and VoiceOver support. This app is mostly text. We borrow crackd's look, not its engine | A game we truly cannot build with normal web tools |
+| 3 | Vite, Preact and TypeScript | Small download, and very well known, so Claude on GitHub can work on it safely | A serious iPhone bug with no workaround |
+| 4 | No server, no accounts. Everything stays on her phone | Free, private, works offline | Never for v1 |
+| 5 | Public GitHub repository, hosted on GitHub Pages | Free, and Pages on a free account needs a public repository. Nothing private goes in it (rule A6) | You want it private: use Cloudflare Pages, but choose **before** she installs |
+| 6 | The web address is chosen once and never changed | Her progress is tied to the address. A new address starts empty | Only with a backup and restore |
+| 7 | All questions are original | We could not confirm that JAMB past questions may be republished | Written permission |
+| 8 | Practice and mock questions are separate banks | Otherwise a rising mock score may only mean she remembers the question | Never |
+| 9 | A simple review ladder, not an FSRS library | Twelve weeks is too short to tune anything, and a simple rule is easy to test | She keeps using it after the exam |
+| 10 | No "predicted JAMB score" | JAMB does not publish its scaling formula | JAMB publishes it |
+| 11 | Reminders use the phone's own Reminders app | Web push needs a server | We ever add a server |
+| 12 | Follow the current IBASS syllabus, not the July 2025 PDFs | Three of the four subjects changed | A newer file appears |
+| 13 | Cast: the Open Peeps art already prepared for smartpants. Her own Peep: the `@dicebear/open-peeps` package | 24 busts, 168 KB in total, art is CC0. The package has 48 head styles and separate skin, hair and clothes colours | We need a pose or outfit that is missing |
+| 14 | The app is called **Re:Fun**, written `refun` in addresses and file names | The owner chose it | Before the repository is created. The name is part of the web address (decision 6) |
+| 15 | Mostly crackd in look, bouncy with soft sounds, winding road for topics | Your answers, 23 December | You change your mind |
+| 16 | One colour per subject, with six ready-made palettes | Your answer. Ready-made ones stay readable | |
+| 17 | Characters: Open Peeps and her own Peep. No statues, no crackd mascots | Your answer | |
+| 18 | Dry voice, a little Nigerian. A light story thread | Your answer | |
+| 19 | The Friday boss is **Village People** | Your answer | She or the family dislikes it. The name is in `content/cast.json` |
+| 20 | Icon: a bold "Re:" on yellow | Your answer | |
+| 21 | AI study from PDFs, after JAMB, with her own key | Your idea. See [13](13-ai-after-jamb.md) | |
+
+## Questions only you can answer
+
+Work can start without these. The "until then" column is what the plan assumes.
+
+| Question | Until then | Matters by |
+|---|---|---|
+| **Is she registered?** Registration is reported to close 17 January | Not registered | **Now** |
+| Is her fourth subject set really English, Biology, Chemistry, Physics? | Yes, from the PDFs you sent | Now |
+| What is her exam date? | 15 March, the earliest | When the slip is out |
+| Did she choose the official mock on 20 February? | No. We run our own that day | February |
+| Which iPhone, and which iOS version? | iOS 16.4 or newer | First test |
+| Can she use a computer with a keyboard once a week? | Yes, somewhere | 23 January |
+| How much time does she have on a school day? | Two sessions, about 90 minutes in total | Week 1 |
+| How old is she? The AI services in [13](13-ai-after-jamb.md) are for adults | Under 18 | After the exam |
+| Which course and university, and what score do they ask for? | Unknown. No target shown | Week 1 |
+| Does she have *Wounds to Wings* yet? | No | Week 2 |
+| Does she want this app? What does she hate about studying? | Ask her before building past milestone 2 | Early January |
+
+The last one is not a formality. Ten minutes watching her use the first version will teach us more than any document here.

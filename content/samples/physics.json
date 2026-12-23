@@ -1,0 +1,435 @@
+[
+  {
+    "id": "phy-0001",
+    "subject": "physics",
+    "topic": "P3",
+    "skill": "motion-equations",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "A car starts from rest and accelerates uniformly at 2 m/s^2^ for 5 s. How far does it travel?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "25 m",
+        "why": "s = ut + ½at^2^ = 0 + ½ x 2 x 25 = 25 m."
+      },
+      {
+        "id": "o2",
+        "text": "10 m",
+        "why": "That is the final speed, v = at. The question asks for distance.",
+        "cast": "almost"
+      },
+      {
+        "id": "o3",
+        "text": "50 m",
+        "why": "The ½ in ½at^2^ was left out."
+      },
+      {
+        "id": "o4",
+        "text": "5 m",
+        "why": "The time was not squared."
+      }
+    ],
+    "answer": "o1",
+    "hint": "It starts from rest, so u = 0.",
+    "calc": {
+      "expr": "0.5*2*5**2",
+      "value": 25,
+      "unit": "m"
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "draft"
+  },
+  {
+    "id": "phy-0002",
+    "subject": "physics",
+    "topic": "P3",
+    "skill": "projectile-height",
+    "bank": "practice",
+    "difficulty": 3,
+    "stem": "A ball is thrown from level ground at 20 m/s, at 30° to the horizontal. What is its greatest height? (g = 10 m/s^2^)",
+    "options": [
+      {
+        "id": "o1",
+        "text": "5 m",
+        "why": "Only the vertical part lifts it: 20 sin 30° = 10 m/s. Then H = 10^2^/(2 x 10) = 5 m."
+      },
+      {
+        "id": "o2",
+        "text": "10 m",
+        "why": "The 2 in H = u^2^ sin^2^θ/2g was left out."
+      },
+      {
+        "id": "o3",
+        "text": "15 m",
+        "why": "That uses cos 30°, which is the horizontal part."
+      },
+      {
+        "id": "o4",
+        "text": "20 m",
+        "why": "That uses the whole 20 m/s, as if it were thrown straight up."
+      }
+    ],
+    "answer": "o1",
+    "hint": "Find the vertical part of the velocity first.",
+    "calc": {
+      "expr": "(20*sin(radians(30)))**2/(2*10)",
+      "value": 5,
+      "unit": "m"
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "draft"
+  },
+  {
+    "id": "phy-0003",
+    "subject": "physics",
+    "topic": "P8",
+    "skill": "machine-efficiency",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "A machine with a velocity ratio of 5 uses an effort of 100 N to lift a load of 400 N. What is its efficiency?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "80%",
+        "why": "MA = 400/100 = 4. Efficiency = MA/VR x 100 = 4/5 x 100 = 80%."
+      },
+      {
+        "id": "o2",
+        "text": "125%",
+        "why": "The fraction is upside down. No machine can be more than 100% efficient."
+      },
+      {
+        "id": "o3",
+        "text": "25%",
+        "why": "That is effort divided by load. The velocity ratio was not used."
+      },
+      {
+        "id": "o4",
+        "text": "20%",
+        "why": "That is 1/VR. The load and effort were not used."
+      }
+    ],
+    "answer": "o1",
+    "hint": "Find the mechanical advantage first.",
+    "calc": {
+      "expr": "(400/100)/5*100",
+      "value": 80,
+      "unit": "%"
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "draft"
+  },
+  {
+    "id": "phy-0004",
+    "subject": "physics",
+    "topic": "P11",
+    "skill": "relative-density",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "A stone weighs 50 N in air and 30 N when fully under water. What is its relative density?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "2.5",
+        "why": "Loss of weight = 50 - 30 = 20 N. Relative density = 50/20 = 2.5."
+      },
+      {
+        "id": "o2",
+        "text": "1.67",
+        "why": "That divides by the weight in water. Divide by the loss of weight.",
+        "cast": "almost"
+      },
+      {
+        "id": "o3",
+        "text": "0.4",
+        "why": "The fraction is upside down. A stone sinks, so its value must be above 1."
+      },
+      {
+        "id": "o4",
+        "text": "0.6",
+        "why": "That is weight in water over weight in air."
+      }
+    ],
+    "answer": "o1",
+    "hint": "How much weight did it seem to lose?",
+    "calc": {
+      "expr": "50/(50-30)",
+      "value": 2.5,
+      "unit": ""
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "draft"
+  },
+  {
+    "id": "phy-0005",
+    "subject": "physics",
+    "topic": "P14",
+    "skill": "charles-law",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "A gas fills 300 cm^3^ at 27 °C. It is heated to 127 °C at constant pressure. What is its new volume?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "400 cm^3^",
+        "why": "In kelvin: 300 K and 400 K. V = 300 x 400/300 = 400 cm^3^."
+      },
+      {
+        "id": "o2",
+        "text": "1411 cm^3^",
+        "why": "That uses Celsius. Gas laws need kelvin, so add 273 first.",
+        "cast": "units"
+      },
+      {
+        "id": "o3",
+        "text": "225 cm^3^",
+        "why": "The temperatures are swapped. A heated gas should get bigger."
+      },
+      {
+        "id": "o4",
+        "text": "300 cm^3^",
+        "why": "The pressure is constant here, not the volume.",
+        "cast": "skim"
+      }
+    ],
+    "answer": "o1",
+    "hint": "What must you do to both temperatures?",
+    "calc": {
+      "expr": "300*(127+273)/(27+273)",
+      "value": 400,
+      "unit": "cm^3^"
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "draft"
+  },
+  {
+    "id": "phy-0006",
+    "subject": "physics",
+    "topic": "P15",
+    "skill": "specific-heat",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "How much heat raises the temperature of 2 kg of water from 30 °C to 80 °C? (specific heat capacity of water = 4200 J/kg K)",
+    "options": [
+      {
+        "id": "o1",
+        "text": "420 kJ",
+        "why": "Q = mcΔθ = 2 x 4200 x 50 = 420 000 J = 420 kJ."
+      },
+      {
+        "id": "o2",
+        "text": "672 kJ",
+        "why": "That uses 80 °C. The formula needs the change, 50.",
+        "cast": "almost"
+      },
+      {
+        "id": "o3",
+        "text": "252 kJ",
+        "why": "That uses 30 °C. The formula needs the change, 50."
+      },
+      {
+        "id": "o4",
+        "text": "210 kJ",
+        "why": "The mass was left out."
+      }
+    ],
+    "answer": "o1",
+    "hint": "What is the change in temperature?",
+    "calc": {
+      "expr": "2*4200*(80-30)/1000",
+      "value": 420,
+      "unit": "kJ"
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "draft"
+  },
+  {
+    "id": "phy-0007",
+    "subject": "physics",
+    "topic": "P24",
+    "skill": "mirror-formula",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "An object stands 30 cm in front of a concave mirror of focal length 10 cm. How far from the mirror is the image?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "15 cm",
+        "why": "1/v = 1/10 - 1/30 = 2/30, so v = 15 cm."
+      },
+      {
+        "id": "o2",
+        "text": "7.5 cm",
+        "why": "The fractions were added. Rearranged, 1/v = 1/f - 1/u."
+      },
+      {
+        "id": "o3",
+        "text": "20 cm",
+        "why": "That is u - f. The formula uses reciprocals."
+      },
+      {
+        "id": "o4",
+        "text": "40 cm",
+        "why": "That is u + f. The formula uses reciprocals."
+      }
+    ],
+    "answer": "o1",
+    "hint": "1/f = 1/u + 1/v. Make 1/v the subject.",
+    "calc": {
+      "expr": "1/(1/10-1/30)",
+      "value": 15,
+      "unit": "cm"
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "draft"
+  },
+  {
+    "id": "phy-0008",
+    "subject": "physics",
+    "topic": "P31",
+    "skill": "resistor-networks",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "A 6 Ω and a 3 Ω resistor are in parallel. The pair is in series with a 4 Ω resistor. What is the total resistance?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "6 Ω",
+        "why": "Parallel pair: 6 x 3/(6 + 3) = 2 Ω. Then 2 + 4 = 6 Ω."
+      },
+      {
+        "id": "o2",
+        "text": "13 Ω",
+        "why": "That treats all three as series.",
+        "cast": "skim"
+      },
+      {
+        "id": "o3",
+        "text": "1.33 Ω",
+        "why": "That treats all three as parallel."
+      },
+      {
+        "id": "o4",
+        "text": "8.5 Ω",
+        "why": "Resistors in parallel are not averaged. The total is smaller than the smallest one."
+      }
+    ],
+    "answer": "o1",
+    "hint": "Deal with the parallel pair first.",
+    "calc": {
+      "expr": "6*3/(6+3)+4",
+      "value": 6,
+      "unit": "Ω"
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "draft"
+  },
+  {
+    "id": "phy-0009",
+    "subject": "physics",
+    "topic": "P38",
+    "skill": "half-life",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "A radioactive sample has a mass of 80 g and a half-life of 5 days. How much of it has not decayed after 15 days?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "10 g",
+        "why": "15 days is 3 half-lives: 80, 40, 20, 10."
+      },
+      {
+        "id": "o2",
+        "text": "70 g",
+        "why": "That is how much has decayed. Read what is being asked.",
+        "cast": "skim"
+      },
+      {
+        "id": "o3",
+        "text": "26.7 g",
+        "why": "That is 80/3. Halve three times. Do not divide by three."
+      },
+      {
+        "id": "o4",
+        "text": "20 g",
+        "why": "That is after two half-lives, not three.",
+        "cast": "almost"
+      }
+    ],
+    "answer": "o1",
+    "hint": "How many half-lives fit into 15 days?",
+    "calc": {
+      "expr": "80*0.5**(15/5)",
+      "value": 10,
+      "unit": "g"
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "draft"
+  },
+  {
+    "id": "phy-0010",
+    "subject": "physics",
+    "topic": "P2",
+    "skill": "scalar-or-vector",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "Which of these is a vector quantity?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Momentum",
+        "why": "Momentum has a direction, the same as the velocity."
+      },
+      {
+        "id": "o2",
+        "text": "Kinetic energy",
+        "why": "Energy has size only. Squaring the speed removes any direction."
+      },
+      {
+        "id": "o3",
+        "text": "Pressure",
+        "why": "Pressure acts in all directions at a point in a fluid, so it is a scalar."
+      },
+      {
+        "id": "o4",
+        "text": "Temperature",
+        "why": "Temperature has size only."
+      }
+    ],
+    "answer": "o1",
+    "hint": "Which one would need an arrow?",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "draft"
+  }
+]

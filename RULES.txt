@@ -1,0 +1,134 @@
+RE:FUN - THE RULES
+==================
+Read this before doing anything in this project. Every person and every AI
+working here follows it. If another document disagrees with this file, this
+file wins. If the owner disagrees with this file, the owner wins, and this
+file gets updated.
+
+The app is called "Re:Fun". Where a colon is not allowed (folder, repository,
+web address, file names) it is "refun".
+
+THE ONE GOAL
+  One learner walks out of the UTME in March 2027 with the best score she can
+  get. Everything else (pretty screens, clever code, features) is only useful
+  if it serves that.
+
+WHO IT IS FOR
+  One person, on an iPhone, in Nigeria. Subjects: Use of English, Biology,
+  Chemistry, Physics.
+
+-------------------------------------------------------------------------------
+A. HARD LIMITS (never break these)
+-------------------------------------------------------------------------------
+A1. It must install and run on an iPhone with NO Mac, NO App Store and NO paid
+    Apple account. That means a web app added to the Home Screen.
+A2. It must cost nothing to run. No paid server, no paid API, no card details.
+    The AI mode in docs/13 is optional and uses her own key.
+A3. It must work with no internet after the first load. Data is expensive and
+    light goes. Lessons, questions, mocks and progress all work offline.
+A4. Never lose her progress. Ever. An update that wipes progress is the worst
+    bug this project can have.
+A5. A wrong answer key is worse than a missing question. Nothing reaches her
+    until it has passed the checks in docs/09. The one exception is AI quizzes
+    from her own PDFs. They open only after her exam and are always labelled.
+A6. Nothing private in the repository. Not her name, school, phone number,
+    registration number, photo or scores. Call her "the learner".
+A7. No copying. Do not paste in JAMB past questions, textbook text or passages
+    from the set novel. Write original material against the syllabus.
+A8. The exam dates decide the schedule. No new features from
+    1 March 2027 until her exam is over.
+
+-------------------------------------------------------------------------------
+B. LEARNING RULES (the psychology, see docs/02 for the evidence)
+-------------------------------------------------------------------------------
+B1. Question first. She tries to answer before she is taught, almost always.
+B2. Every answer gets a WHY: why the right one is right, and why the one she
+    picked is wrong. Never just a tick, a cross or a score.
+B3. What she misses comes back later, on a different day, until it sticks.
+B4. Mix problem types in calculations, so she practises choosing the method.
+    Do not mix brand new word lists. Learn a group first, then mix.
+B5. One job per screen. While she is solving: no animation, no cast, no
+    jokes, no score, no pop-ups.
+B6. New calculation type = worked example first, then a half-finished one,
+    then she does it alone. Drop the examples once she can do it.
+B7. Ask "how sure are you?" often. A confident wrong answer is the most
+    valuable thing the app can find.
+B8. Practise the way the exam works: 180 questions, 120 minutes, computer,
+    keyboard keys. Start early and repeat.
+B9. She chooses. The app suggests today's session and she can change it.
+
+-------------------------------------------------------------------------------
+C. KINDNESS RULES
+-------------------------------------------------------------------------------
+C1. No streak that can be lost. No guilt messages. No sad mascot.
+    Count days studied, never days missed.
+C2. No leaderboard, no hearts or lives, no paying or waiting to continue.
+C3. The jokes are about the characters, the topic or the exam. Never about
+    her, her score, or being slow.
+C4. Never promise a score or show a fake "predicted JAMB score". Show what is
+    known (questions right, topics covered) and say when it is an estimate.
+C5. Stopping is good. Sessions end clearly. Late at night the app suggests
+    sleep once and then leaves her alone.
+C6. Her data belongs to her. Nothing is sent to anybody unless she taps Share,
+    or picks PDF pages to send to her own AI (docs/13).
+
+-------------------------------------------------------------------------------
+D. DESIGN RULES (details in docs/04)
+-------------------------------------------------------------------------------
+D1. A mix of crackd (ink outlines, paper, yolk yellow, bounce) and smartpants
+    (split panels, a cast of people, mystery-style games). Less serious than
+    both.
+D2. People, drawn with Open Peeps, carry the personality. Each character
+    stands for a real type of mistake or habit, so the joke teaches. She also
+    has her own Peep, whose hair, skin and clothes colours she can change.
+D3. No emojis anywhere: not in the app, content, code or docs.
+D4. One loud colour at a time. The colour tells her which subject she is in.
+    She can switch between tested palettes, never to an unreadable one.
+D5. Right and wrong are shown by shape and words as well as colour.
+D6. Text at least 17px, tap targets at least 48px, works one-handed.
+D7. Respect Reduce Motion. The app is complete with sound off.
+
+-------------------------------------------------------------------------------
+E. CONTENT RULES (details in docs/09)
+-------------------------------------------------------------------------------
+E1. The current JAMB syllabus on IBASS is the boss. Old PDFs are not.
+    See docs/01 for which version is current.
+E2. Every question names the syllabus topic it tests.
+E3. Four options, one correct, and each wrong option is a mistake a real
+    student makes. No joke options in real questions.
+E4. The checker solves the question without seeing the key. If the two
+    disagree, the question does not ship.
+E5. Every calculation is recomputed by code.
+E6. British spelling and Nigerian classroom terms (trioxocarbonate(IV),
+    alkanol, SS3, NEPA light).
+E7. A question id never changes and is never reused.
+E8. If you are not sure a fact is true, look it up or leave it out. Do not
+    guess, and do not call something "a JAMB favourite" without data.
+
+-------------------------------------------------------------------------------
+F. BUILDING RULES
+-------------------------------------------------------------------------------
+F1. Build in the order of docs/11. A small thing she can use beats a big thing
+    she cannot.
+F2. Boring technology. No new dependency without a reason written down.
+F3. One issue, one branch, one pull request. Small enough to review on a phone.
+F4. Tests that protect progress, scoring and the review schedule are never
+    skipped, weakened or deleted to make a build pass.
+F5. "Done" means checked on a real iPhone, installed, in airplane mode. If it
+    was not, write "not checked on iPhone" in the pull request.
+F6. Report honestly. If something failed or was skipped, say so.
+F7. Before adding a feature, write three lines: what learning principle it
+    uses, what it costs, and how we will know it helped. Cannot fill them in?
+    Do not build it.
+F8. Change a decision by editing docs/00, not by quietly doing something else.
+
+-------------------------------------------------------------------------------
+G. WHEN RULES CLASH
+-------------------------------------------------------------------------------
+  1. Her progress is safe        (A4)
+  2. The answer is correct       (A5)
+  3. It works on her phone       (A1, A3)
+  4. It helps her remember       (B)
+  5. It is kind                  (C)
+  6. It is fun and looks good    (D)
+  7. It is quick to build        (F)

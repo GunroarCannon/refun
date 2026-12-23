@@ -1,0 +1,392 @@
+[
+  {
+    "id": "eng-0001",
+    "subject": "english",
+    "topic": "E7",
+    "skill": "concord-proximity",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "Choose the option that best completes the sentence. Neither the teacher nor the students ____ in the hall when the light went off.",
+    "options": [
+      {
+        "id": "o1",
+        "text": "were",
+        "why": "With neither and nor, the verb agrees with the nearer noun, \"students\". The time is past."
+      },
+      {
+        "id": "o2",
+        "text": "was",
+        "why": "That agrees with \"teacher\", the noun further away.",
+        "cast": "almost"
+      },
+      {
+        "id": "o3",
+        "text": "are",
+        "why": "The number is right, but \"went off\" shows that the time is past."
+      },
+      {
+        "id": "o4",
+        "text": "is",
+        "why": "Wrong number and wrong time."
+      }
+    ],
+    "answer": "o1",
+    "hint": "Which noun is closest to the gap?",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-12-02"
+    },
+    "status": "draft"
+  },
+  {
+    "id": "eng-0002",
+    "subject": "english",
+    "topic": "E6",
+    "skill": "synonyms",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "Choose the option nearest in meaning to the word in bold. The witness was **reticent** about what she had seen.",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Reserved",
+        "why": "Reticent means unwilling to say much."
+      },
+      {
+        "id": "o2",
+        "text": "Talkative",
+        "why": "That is the opposite.",
+        "cast": "skim"
+      },
+      {
+        "id": "o3",
+        "text": "Truthful",
+        "why": "A reticent person may be honest. The word is about how much they say."
+      },
+      {
+        "id": "o4",
+        "text": "Confused",
+        "why": "She may know exactly what she saw, but does not want to talk."
+      }
+    ],
+    "answer": "o1",
+    "hint": "Did she say a lot, or a little?",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-12-02"
+    },
+    "status": "draft"
+  },
+  {
+    "id": "eng-0003",
+    "subject": "english",
+    "topic": "E5",
+    "skill": "antonyms",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "Choose the option opposite in meaning to the word in bold. He is **frugal** with his pocket money.",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Extravagant",
+        "why": "Frugal means careful with money. Extravagant means spending too much."
+      },
+      {
+        "id": "o2",
+        "text": "Thrifty",
+        "why": "That means the same as frugal. The question asks for the opposite.",
+        "cast": "skim"
+      },
+      {
+        "id": "o3",
+        "text": "Poor",
+        "why": "Frugal is about how someone spends, not how much they have."
+      },
+      {
+        "id": "o4",
+        "text": "Strict",
+        "why": "This is about rules, not spending."
+      }
+    ],
+    "answer": "o1",
+    "hint": "Same or opposite? Check the question.",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-12-02"
+    },
+    "status": "draft"
+  },
+  {
+    "id": "eng-0004",
+    "subject": "english",
+    "topic": "E4",
+    "skill": "conditionals",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "Choose the option that best explains the sentence. Tunde would have passed if he had read the instructions.",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Tunde did not read the instructions and did not pass",
+        "why": "\"If he had\" with \"would have\" describes something that did not happen."
+      },
+      {
+        "id": "o2",
+        "text": "Tunde read the instructions but did not pass",
+        "why": "The sentence says he did not read them."
+      },
+      {
+        "id": "o3",
+        "text": "Tunde passed because he read the instructions",
+        "why": "Neither part happened."
+      },
+      {
+        "id": "o4",
+        "text": "Tunde may still pass if he reads the instructions",
+        "why": "That would be \"will pass if he reads\". Here it is already over.",
+        "cast": "almost"
+      }
+    ],
+    "answer": "o1",
+    "hint": "Did he read them?",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-12-02"
+    },
+    "status": "draft"
+  },
+  {
+    "id": "eng-0005",
+    "subject": "english",
+    "topic": "E4",
+    "skill": "idioms",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "Choose the option that best explains the sentence. The chairman turned a deaf ear to their complaints.",
+    "options": [
+      {
+        "id": "o1",
+        "text": "He refused to pay attention to the complaints",
+        "why": "To turn a deaf ear means to ignore something on purpose."
+      },
+      {
+        "id": "o2",
+        "text": "He could not hear the complaints",
+        "why": "That takes the idiom word for word."
+      },
+      {
+        "id": "o3",
+        "text": "He listened carefully to the complaints",
+        "why": "That is the opposite.",
+        "cast": "skim"
+      },
+      {
+        "id": "o4",
+        "text": "He promised to act on the complaints",
+        "why": "The idiom says nothing about a promise."
+      }
+    ],
+    "answer": "o1",
+    "hint": "It was his choice.",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-12-02"
+    },
+    "status": "draft"
+  },
+  {
+    "id": "eng-0006",
+    "subject": "english",
+    "topic": "E8",
+    "skill": "vowels",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "Which word has the same vowel sound as the letters in bold? s**ea**t",
+    "options": [
+      {
+        "id": "o1",
+        "text": "key",
+        "why": "Both have the long vowel /iː/."
+      },
+      {
+        "id": "o2",
+        "text": "sit",
+        "why": "That is the short vowel /ɪ/.",
+        "cast": "almost"
+      },
+      {
+        "id": "o3",
+        "text": "great",
+        "why": "That is /eɪ/, although it is spelt with \"ea\"."
+      },
+      {
+        "id": "o4",
+        "text": "bread",
+        "why": "That is /e/, although it is spelt with \"ea\"."
+      }
+    ],
+    "answer": "o1",
+    "hint": "Say it. Do not trust the spelling.",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-12-02"
+    },
+    "status": "draft"
+  },
+  {
+    "id": "eng-0007",
+    "subject": "english",
+    "topic": "E9",
+    "skill": "consonants",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "Which word contains the same consonant sound as the letters in bold? **ch**emist",
+    "options": [
+      {
+        "id": "o1",
+        "text": "account",
+        "why": "\"Chemist\" starts with /k/, and the \"cc\" in \"account\" is also /k/."
+      },
+      {
+        "id": "o2",
+        "text": "cheese",
+        "why": "That is /tʃ/. The spelling matches, but the sound does not.",
+        "cast": "almost"
+      },
+      {
+        "id": "o3",
+        "text": "machine",
+        "why": "That \"ch\" is /ʃ/."
+      },
+      {
+        "id": "o4",
+        "text": "city",
+        "why": "That \"c\" is /s/, and there is no /k/ in the word."
+      }
+    ],
+    "answer": "o1",
+    "hint": "Say \"chemist\" slowly. What is the first sound?",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-12-02"
+    },
+    "status": "draft"
+  },
+  {
+    "id": "eng-0008",
+    "subject": "english",
+    "topic": "E10",
+    "skill": "rhymes",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "Which word rhymes with \"though\"?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "toe",
+        "why": "Both end in the sound /əʊ/."
+      },
+      {
+        "id": "o2",
+        "text": "tough",
+        "why": "It rhymes with \"stuff\".",
+        "cast": "almost"
+      },
+      {
+        "id": "o3",
+        "text": "cough",
+        "why": "It rhymes with \"off\"."
+      },
+      {
+        "id": "o4",
+        "text": "through",
+        "why": "It rhymes with \"too\"."
+      }
+    ],
+    "answer": "o1",
+    "hint": "Ignore the spelling.",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-12-02"
+    },
+    "status": "draft"
+  },
+  {
+    "id": "eng-0009",
+    "subject": "english",
+    "topic": "E11",
+    "skill": "word-stress",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "In which option is \"photographer\" stressed correctly?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "phoTOgrapher",
+        "why": "The stress is on the second syllable. Compare PHOtograph and photoGRAphic."
+      },
+      {
+        "id": "o2",
+        "text": "PHOtographer",
+        "why": "That is where \"photograph\" is stressed. It moves when -er is added.",
+        "cast": "almost"
+      },
+      {
+        "id": "o3",
+        "text": "photoGRApher",
+        "why": "That is where \"photographic\" is stressed."
+      },
+      {
+        "id": "o4",
+        "text": "photograPHER",
+        "why": "The ending -er is not stressed."
+      }
+    ],
+    "answer": "o1",
+    "hint": "Is it the same as in \"photograph\"?",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-12-02"
+    },
+    "status": "draft"
+  },
+  {
+    "id": "eng-0010",
+    "subject": "english",
+    "topic": "E12",
+    "skill": "emphatic-stress",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "The word in capitals is stressed. Which question does the sentence answer? My sister BOUGHT the phone.",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Did your sister borrow the phone?",
+        "why": "The stress on \"bought\" corrects \"borrow\"."
+      },
+      {
+        "id": "o2",
+        "text": "Did your brother buy the phone?",
+        "why": "That would need the stress on \"sister\".",
+        "cast": "almost"
+      },
+      {
+        "id": "o3",
+        "text": "Did your sister buy the laptop?",
+        "why": "That would need the stress on \"phone\"."
+      },
+      {
+        "id": "o4",
+        "text": "Did her sister buy the phone?",
+        "why": "That would need the stress on \"my\"."
+      }
+    ],
+    "answer": "o1",
+    "hint": "Which word is being corrected?",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-12-02"
+    },
+    "status": "draft"
+  }
+]

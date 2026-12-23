@@ -1,0 +1,420 @@
+[
+  {
+    "id": "chm-0001",
+    "subject": "chemistry",
+    "topic": "C2",
+    "skill": "moles-from-mass",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "How many moles are in 4.4 g of carbon(IV) oxide? (C = 12, O = 16)",
+    "options": [
+      {
+        "id": "o1",
+        "text": "0.1",
+        "why": "Molar mass of CO~2~ = 12 + 32 = 44 g/mol. Moles = 4.4/44 = 0.1."
+      },
+      {
+        "id": "o2",
+        "text": "0.16",
+        "why": "That uses 28, the molar mass of carbon(II) oxide, CO.",
+        "cast": "skim"
+      },
+      {
+        "id": "o3",
+        "text": "10",
+        "why": "The fraction is upside down. Moles = mass/molar mass."
+      },
+      {
+        "id": "o4",
+        "text": "193.6",
+        "why": "That multiplies the mass by the molar mass. Divide instead."
+      }
+    ],
+    "answer": "o1",
+    "hint": "How many oxygen atoms are in carbon(IV) oxide?",
+    "calc": {
+      "expr": "4.4/(12+2*16)",
+      "value": 0.1,
+      "unit": "mol"
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "draft"
+  },
+  {
+    "id": "chm-0002",
+    "subject": "chemistry",
+    "topic": "C3",
+    "skill": "grahams-law",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "Under the same conditions, how many times faster does hydrogen diffuse than oxygen? (H = 1, O = 16)",
+    "options": [
+      {
+        "id": "o1",
+        "text": "4",
+        "why": "Rate is proportional to 1/√M. √(32/2) = √16 = 4."
+      },
+      {
+        "id": "o2",
+        "text": "16",
+        "why": "The square root was forgotten.",
+        "cast": "almost"
+      },
+      {
+        "id": "o3",
+        "text": "0.25",
+        "why": "That is oxygen compared with hydrogen. The lighter gas is faster."
+      },
+      {
+        "id": "o4",
+        "text": "30",
+        "why": "That subtracts the molar masses. Use the square root of their ratio."
+      }
+    ],
+    "answer": "o1",
+    "hint": "Both gases are made of pairs of atoms.",
+    "calc": {
+      "expr": "sqrt(32/2)",
+      "value": 4,
+      "unit": "times"
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "draft"
+  },
+  {
+    "id": "chm-0003",
+    "subject": "chemistry",
+    "topic": "C4",
+    "skill": "isotopes",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "Two isotopes of an element have different numbers of",
+    "options": [
+      {
+        "id": "o1",
+        "text": "neutrons",
+        "why": "Isotopes have the same number of protons, but different numbers of neutrons."
+      },
+      {
+        "id": "o2",
+        "text": "protons",
+        "why": "A different number of protons would make it a different element."
+      },
+      {
+        "id": "o3",
+        "text": "electrons",
+        "why": "Neutral atoms of the same element have the same number of electrons."
+      },
+      {
+        "id": "o4",
+        "text": "electron shells",
+        "why": "The electrons are arranged in the same way, so isotopes react in the same way."
+      }
+    ],
+    "answer": "o1",
+    "hint": "What makes the mass numbers differ?",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "draft"
+  },
+  {
+    "id": "chm-0004",
+    "subject": "chemistry",
+    "topic": "C9",
+    "skill": "ph",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "What is the pH of 0.01 mol/dm^3^ hydrochloric acid?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "2",
+        "why": "HCl ionises fully, so [H^+^] = 10^-2^ and pH = 2."
+      },
+      {
+        "id": "o2",
+        "text": "12",
+        "why": "That is the pOH. Acids have a pH below 7.",
+        "cast": "almost"
+      },
+      {
+        "id": "o3",
+        "text": "1",
+        "why": "That is the pH of 0.1 mol/dm^3^. Count the decimal places."
+      },
+      {
+        "id": "o4",
+        "text": "0.01",
+        "why": "That is the concentration. pH = -log[H^+^]."
+      }
+    ],
+    "answer": "o1",
+    "hint": "Write 0.01 as a power of ten.",
+    "calc": {
+      "expr": "-log10(0.01)",
+      "value": 2,
+      "unit": ""
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "draft"
+  },
+  {
+    "id": "chm-0005",
+    "subject": "chemistry",
+    "topic": "C9",
+    "skill": "titration",
+    "bank": "practice",
+    "difficulty": 3,
+    "stem": "25 cm^3^ of sodium hydroxide solution is neutralised by 20 cm^3^ of 0.1 mol/dm^3^ tetraoxosulphate(VI) acid. What is the concentration of the sodium hydroxide?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "0.16 mol/dm^3^",
+        "why": "One H~2~SO~4~ reacts with two NaOH, so 2 x 0.1 x 20/25 = 0.16."
+      },
+      {
+        "id": "o2",
+        "text": "0.08 mol/dm^3^",
+        "why": "That treats the reaction as 1 to 1. This acid gives two H^+^.",
+        "cast": "almost"
+      },
+      {
+        "id": "o3",
+        "text": "0.04 mol/dm^3^",
+        "why": "The mole ratio was used the wrong way round."
+      },
+      {
+        "id": "o4",
+        "text": "0.25 mol/dm^3^",
+        "why": "The two volumes were swapped."
+      }
+    ],
+    "answer": "o1",
+    "hint": "Write the balanced equation first.",
+    "calc": {
+      "expr": "2*0.1*20/25",
+      "value": 0.16,
+      "unit": "mol/dm^3^"
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "draft"
+  },
+  {
+    "id": "chm-0006",
+    "subject": "chemistry",
+    "topic": "C10",
+    "skill": "oxidation-numbers",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "What is the oxidation number of manganese in KMnO~4~?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "+7",
+        "why": "K is +1 and four O make -8. So 1 + Mn - 8 = 0, and Mn = +7."
+      },
+      {
+        "id": "o2",
+        "text": "+8",
+        "why": "The potassium was forgotten."
+      },
+      {
+        "id": "o3",
+        "text": "+6",
+        "why": "The +1 from potassium was taken away twice."
+      },
+      {
+        "id": "o4",
+        "text": "+4",
+        "why": "That is manganese in MnO~2~, a different compound."
+      }
+    ],
+    "answer": "o1",
+    "hint": "The whole compound adds up to zero.",
+    "calc": {
+      "expr": "8-1",
+      "value": 7,
+      "unit": ""
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "draft"
+  },
+  {
+    "id": "chm-0007",
+    "subject": "chemistry",
+    "topic": "C11",
+    "skill": "faraday-mass",
+    "bank": "practice",
+    "difficulty": 3,
+    "stem": "What mass of copper is deposited when 2 A flows for 965 s through copper(II) tetraoxosulphate(VI) solution? (Cu = 64, F = 96 500 C/mol)",
+    "options": [
+      {
+        "id": "o1",
+        "text": "0.64 g",
+        "why": "Q = 2 x 965 = 1930 C, which is 0.02 mol of electrons. Cu^2+^ needs 2 each: 0.01 mol = 0.64 g."
+      },
+      {
+        "id": "o2",
+        "text": "1.28 g",
+        "why": "Cu^2+^ needs two electrons, so divide by 2.",
+        "cast": "almost"
+      },
+      {
+        "id": "o3",
+        "text": "2.56 g",
+        "why": "That multiplies by 2 where it should divide."
+      },
+      {
+        "id": "o4",
+        "text": "0.01 g",
+        "why": "That is the number of moles. Multiply by 64 to get grams.",
+        "cast": "units"
+      }
+    ],
+    "answer": "o1",
+    "hint": "How many electrons does each copper ion need?",
+    "calc": {
+      "expr": "2*965/96500/2*64",
+      "value": 0.64,
+      "unit": "g"
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "draft"
+  },
+  {
+    "id": "chm-0008",
+    "subject": "chemistry",
+    "topic": "C6",
+    "skill": "hardness",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "Which substance causes permanent hardness in water?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Calcium tetraoxosulphate(VI)",
+        "why": "It stays dissolved when water is boiled, so the hardness remains."
+      },
+      {
+        "id": "o2",
+        "text": "Calcium hydrogentrioxocarbonate",
+        "why": "This causes temporary hardness. Boiling breaks it down.",
+        "cast": "almost"
+      },
+      {
+        "id": "o3",
+        "text": "Sodium chloride",
+        "why": "Sodium salts do not make water hard."
+      },
+      {
+        "id": "o4",
+        "text": "Sodium trioxocarbonate(IV)",
+        "why": "This is washing soda. It removes hardness."
+      }
+    ],
+    "answer": "o1",
+    "hint": "Which one survives boiling?",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "draft"
+  },
+  {
+    "id": "chm-0009",
+    "subject": "chemistry",
+    "topic": "C13",
+    "skill": "catalysts",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "Manganese(IV) oxide speeds up the decomposition of hydrogen peroxide because it",
+    "options": [
+      {
+        "id": "o1",
+        "text": "provides a path with a lower activation energy",
+        "why": "More collisions now have enough energy to react."
+      },
+      {
+        "id": "o2",
+        "text": "gives the particles more energy",
+        "why": "Heating does that. A catalyst does not."
+      },
+      {
+        "id": "o3",
+        "text": "increases the total volume of oxygen formed",
+        "why": "The amount is the same. It only comes sooner.",
+        "cast": "almost"
+      },
+      {
+        "id": "o4",
+        "text": "is used up as a reactant",
+        "why": "A catalyst can be recovered at the end."
+      }
+    ],
+    "answer": "o1",
+    "hint": "What does a catalyst change on an energy diagram?",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "draft"
+  },
+  {
+    "id": "chm-0010",
+    "subject": "chemistry",
+    "topic": "C17",
+    "skill": "alkanol-classes",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "Which of these is a secondary alkanol?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Butan-2-ol",
+        "why": "The carbon with the OH is joined to two other carbons."
+      },
+      {
+        "id": "o2",
+        "text": "Propan-1-ol",
+        "why": "The OH is on an end carbon, so it is primary."
+      },
+      {
+        "id": "o3",
+        "text": "Ethanol",
+        "why": "The OH carbon is joined to only one other carbon, so it is primary."
+      },
+      {
+        "id": "o4",
+        "text": "2-methylpropan-2-ol",
+        "why": "The OH carbon is joined to three other carbons, so it is tertiary."
+      }
+    ],
+    "answer": "o1",
+    "hint": "Count the carbons joined to the carbon that holds the OH.",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "draft"
+  }
+]
