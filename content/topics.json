@@ -1,0 +1,859 @@
+{
+  "syllabus": {
+    "english": "2026-12-02",
+    "biology": "2026-10-07",
+    "chemistry": "2026-10-07",
+    "physics": "2026-10-07"
+  },
+  "topics": [
+    {
+      "code": "B1",
+      "subject": "biology",
+      "title": "Living organisms",
+      "mustKnow": "Signs of life; plant against animal cells; what each cell part does; levels from cell to system",
+      "trap": "Thinking plant cells have no mitochondria. They do",
+      "activity": "Label It: two cells",
+      "order": 0
+    },
+    {
+      "code": "B5",
+      "subject": "biology",
+      "title": "Nutrition",
+      "mustKnow": "Photosynthesis, its needs and tests; macro and micro nutrients; food tests; tooth types; enzymes and where they work; deficiency diseases",
+      "trap": "Bile is not an enzyme; the light stage makes the oxygen, and it comes from water",
+      "activity": "Put It in Order: the journey of a plate of beans",
+      "order": 1
+    },
+    {
+      "code": "B6",
+      "subject": "biology",
+      "title": "Transport",
+      "mustKnow": "Path of blood; artery, vein, capillary; parts of blood; xylem carries water, phloem carries food; transpiration",
+      "trap": "The pulmonary artery carries blood low in oxygen",
+      "activity": "Put It in Order: one lap of the heart",
+      "order": 2
+    },
+    {
+      "code": "B7",
+      "subject": "biology",
+      "title": "Respiration",
+      "mustKnow": "Aerobic against anaerobic; breathing in and out; gills, tracheae, lungs, stomata, lenticels",
+      "trap": "Confusing breathing with respiration; saying plants respire only at night",
+      "activity": "Which reason?",
+      "order": 3
+    },
+    {
+      "code": "B21",
+      "subject": "biology",
+      "title": "Heredity",
+      "mustKnow": "Mendel's laws; 3:1 and 9:3:3:1; ABO, rhesus and genotype crosses; XX and XY; colour blindness, haemophilia",
+      "trap": "A father gives his X to daughters only, so he cannot pass colour blindness to a son",
+      "activity": "Cross Check, Case File: the baby mix-up",
+      "order": 4
+    },
+    {
+      "code": "B20",
+      "subject": "biology",
+      "title": "Variation",
+      "mustKnow": "Continuous (height) against discontinuous (blood group, tongue rolling); uses in crime, transfusion and paternity",
+      "trap": "Calling height discontinuous",
+      "activity": "Two Doors",
+      "order": 5
+    },
+    {
+      "code": "B14",
+      "subject": "biology",
+      "title": "Interactions and energy",
+      "mustKnow": "Mutualism, parasitism, commensalism; food chains and webs; energy falls at each level; carbon, water and nitrogen cycles",
+      "trap": "Arrows point to the eater; nitrifying and denitrifying bacteria do opposite jobs",
+      "activity": "Put It in Order: nitrogen cycle",
+      "order": 6
+    },
+    {
+      "code": "B13",
+      "subject": "biology",
+      "title": "Factors affecting distribution",
+      "mustKnow": "Abiotic against biotic; instruments used to measure them",
+      "trap": "Calling soil bacteria abiotic",
+      "activity": "Two Doors: abiotic or biotic",
+      "order": 7
+    },
+    {
+      "code": "B17",
+      "subject": "biology",
+      "title": "Ecology of populations",
+      "mustKnow": "Density = number/area; competition within and between species; primary and secondary succession",
+      "trap": "Primary succession starts on bare ground with no soil",
+      "activity": "Small sums, Two Doors",
+      "order": 8
+    },
+    {
+      "code": "B12",
+      "subject": "biology",
+      "title": "Coordination and control",
+      "mustKnow": "Parts of the brain; reflex arc; eye and ear; hormones and glands; plant hormones; temperature, salt and water control",
+      "trap": "Mixing up cerebrum (thinking) and cerebellum (balance); insulin lowers blood sugar",
+      "activity": "Case File: which gland did it?",
+      "order": 9
+    },
+    {
+      "code": "B8",
+      "subject": "biology",
+      "title": "Excretion",
+      "mustKnow": "Which animal uses which structure; parts of the nephron; what the lungs, skin and kidney remove",
+      "trap": "Egestion of faeces is not excretion; healthy urine has no glucose",
+      "activity": "Put It in Order: the nephron",
+      "order": 10
+    },
+    {
+      "code": "B10",
+      "subject": "biology",
+      "title": "Reproduction",
+      "mustKnow": "Fission, budding, vegetative propagation; flower parts; pollination; double fertilisation; human organs; menstrual cycle; placenta",
+      "trap": "Fertilisation happens in the oviduct, not the uterus",
+      "activity": "Label It: flower",
+      "order": 11
+    },
+    {
+      "code": "B2",
+      "subject": "biology",
+      "title": "Evolution among the kingdoms",
+      "mustKnow": "Monera, Protista, Fungi, Plantae, Animalia, with the syllabus examples; what gets more complex from group to group; life cycles of plants",
+      "trap": "Calling fungi plants; whales are mammals, not fish",
+      "activity": "Case File: who ate the crops?",
+      "order": 12
+    },
+    {
+      "code": "B3",
+      "subject": "biology",
+      "title": "Adaptations",
+      "mustKnow": "Camouflage, warning colours, mimicry; castes in bees and termites; beaks, feet and teeth matched to food",
+      "trap": "Describing a feature without saying what it helps the animal do",
+      "activity": "Match feature to job",
+      "order": 13
+    },
+    {
+      "code": "B19",
+      "subject": "biology",
+      "title": "Humans and environment",
+      "mustKnow": "Cause and spread of cholera, tuberculosis, poliomyelitis, malaria, gonorrhoea, syphilis, AIDS; drug abuse; pollution; sewage; conservation; national parks",
+      "trap": "Mixing up the vector (mosquito) and the cause (Plasmodium)",
+      "activity": "Case File: the sick village",
+      "order": 14
+    },
+    {
+      "code": "B18",
+      "subject": "biology",
+      "title": "Soil",
+      "mustKnow": "Sand, loam and clay compared; humus; erosion, leaching; ways to restore fertility",
+      "trap": "Clay holds the most water, but loam is best for most crops",
+      "activity": "Slider Lab: soil mix",
+      "order": 15
+    },
+    {
+      "code": "B16",
+      "subject": "biology",
+      "title": "Nigerian biomes",
+      "mustKnow": "Rainforest, Guinea savanna, Sudan savanna, desert, montane highlands of Obudu, Jos and Mambilla",
+      "trap": "Mixing up Guinea savanna (wetter, taller grass) and Sudan savanna",
+      "activity": "Tap the map of Nigeria",
+      "order": 16
+    },
+    {
+      "code": "B15",
+      "subject": "biology",
+      "title": "Natural habitats",
+      "mustKnow": "Aquatic and terrestrial habitats, and how organisms cope in each",
+      "trap": "Listing organisms without their adaptation",
+      "activity": "Match organism to habitat",
+      "order": 17
+    },
+    {
+      "code": "B4",
+      "subject": "biology",
+      "title": "Internal structure",
+      "mustKnow": "Cut sections of root, stem and leaf, monocot and dicot; position of organs in a mammal",
+      "trap": "Root xylem is in the centre. Dicot stem bundles form a ring",
+      "activity": "Label It",
+      "order": 18
+    },
+    {
+      "code": "B9",
+      "subject": "biology",
+      "title": "Support and movement",
+      "mustKnow": "Tropic, tactic and nastic movements; bones, joints; exoskeleton and endoskeleton; muscles work in pairs",
+      "trap": "Mixing up tropism (growth towards or away) and taxis (the whole organism moves)",
+      "activity": "Two Doors",
+      "order": 19
+    },
+    {
+      "code": "B11",
+      "subject": "biology",
+      "title": "Growth",
+      "mustKnow": "Conditions for germination: water, oxygen, warmth. Epigeal lifts the cotyledons above soil, hypogeal leaves them below",
+      "trap": "Saying seeds need light to germinate. Most do not",
+      "activity": "Two Doors: epigeal or hypogeal",
+      "order": 20
+    },
+    {
+      "code": "B22",
+      "subject": "biology",
+      "title": "Biotechnology",
+      "mustKnow": "Uses in agriculture, medicine, drugs and food: insulin, vaccines, improved crops, fermentation",
+      "trap": "Thinking it is only about genetic modification. Making yoghurt and ogi counts too",
+      "activity": "Match method to product",
+      "order": 21
+    },
+    {
+      "code": "B23",
+      "subject": "biology",
+      "title": "Theories",
+      "mustKnow": "Lamarck: use and disuse, passing on acquired features. Darwin: variation, struggle, survival of the fittest",
+      "trap": "Saying an animal changed \"because it needed to\". That is Lamarck",
+      "activity": "Two Doors: Lamarck or Darwin",
+      "order": 22
+    },
+    {
+      "code": "B24",
+      "subject": "biology",
+      "title": "Evidence",
+      "mustKnow": "Fossils, comparative anatomy, embryology, molecular evidence, distribution",
+      "trap": "Homologous means same origin. Analogous means same job, different origin",
+      "activity": "Which reason?: bat wing or insect wing",
+      "order": 23
+    },
+    {
+      "code": "C2",
+      "subject": "chemistry",
+      "title": "Chemical combination",
+      "mustKnow": "Moles = mass/molar mass = volume/22.4 dm³ at s.t.p. = particles/6.02 x 10²³; laws of proportion; Gay-Lussac's law of combining volumes; Avogadro's law; empirical formula; balancing",
+      "trap": "Ignoring the mole ratio in the equation",
+      "activity": "Which Formula?, Balance It",
+      "order": 0
+    },
+    {
+      "code": "C4",
+      "subject": "chemistry",
+      "title": "Atomic structure, bonding, nuclear",
+      "mustKnow": "Configurations for elements 1 to 20; isotopes; trends across and down; ionic, covalent, coordinate, hydrogen, metallic, van der Waals; shapes; balancing nuclear equations",
+      "trap": "Counting electrons in ions; saying ionisation energy rises down a group",
+      "activity": "Two Doors: ionic or covalent",
+      "order": 1
+    },
+    {
+      "code": "C3",
+      "subject": "chemistry",
+      "title": "Kinetic theory and gas laws",
+      "mustKnow": "Boyle, Charles, combined law, PV = nRT; Graham: rate ∝ 1/√M; Dalton; molar mass = 2 x vapour density",
+      "trap": "Celsius in a gas law; forgetting the square root in Graham's law",
+      "activity": "Slider Lab",
+      "order": 2
+    },
+    {
+      "code": "C9",
+      "subject": "chemistry",
+      "title": "Acids, bases and salts",
+      "mustKnow": "Strong against weak; pH = −log[H⁺]; pH + pOH = 14; C_AV_A/C_BV_B = n_A/n_B; indicators; acidic, basic and double salts; hydrolysis",
+      "trap": "Assuming every acid and base react 1 to 1; thinking all salts are neutral",
+      "activity": "Which Formula?, Slider Lab on pH",
+      "order": 3
+    },
+    {
+      "code": "C10",
+      "subject": "chemistry",
+      "title": "Redox",
+      "mustKnow": "Oxidation is loss of electrons; oxidation numbers; naming with them; tests for oxidising and reducing agents",
+      "trap": "The oxidising agent is the one that is reduced",
+      "activity": "Two Doors: oxidised or reduced",
+      "order": 4
+    },
+    {
+      "code": "C11",
+      "subject": "chemistry",
+      "title": "Electrolysis",
+      "mustKnow": "Q = It; m = ItM/(nF); what forms at each electrode for dilute H₂SO₄, CuSO₄, CuCl₂, dilute and concentrated NaCl, and molten NaCl; cells; rusting",
+      "trap": "Forgetting to divide by the ion's charge; time in minutes",
+      "activity": "Case File: what came off at the anode?",
+      "order": 5
+    },
+    {
+      "code": "C17",
+      "subject": "chemistry",
+      "title": "Organic compounds",
+      "mustKnow": "Alkanes CnH2n+2, substitution, cracking; alkenes CnH2n, addition, decolourise bromine water; alkynes; benzene; alkanols, their oxidation and the Lucas test; alkanals reduce Fehling's, alkanones do not; esters and soap; amines; sugars; proteins; addition and condensation polymers",
+      "trap": "Numbering the chain from the wrong end; confusing isomers with the same molecule drawn differently",
+      "activity": "Name It: tap the longest chain",
+      "order": 6
+    },
+    {
+      "code": "C15",
+      "subject": "chemistry",
+      "title": "Non-metals",
+      "mustKnow": "Preparation, properties, uses and tests for hydrogen, chlorine, oxygen, sulphur, nitrogen and carbon and their main compounds; Haber process; contact process; types of oxide; allotropes",
+      "trap": "Learning it all as one long list. It is really four questions asked again and again",
+      "activity": "Four-question cards, below",
+      "order": 7
+    },
+    {
+      "code": "C16",
+      "subject": "chemistry",
+      "title": "Metals",
+      "mustKnow": "Extraction and uses: sodium compounds (Solvay), calcium, aluminium, tin, iron, copper; transition metal properties; alloys and what is in them",
+      "trap": "Trying to extract aluminium with carbon",
+      "activity": "Put It in Order: blast furnace. Match alloy to use",
+      "order": 8
+    },
+    {
+      "code": "C13",
+      "subject": "chemistry",
+      "title": "Rates of reaction",
+      "mustKnow": "Temperature, concentration, pressure, surface area, catalyst; collision theory; rate curves",
+      "trap": "A catalyst gives the same amount of product, only sooner",
+      "activity": "Slider Lab, predict the curve",
+      "order": 9
+    },
+    {
+      "code": "C14",
+      "subject": "chemistry",
+      "title": "Equilibrium",
+      "mustKnow": "Le Chatelier; what changes K (only temperature). The syllabus says no calculations",
+      "trap": "Saying a catalyst shifts the position",
+      "activity": "Which way will it move?",
+      "order": 10
+    },
+    {
+      "code": "C12",
+      "subject": "chemistry",
+      "title": "Energy changes",
+      "mustKnow": "Exothermic is negative; ΔG = ΔH − TΔS; negative ΔG means spontaneous; entropy means disorder",
+      "trap": "Mixing kJ and J when using ΔS",
+      "activity": "Read an energy diagram",
+      "order": 11
+    },
+    {
+      "code": "C7",
+      "subject": "chemistry",
+      "title": "Solubility",
+      "mustKnow": "Saturated, unsaturated, supersaturated; solubility in mol/dm³; reading curves; suspension, colloid, true solution",
+      "trap": "Forgetting to scale up to 1 dm³",
+      "activity": "Read the curve",
+      "order": 12
+    },
+    {
+      "code": "C1",
+      "subject": "chemistry",
+      "title": "Separation and purification",
+      "mustKnow": "Which method for which mixture: filtration, evaporation, crystallisation, distillation, fractional distillation, chromatography, sublimation, separating funnel; pure substances melt sharply",
+      "trap": "Distillation where the solid is wanted",
+      "activity": "Case File: get the salt back",
+      "order": 13
+    },
+    {
+      "code": "C5",
+      "subject": "chemistry",
+      "title": "Air",
+      "mustKnow": "About 78% nitrogen, 21% oxygen; evidence that air is a mixture; uses of the noble gases",
+      "trap": "Saying oxygen is the most common gas",
+      "activity": "Two Doors: mixture or compound",
+      "order": 14
+    },
+    {
+      "code": "C6",
+      "subject": "chemistry",
+      "title": "Water",
+      "mustKnow": "Temporary hardness, from hydrogentrioxocarbonates, goes on boiling. Permanent, from tetraoxosulphates, does not; town water treatment steps; efflorescent, deliquescent, hygroscopic",
+      "trap": "Mixing up deliquescent (dissolves in the water it takes in) and hygroscopic (takes in water but does not dissolve)",
+      "activity": "Case File: something in the water",
+      "order": 15
+    },
+    {
+      "code": "C8",
+      "subject": "chemistry",
+      "title": "Environmental pollution",
+      "mustKnow": "Sources and effects of CO, SO₂, H₂S, oxides of nitrogen, CFCs, dust, sewage, oil; biodegradable or not",
+      "trap": "Mixing up the ozone layer (CFCs) and global warming (mostly CO₂)",
+      "activity": "Match cause to effect",
+      "order": 16
+    },
+    {
+      "code": "C18",
+      "subject": "chemistry",
+      "title": "Chemistry and industry",
+      "mustKnow": "Types of chemical industry, raw materials, biotechnology",
+      "trap": "Skipping it because it is last",
+      "activity": "Match raw material to product",
+      "order": 17
+    },
+    {
+      "code": "E7",
+      "subject": "english",
+      "title": "Basic grammar",
+      "mustKnow": "Concord, either and neither, tenses, conditionals, question tags, prepositions, phrasal verbs, pronoun case, comparison, uncountable nouns, the subjunctive, reported speech.",
+      "trap": "Agreeing the verb with the wrong noun: the list of names is long.",
+      "activity": "Plain questions",
+      "order": 0,
+      "examQuestions": 10
+    },
+    {
+      "code": "E5",
+      "subject": "english",
+      "title": "Antonyms",
+      "mustKnow": "Learn words in a sentence, never as a bare list. Word parts help: bene- good, mal- bad.",
+      "trap": "Picking the synonym when the question wants the opposite.",
+      "activity": "Plain questions",
+      "order": 1,
+      "examQuestions": 5
+    },
+    {
+      "code": "E6",
+      "subject": "english",
+      "title": "Synonyms",
+      "mustKnow": "JAMB asks for the meaning in context, so read the whole sentence.",
+      "trap": "Picking a word that could fit the sentence but does not mean the same.",
+      "activity": "Plain questions",
+      "order": 2,
+      "examQuestions": 5
+    },
+    {
+      "code": "E4",
+      "subject": "english",
+      "title": "Sentence interpretation",
+      "mustKnow": "If he had studied, he would have passed: he did not study. She need not have come: she came, and it was unnecessary. He stopped smoking: he gave it up.",
+      "trap": "Taking an idiom word for word.",
+      "activity": "Plain questions",
+      "order": 3,
+      "examQuestions": 5
+    },
+    {
+      "code": "E11",
+      "subject": "english",
+      "title": "Word stress",
+      "mustKnow": "Two-syllable nouns often first, verbs often second: REcord/reCORD. Before -tion, -ic, -ity: eduCAtion, ecoNOmic, aBIlity",
+      "trap": "Stressing words the way we say them at home",
+      "activity": "Stress Test",
+      "order": 4,
+      "examQuestions": 2
+    },
+    {
+      "code": "E12",
+      "subject": "english",
+      "title": "Emphatic stress",
+      "mustKnow": "The loud word is the new information. Find the question it corrects",
+      "trap": "Choosing a question that changes a different word",
+      "activity": "Stress Test",
+      "order": 5,
+      "examQuestions": 2
+    },
+    {
+      "code": "E8",
+      "subject": "english",
+      "title": "Vowels",
+      "mustKnow": "12 pure vowels and 8 diphthongs. Pairs: ship/sheep, pull/pool, cot/caught",
+      "trap": "Trusting the spelling: said, bread and many share a vowel",
+      "activity": "Plain questions",
+      "order": 6,
+      "examQuestions": 2
+    },
+    {
+      "code": "E9",
+      "subject": "english",
+      "title": "Consonants",
+      "mustKnow": "/θ/ thin, /ð/ this, /ʃ/ shoe, /ʒ/ measure, /tʃ/ church, /dʒ/ judge, /ŋ/ sing; silent letters",
+      "trap": "ch is /k/ in chemist, /ʃ/ in machine",
+      "activity": "Plain questions",
+      "order": 7,
+      "examQuestions": 2
+    },
+    {
+      "code": "E10",
+      "subject": "english",
+      "title": "Rhymes",
+      "mustKnow": "Same vowel and same ending. Homophones such as rain/reign",
+      "trap": "though, tough, through and cough do not rhyme",
+      "activity": "Plain questions",
+      "order": 8,
+      "examQuestions": 2
+    },
+    {
+      "code": "E1",
+      "subject": "english",
+      "title": "Comprehension passage",
+      "mustKnow": "Read the questions first, then the passage. Four kinds of question: main idea, detail, what a word means here, what the writer implies.",
+      "trap": "An option that is true in real life but is not in the passage.",
+      "activity": "Plain questions",
+      "order": 9,
+      "examQuestions": 5
+    },
+    {
+      "code": "E2",
+      "subject": "english",
+      "title": "Cloze passage",
+      "mustKnow": "Read it all once before filling anything. Look at the words on both sides of each gap: collocations, linking words, prepositions, words for a field such as law or banking.",
+      "trap": "Filling gaps one by one without reading the whole passage first.",
+      "activity": "Plain questions",
+      "order": 10,
+      "examQuestions": 10
+    },
+    {
+      "code": "E3",
+      "subject": "english",
+      "title": "The novel",
+      "mustKnow": "Read the real book, a chapter a sitting. After each chapter: who, where, what changed, one surprising detail.",
+      "trap": "Relying on online summaries. They disagree in places.",
+      "activity": "Plain questions",
+      "order": 11,
+      "examQuestions": 10
+    },
+    {
+      "code": "P1",
+      "subject": "physics",
+      "title": "Measurements and units",
+      "mustKnow": "Base quantities and SI units; dimensions such as force = MLT⁻²; vernier reads to 0.01 cm, micrometer to 0.01 mm; significant figures; distance against displacement",
+      "trap": "Mixing cm and mm; calling weight a base quantity",
+      "activity": "Two Doors: base or derived",
+      "order": 0
+    },
+    {
+      "code": "P2",
+      "subject": "physics",
+      "title": "Scalars and vectors",
+      "mustKnow": "Resultant; components F cos θ and F sin θ; relative velocity",
+      "trap": "Adding vectors like ordinary numbers",
+      "activity": "Two Doors: scalar or vector",
+      "order": 1
+    },
+    {
+      "code": "P3",
+      "subject": "physics",
+      "title": "Motion",
+      "mustKnow": "v = u + at; s = ut + ½at²; v² = u² + 2as; slope and area of graphs; projectiles; F = ma; impulse Ft = mv − mu; momentum; circular motion a = v²/r; SHM",
+      "trap": "Forgetting ½ or the square; using the whole speed instead of its vertical part",
+      "activity": "Which Formula?, Slider Lab on angle",
+      "order": 2
+    },
+    {
+      "code": "P5",
+      "subject": "physics",
+      "title": "Equilibrium of forces",
+      "mustKnow": "Moment = force x perpendicular distance; clockwise = anticlockwise; Lami's theorem; three kinds of stability",
+      "trap": "Measuring distance from the end and not from the pivot",
+      "activity": "Balance a beam in Slider Lab",
+      "order": 3
+    },
+    {
+      "code": "P6",
+      "subject": "physics",
+      "title": "Work, energy, power",
+      "mustKnow": "W = Fs cos θ; KE = ½mv²; PE = mgh; P = W/t = Fv; renewable sources, dams, nuclear, solar",
+      "trap": "Doubling the speed gives four times the kinetic energy, not twice",
+      "activity": "Which Formula?, Two Doors: renewable or not",
+      "order": 4
+    },
+    {
+      "code": "P31",
+      "subject": "physics",
+      "title": "Current electricity",
+      "mustKnow": "V = IR; E = I(R + r); R = ρL/A; metre bridge; potentiometer; series and parallel",
+      "trap": "Forgetting internal resistance; not turning 1/R back into R",
+      "activity": "Case File: the blackout",
+      "order": 5
+    },
+    {
+      "code": "P32",
+      "subject": "physics",
+      "title": "Energy and power",
+      "mustKnow": "P = IV = I²R = V²/R; kWh costs; fuses go in the live wire; high voltage cuts losses in transmission",
+      "trap": "Watts not changed to kilowatts in a bill",
+      "activity": "A real electricity bill",
+      "order": 6
+    },
+    {
+      "code": "P29",
+      "subject": "physics",
+      "title": "Capacitors",
+      "mustKnow": "C = Q/V = εA/d; energy ½CV²; parallel adds, series uses reciprocals",
+      "trap": "Using the resistor rules. They are the other way round",
+      "activity": "Two Doors: resistor rule or capacitor rule",
+      "order": 7
+    },
+    {
+      "code": "P28",
+      "subject": "physics",
+      "title": "Electrostatics",
+      "mustKnow": "Charging three ways; F = kq₁q₂/r²; E = F/q; V = W/q; lightning conductors",
+      "trap": "Induction gives the opposite charge",
+      "activity": "Put It in Order: charging by induction",
+      "order": 8
+    },
+    {
+      "code": "P12",
+      "subject": "physics",
+      "title": "Temperature",
+      "mustKnow": "T(K) = θ(°C) + 273; what makes each thermometer work; faulty thermometer sums",
+      "trap": "Adding 273 to a temperature change",
+      "activity": "Two Doors: thermometer and property",
+      "order": 9
+    },
+    {
+      "code": "P14",
+      "subject": "physics",
+      "title": "Gas laws",
+      "mustKnow": "P₁V₁/T₁ = P₂V₂/T₂; PV = nRT; what a van der Waals gas allows for",
+      "trap": "Celsius in a gas law",
+      "activity": "Slider Lab, with Madam Units",
+      "order": 10
+    },
+    {
+      "code": "P15",
+      "subject": "physics",
+      "title": "Quantity of heat",
+      "mustKnow": "Q = mcΔθ; Q = IVt; heat lost = heat gained; Newton's law of cooling",
+      "trap": "Using the final temperature and not the change",
+      "activity": "Worked example, then alone",
+      "order": 11
+    },
+    {
+      "code": "P16",
+      "subject": "physics",
+      "title": "Change of state",
+      "mustKnow": "Q = mL; temperature stays flat while changing state; effect of pressure and impurities",
+      "trap": "Forgetting to heat the water after the ice has melted",
+      "activity": "Match each part of a heating curve to its formula",
+      "order": 12
+    },
+    {
+      "code": "P13",
+      "subject": "physics",
+      "title": "Thermal expansion",
+      "mustKnow": "ΔL = αLΔθ; β = 2α; γ = 3α; real = apparent + container; water is densest at 4 °C",
+      "trap": "Using α for an area or volume",
+      "activity": "Which reason?: railway gaps, bursting pipes",
+      "order": 13
+    },
+    {
+      "code": "P20",
+      "subject": "physics",
+      "title": "Waves",
+      "mustKnow": "v = fλ; T = 1/f; transverse, longitudinal; progressive, stationary; polarisation only for transverse; beats; Doppler",
+      "trap": "Reading λ from half a wave",
+      "activity": "Two Doors, Which Formula?",
+      "order": 14
+    },
+    {
+      "code": "P21",
+      "subject": "physics",
+      "title": "Propagation of sound",
+      "mustKnow": "Needs a medium; fastest in solids; echo: 2d = vt",
+      "trap": "Forgetting the sound travels there and back",
+      "activity": "Which Formula?",
+      "order": 15
+    },
+    {
+      "code": "P22",
+      "subject": "physics",
+      "title": "Characteristics of sound",
+      "mustKnow": "Pitch: frequency. Loudness: amplitude. Quality: overtones. String f = (1/2L)√(T/m); open pipe f = v/2L; closed pipe f = v/4L with odd harmonics only",
+      "trap": "Using the open pipe formula for a closed one",
+      "activity": "Slider Lab: string length",
+      "order": 16
+    },
+    {
+      "code": "P24",
+      "subject": "physics",
+      "title": "Reflection",
+      "mustKnow": "1/f = 1/u + 1/v; m = v/u; f = r/2; two mirrors give 360/θ − 1 images",
+      "trap": "Signs for a convex mirror; adding fractions badly",
+      "activity": "Slider Lab: move the object",
+      "order": 17
+    },
+    {
+      "code": "P25",
+      "subject": "physics",
+      "title": "Refraction",
+      "mustKnow": "n = sin i/sin r = real depth/apparent depth = 1/sin c; prism n = sin½(A + D)/sin½A; lens formula",
+      "trap": "Total internal reflection only happens from dense to less dense",
+      "activity": "Slider Lab: critical angle",
+      "order": 18
+    },
+    {
+      "code": "P26",
+      "subject": "physics",
+      "title": "Optical instruments",
+      "mustKnow": "Power = 1/f in metres; short sight needs a diverging lens, long sight a converging one; telescope, microscope, camera and eye",
+      "trap": "Leaving f in cm when finding power",
+      "activity": "Case File: whose glasses?",
+      "order": 19
+    },
+    {
+      "code": "P38",
+      "subject": "physics",
+      "title": "Modern physics",
+      "mustKnow": "Atomic models; E = hf; hf = W₀ + KE; α, β, γ; half-life; E = Δmc²; fission, fusion; X-rays; wave-particle duality; uncertainty",
+      "trap": "Dividing by the number of half-lives and not halving each time",
+      "activity": "Halve It: tap once per half-life",
+      "order": 20
+    },
+    {
+      "code": "P39",
+      "subject": "physics",
+      "title": "Introductory electronics",
+      "mustKnow": "Conductor, semiconductor, insulator by band gap; n-type and p-type; diode rectifies, transistor amplifies",
+      "trap": "n-type material is still neutral overall",
+      "activity": "Two Doors: n-type or p-type",
+      "order": 21
+    },
+    {
+      "code": "P37",
+      "subject": "physics",
+      "title": "Conduction in liquids and gases",
+      "mustKnow": "m = ZIt; electroplating; low pressure and high voltage for gases",
+      "trap": "Time left in minutes",
+      "activity": "Links to Chemistry C11",
+      "order": 22
+    },
+    {
+      "code": "P10",
+      "subject": "physics",
+      "title": "Pressure",
+      "mustKnow": "P = F/A; P = hρg; barometer, manometer; Pascal's principle; hydraulic press",
+      "trap": "Leaving area in cm²",
+      "activity": "Which Formula?",
+      "order": 23
+    },
+    {
+      "code": "P11",
+      "subject": "physics",
+      "title": "Liquids at rest",
+      "mustKnow": "Upthrust = weight of liquid displaced; relative density = weight in air/loss of weight in water; floating",
+      "trap": "Dividing by the weight in water, and not the loss",
+      "activity": "Case File: is the crown real gold?",
+      "order": 24
+    },
+    {
+      "code": "P7",
+      "subject": "physics",
+      "title": "Friction",
+      "mustKnow": "F = μR; static is larger than kinetic; viscosity; terminal velocity",
+      "trap": "On a slope, R is mg cos θ and not mg",
+      "activity": "Which reason?",
+      "order": 25
+    },
+    {
+      "code": "P8",
+      "subject": "physics",
+      "title": "Simple machines",
+      "mustKnow": "MA = load/effort; VR = distance moved by effort/distance moved by load; efficiency = MA/VR x 100%",
+      "trap": "Turning efficiency upside down and getting over 100%",
+      "activity": "Worked example, then alone",
+      "order": 26
+    },
+    {
+      "code": "P9",
+      "subject": "physics",
+      "title": "Elasticity",
+      "mustKnow": "F = ke; energy = ½Fe = ½ke²; Young's modulus = stress/strain",
+      "trap": "Using total length where extension is needed",
+      "activity": "Read a force-extension graph",
+      "order": 27
+    },
+    {
+      "code": "P4",
+      "subject": "physics",
+      "title": "Gravitational field",
+      "mustKnow": "F = Gm₁m₂/r²; g = GM/r²; escape velocity √(2gR); weightlessness; parking orbit",
+      "trap": "Halving the force when the distance doubles. It becomes a quarter",
+      "activity": "Predict, then slide the distance",
+      "order": 28
+    },
+    {
+      "code": "P33",
+      "subject": "physics",
+      "title": "Magnets and fields",
+      "mustKnow": "Iron magnetises easily, steel keeps it; field around wires and solenoids; dip and declination",
+      "trap": "Mixing up dip and declination",
+      "activity": "Label It: field lines",
+      "order": 29
+    },
+    {
+      "code": "P34",
+      "subject": "physics",
+      "title": "Force on a conductor",
+      "mustKnow": "F = BIL sin θ; F = qvB sin θ; Fleming's left hand for motors; shunts and multipliers",
+      "trap": "Shunt is small and parallel. Multiplier is large and in series",
+      "activity": "Which Formula?, Two Doors",
+      "order": 30
+    },
+    {
+      "code": "P35",
+      "subject": "physics",
+      "title": "Electromagnetic induction",
+      "mustKnow": "E = −NΔΦ/Δt; Lenz's law; transformer Vs/Vp = Ns/Np; ½LI²; laminating the core cuts eddy currents",
+      "trap": "Using a transformer with steady d.c.",
+      "activity": "Slider Lab: number of turns",
+      "order": 31
+    },
+    {
+      "code": "P36",
+      "subject": "physics",
+      "title": "A.C. circuits",
+      "mustKnow": "Vrms = V₀/√2; XL = 2πfL; XC = 1/(2πfC); Z = √(R² + (XL − XC)²); f₀ = 1/(2π√(LC)); power factor R/Z",
+      "trap": "Adding R, XL and XC directly",
+      "activity": "Worked example, then alone",
+      "order": 32
+    },
+    {
+      "code": "P17",
+      "subject": "physics",
+      "title": "Vapours",
+      "mustKnow": "Saturated vapour; boiling when SVP = outside pressure; dew point; relative humidity; wet and dry bulb",
+      "trap": "Thinking boiling is always at 100 °C",
+      "activity": "Which reason?: cooking on a mountain",
+      "order": 33
+    },
+    {
+      "code": "P18",
+      "subject": "physics",
+      "title": "Structure of matter",
+      "mustKnow": "Brownian motion, diffusion, surface tension, capillarity; kinetic theory of gas pressure",
+      "trap": "Mixing up cohesion and adhesion: water climbs glass, mercury does not",
+      "activity": "Two Doors: cohesion or adhesion",
+      "order": 34
+    },
+    {
+      "code": "P19",
+      "subject": "physics",
+      "title": "Heat transfer",
+      "mustKnow": "Conduction, convection, radiation; Q/t = kAΔθ/L; vacuum flask; land and sea breeze",
+      "trap": "Which way the sea breeze blows: from sea to land, by day",
+      "activity": "Put It in Order: sea breeze",
+      "order": 35
+    },
+    {
+      "code": "P23",
+      "subject": "physics",
+      "title": "Light energy",
+      "mustKnow": "Travels in straight lines; umbra, penumbra; which body is in the middle in each eclipse; pinhole camera",
+      "trap": "Solar eclipse: the Moon is in the middle",
+      "activity": "Label It: eclipses",
+      "order": 36
+    },
+    {
+      "code": "P27",
+      "subject": "physics",
+      "title": "Dispersion and the spectrum",
+      "mustKnow": "Red bends least, violet most; mixing light against mixing paint; order of the electromagnetic spectrum and uses",
+      "trap": "Thinking coloured light mixes like paint",
+      "activity": "Put It in Order: the spectrum",
+      "order": 37
+    },
+    {
+      "code": "P30",
+      "subject": "physics",
+      "title": "Electric cells",
+      "mustKnow": "Polarisation and local action; primary against secondary; arranging cells; Daniell, Leclanché, lead-acid",
+      "trap": "Adding e.m.f. for identical cells in parallel. It stays the same",
+      "activity": "Two Doors: primary or secondary",
+      "order": 38
+    }
+  ]
+}

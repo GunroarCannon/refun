@@ -1,0 +1,41 @@
+[
+  {
+    "id": "eng-0003",
+    "subject": "english",
+    "topic": "E5",
+    "skill": "antonyms",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "Choose the option opposite in meaning to the word in bold. He is **frugal** with his pocket money.",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Extravagant",
+        "why": "Frugal means careful with money. Extravagant means spending too much."
+      },
+      {
+        "id": "o2",
+        "text": "Thrifty",
+        "why": "That means the same as frugal. The question asks for the opposite.",
+        "cast": "skim"
+      },
+      {
+        "id": "o3",
+        "text": "Poor",
+        "why": "Frugal is about how someone spends, not how much they have."
+      },
+      {
+        "id": "o4",
+        "text": "Strict",
+        "why": "This is about rules, not spending."
+      }
+    ],
+    "answer": "o1",
+    "hint": "Same or opposite? Check the question.",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-12-02"
+    },
+    "status": "checked"
+  }
+]

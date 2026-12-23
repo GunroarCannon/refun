@@ -1,0 +1,99 @@
+{
+  "note": "Names, lines and looks live here so anything can be swapped without touching code (docs/04). If a name matches someone she knows, change it. Art: Open Peeps by Pablo Stanley (CC0), drawn with the @dicebear/open-peeps package until the prepared smartpants busts are copied in.",
+  "characters": [
+    { "id": "bisi", "name": "Bisi", "is": "The guide. Has already done this, and is slightly too relaxed about it.", "look": { "head": ["bantuKnots"], "face": ["calm"], "skinColor": ["ae5d29"], "headContrastColor": ["2c1b18"], "clothingColor": ["ffcf77"] } },
+    { "id": "inspector", "name": "Inspector Why", "is": "Curiosity. Hosts Case File.", "look": { "head": ["hatHip"], "face": ["smileLOL"], "skinColor": ["694d3d"], "headContrastColor": ["2c1b18"], "clothingColor": ["8fa7df"] } },
+    { "id": "units", "name": "Madam Units", "is": "Forgetting units or conversions.", "look": { "head": ["bun2"], "face": ["suspicious"], "skinColor": ["d08b5b"], "headContrastColor": ["4a312c"], "clothingColor": ["e78276"] } },
+    { "id": "sure", "name": "Aunty Sure", "is": "Overconfidence.", "look": { "head": ["afro"], "face": ["cheeky"], "skinColor": ["ae5d29"], "headContrastColor": ["2c1b18"], "clothingColor": ["e279c7"], "accessories": ["sunglasses"], "accessoriesProbability": 100 } },
+    { "id": "almost", "name": "Mr Almost", "is": "Falling for the first option that looks nice.", "look": { "head": ["short3"], "face": ["lovingGrin1"], "skinColor": ["694d3d"], "headContrastColor": ["2c1b18"], "clothingColor": ["9ddadb"] } },
+    { "id": "skim", "name": "Skim", "is": "Not reading the whole question.", "look": { "head": ["mediumBangs"], "face": ["blank"], "skinColor": ["edb98a"], "headContrastColor": ["a55728"], "clothingColor": ["78e185"] } },
+    { "id": "lastminute", "name": "Last-Minute", "is": "Cramming.", "look": { "head": ["dreads1"], "face": ["hectic"], "skinColor": ["694d3d"], "headContrastColor": ["2c1b18"], "clothingColor": ["fdea6b"] } },
+    { "id": "fiveminutes", "name": "Five Minutes", "is": "Drifting off.", "look": { "head": ["flatTop"], "face": ["tired"], "skinColor": ["ae5d29"], "headContrastColor": ["2c1b18"], "clothingColor": ["8fa7df"] } },
+    { "id": "village", "name": "Village People", "is": "Every question she has missed, still following her.", "look": { "head": ["shaved2"], "face": ["cyclops"], "skinColor": ["d08b5b"], "headContrastColor": ["2c1b18"], "clothingColor": ["e78276"] } },
+    { "id": "village2", "name": "Village People", "is": "The other one.", "look": { "head": ["mohawk"], "face": ["angryWithFang"], "skinColor": ["694d3d"], "headContrastColor": ["2c1b18"], "clothingColor": ["9ddadb"] } }
+  ],
+  "lines": {
+    "home": [
+      "Twenty minutes. Then you are free.",
+      "One session. The rest of the day is yours.",
+      "Small and steady. That is the whole trick.",
+      "Start with five easy ones. They are waiting.",
+      "Nobody passed JAMB by reading the timetable twice.",
+      "Phone is already in your hand. Might as well."
+    ],
+    "sessionStart": [
+      "Five to remember first. Warm up.",
+      "Reviews first. Then the new stuff.",
+      "Old friends first. Some of them you owe.",
+      "Start slow. Speed comes later.",
+      "Read every word. Skim is watching."
+    ],
+    "sessionEnd": [
+      "Done. Go and do something else.",
+      "That is today. Close the app.",
+      "Finished. The questions will keep.",
+      "Good. Go and drink water.",
+      "That counts. See you next time."
+    ],
+    "backAfterGap": [
+      "Good to see you. Three short ones to warm up.",
+      "Welcome back. We start easy.",
+      "There you are. Nothing is lost.",
+      "Back again. The road is where you left it.",
+      "Hello again. Let us shake off the dust."
+    ],
+    "sleep": [
+      "Sleep is also revision. The questions will still be here.",
+      "Late now. Memory gets filed while you sleep."
+    ],
+    "lastMinute": [
+      "Third one tonight? I do this too. It does not work.",
+      "Cramming feels busy. Sleep does more."
+    ],
+    "fiveMinutes": [
+      "I was only gone five minutes. Where were we?",
+      "Abeg, I am back. Carry on."
+    ],
+    "sure": [
+      "I was also sure.",
+      "Sure is a feeling. It is not a method.",
+      "Confidence: excellent. Answer: no.",
+      "I would have bet my phone on that one too.",
+      "Very sure. Very wrong. Happens to the best."
+    ],
+    "units": [
+      "Celsius? In a gas law? In this economy?",
+      "Centimetres went in. Metres were expected.",
+      "Convert first. Then calculate. I will wait.",
+      "Units are not decoration.",
+      "Kilo, centi, milli. They all matter."
+    ],
+    "almost": [
+      "So close. Half the working, all the confidence.",
+      "That number was on the way to the answer.",
+      "It looked so nice. It was only step one.",
+      "Finish the sum. Then fall in love.",
+      "Almost is my whole personality."
+    ],
+    "skim": [
+      "There was a NOT? Since when?",
+      "I read the first half. It looked familiar.",
+      "Opposite? I saw the word and moved on.",
+      "The question was longer than I thought.",
+      "Read it to the full stop. Noted."
+    ],
+    "solid": ["{topic}: handled.", "{topic}: sorted.", "{topic}: done and dusted."],
+    "villageStart": [
+      "They took {n} marks this week. Time to collect.",
+      "{n} marks went missing. We know who has them."
+    ],
+    "villageHome": [
+      "Village People have gone home. They forgot the generator.",
+      "All marks back. Village People are walking home."
+    ],
+    "caseIntro": [
+      "Another mystery. Bring your brain.",
+      "Clues first. Guessing later. Or never."
+    ]
+  }
+}

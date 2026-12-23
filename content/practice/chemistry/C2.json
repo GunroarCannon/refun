@@ -1,0 +1,46 @@
+[
+  {
+    "id": "chm-0001",
+    "subject": "chemistry",
+    "topic": "C2",
+    "skill": "moles-from-mass",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "How many moles are in 4.4 g of carbon(IV) oxide? (C = 12, O = 16)",
+    "options": [
+      {
+        "id": "o1",
+        "text": "0.1",
+        "why": "Molar mass of CO~2~ = 12 + 32 = 44 g/mol. Moles = 4.4/44 = 0.1."
+      },
+      {
+        "id": "o2",
+        "text": "0.16",
+        "why": "That uses 28, the molar mass of carbon(II) oxide, CO.",
+        "cast": "skim"
+      },
+      {
+        "id": "o3",
+        "text": "10",
+        "why": "The fraction is upside down. Moles = mass/molar mass."
+      },
+      {
+        "id": "o4",
+        "text": "193.6",
+        "why": "That multiplies the mass by the molar mass. Divide instead."
+      }
+    ],
+    "answer": "o1",
+    "hint": "How many oxygen atoms are in carbon(IV) oxide?",
+    "calc": {
+      "expr": "4.4/(12+2*16)",
+      "value": 0.1,
+      "unit": "mol"
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  }
+]

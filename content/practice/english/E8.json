@@ -1,0 +1,41 @@
+[
+  {
+    "id": "eng-0006",
+    "subject": "english",
+    "topic": "E8",
+    "skill": "vowels",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "Which word has the same vowel sound as the letters in bold? s**ea**t",
+    "options": [
+      {
+        "id": "o1",
+        "text": "key",
+        "why": "Both have the long vowel /iː/."
+      },
+      {
+        "id": "o2",
+        "text": "sit",
+        "why": "That is the short vowel /ɪ/.",
+        "cast": "almost"
+      },
+      {
+        "id": "o3",
+        "text": "great",
+        "why": "That is /eɪ/, although it is spelt with \"ea\"."
+      },
+      {
+        "id": "o4",
+        "text": "bread",
+        "why": "That is /e/, although it is spelt with \"ea\"."
+      }
+    ],
+    "answer": "o1",
+    "hint": "Say it. Do not trust the spelling.",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-12-02"
+    },
+    "status": "checked"
+  }
+]

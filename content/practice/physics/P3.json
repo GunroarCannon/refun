@@ -1,0 +1,89 @@
+[
+  {
+    "id": "phy-0001",
+    "subject": "physics",
+    "topic": "P3",
+    "skill": "motion-equations",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "A car starts from rest and accelerates uniformly at 2 m/s^2^ for 5 s. How far does it travel?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "25 m",
+        "why": "s = ut + ½at^2^ = 0 + ½ x 2 x 25 = 25 m."
+      },
+      {
+        "id": "o2",
+        "text": "10 m",
+        "why": "That is the final speed, v = at. The question asks for distance.",
+        "cast": "almost"
+      },
+      {
+        "id": "o3",
+        "text": "50 m",
+        "why": "The ½ in ½at^2^ was left out."
+      },
+      {
+        "id": "o4",
+        "text": "5 m",
+        "why": "The time was not squared."
+      }
+    ],
+    "answer": "o1",
+    "hint": "It starts from rest, so u = 0.",
+    "calc": {
+      "expr": "0.5*2*5**2",
+      "value": 25,
+      "unit": "m"
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "phy-0002",
+    "subject": "physics",
+    "topic": "P3",
+    "skill": "projectile-height",
+    "bank": "practice",
+    "difficulty": 3,
+    "stem": "A ball is thrown from level ground at 20 m/s, at 30° to the horizontal. What is its greatest height? (g = 10 m/s^2^)",
+    "options": [
+      {
+        "id": "o1",
+        "text": "5 m",
+        "why": "Only the vertical part lifts it: 20 sin 30° = 10 m/s. Then H = 10^2^/(2 x 10) = 5 m."
+      },
+      {
+        "id": "o2",
+        "text": "10 m",
+        "why": "The 2 in H = u^2^ sin^2^θ/2g was left out."
+      },
+      {
+        "id": "o3",
+        "text": "15 m",
+        "why": "That uses cos 30°, which is the horizontal part."
+      },
+      {
+        "id": "o4",
+        "text": "20 m",
+        "why": "That uses the whole 20 m/s, as if it were thrown straight up."
+      }
+    ],
+    "answer": "o1",
+    "hint": "Find the vertical part of the velocity first.",
+    "calc": {
+      "expr": "(20*sin(radians(30)))**2/(2*10)",
+      "value": 5,
+      "unit": "m"
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  }
+]

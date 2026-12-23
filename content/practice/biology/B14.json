@@ -1,0 +1,80 @@
+[
+  {
+    "id": "bio-0007",
+    "subject": "biology",
+    "topic": "B14",
+    "skill": "trophic-levels",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "In the food chain grass, grasshopper, toad, snake, the toad is a",
+    "options": [
+      {
+        "id": "o1",
+        "text": "secondary consumer",
+        "why": "Grass is the producer, the grasshopper is the primary consumer and the toad is next."
+      },
+      {
+        "id": "o2",
+        "text": "primary consumer",
+        "why": "That is the grasshopper, which eats the plant."
+      },
+      {
+        "id": "o3",
+        "text": "tertiary consumer",
+        "why": "That is the snake. The toad is third in the chain, but the first link is the producer.",
+        "cast": "almost"
+      },
+      {
+        "id": "o4",
+        "text": "producer",
+        "why": "Only the grass makes its own food."
+      }
+    ],
+    "answer": "o1",
+    "hint": "Do not count the grass as a consumer.",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "bio-0008",
+    "subject": "biology",
+    "topic": "B14",
+    "skill": "nitrogen-cycle",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "What do Rhizobium bacteria in the root nodules of beans do?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Change nitrogen gas into compounds the plant can use",
+        "why": "This is nitrogen fixation."
+      },
+      {
+        "id": "o2",
+        "text": "Change ammonium compounds into nitrates",
+        "why": "That is nitrification, done by bacteria such as Nitrosomonas and Nitrobacter.",
+        "cast": "almost"
+      },
+      {
+        "id": "o3",
+        "text": "Change nitrates into nitrogen gas",
+        "why": "That is denitrification, which takes nitrogen away from the soil."
+      },
+      {
+        "id": "o4",
+        "text": "Break down dead plants and animals",
+        "why": "That is decay, done by other bacteria and fungi."
+      }
+    ],
+    "answer": "o1",
+    "hint": "They fix something from the air.",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  }
+]

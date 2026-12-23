@@ -1,0 +1,46 @@
+[
+  {
+    "id": "chm-0002",
+    "subject": "chemistry",
+    "topic": "C3",
+    "skill": "grahams-law",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "Under the same conditions, how many times faster does hydrogen diffuse than oxygen? (H = 1, O = 16)",
+    "options": [
+      {
+        "id": "o1",
+        "text": "4",
+        "why": "Rate is proportional to 1/√M. √(32/2) = √16 = 4."
+      },
+      {
+        "id": "o2",
+        "text": "16",
+        "why": "The square root was forgotten.",
+        "cast": "almost"
+      },
+      {
+        "id": "o3",
+        "text": "0.25",
+        "why": "That is oxygen compared with hydrogen. The lighter gas is faster."
+      },
+      {
+        "id": "o4",
+        "text": "30",
+        "why": "That subtracts the molar masses. Use the square root of their ratio."
+      }
+    ],
+    "answer": "o1",
+    "hint": "Both gases are made of pairs of atoms.",
+    "calc": {
+      "expr": "sqrt(32/2)",
+      "value": 4,
+      "unit": "times"
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  }
+]

@@ -1,0 +1,45 @@
+[
+  {
+    "id": "phy-0007",
+    "subject": "physics",
+    "topic": "P24",
+    "skill": "mirror-formula",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "An object stands 30 cm in front of a concave mirror of focal length 10 cm. How far from the mirror is the image?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "15 cm",
+        "why": "1/v = 1/10 - 1/30 = 2/30, so v = 15 cm."
+      },
+      {
+        "id": "o2",
+        "text": "7.5 cm",
+        "why": "The fractions were added. Rearranged, 1/v = 1/f - 1/u."
+      },
+      {
+        "id": "o3",
+        "text": "20 cm",
+        "why": "That is u - f. The formula uses reciprocals."
+      },
+      {
+        "id": "o4",
+        "text": "40 cm",
+        "why": "That is u + f. The formula uses reciprocals."
+      }
+    ],
+    "answer": "o1",
+    "hint": "1/f = 1/u + 1/v. Make 1/v the subject.",
+    "calc": {
+      "expr": "1/(1/10-1/30)",
+      "value": 15,
+      "unit": "cm"
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  }
+]

@@ -1,0 +1,280 @@
+[
+  {
+    "id": "st-photograph",
+    "topic": "E11",
+    "subject": "english",
+    "skill": "word-stress",
+    "word": "photograph",
+    "syllables": [
+      "pho",
+      "to",
+      "graph"
+    ],
+    "stressed": 0,
+    "why": "PHOtograph. The stress moves when you add an ending.",
+    "status": "checked"
+  },
+  {
+    "id": "st-photography",
+    "topic": "E11",
+    "subject": "english",
+    "skill": "word-stress",
+    "word": "photography",
+    "syllables": [
+      "pho",
+      "to",
+      "gra",
+      "phy"
+    ],
+    "stressed": 1,
+    "why": "phoTOgraphy. Compare PHOtograph.",
+    "status": "checked"
+  },
+  {
+    "id": "st-photographic",
+    "topic": "E11",
+    "subject": "english",
+    "skill": "word-stress",
+    "word": "photographic",
+    "syllables": [
+      "pho",
+      "to",
+      "gra",
+      "phic"
+    ],
+    "stressed": 2,
+    "why": "photoGRAphic. Before -ic, the stress falls on the syllable just before it.",
+    "status": "checked"
+  },
+  {
+    "id": "st-economy",
+    "topic": "E11",
+    "subject": "english",
+    "skill": "word-stress",
+    "word": "economy",
+    "syllables": [
+      "e",
+      "co",
+      "no",
+      "my"
+    ],
+    "stressed": 1,
+    "why": "eCOnomy.",
+    "status": "checked"
+  },
+  {
+    "id": "st-economic",
+    "topic": "E11",
+    "subject": "english",
+    "skill": "word-stress",
+    "word": "economic",
+    "syllables": [
+      "e",
+      "co",
+      "no",
+      "mic"
+    ],
+    "stressed": 2,
+    "why": "ecoNOmic. Before -ic, the syllable just before it is stressed.",
+    "status": "checked"
+  },
+  {
+    "id": "st-education",
+    "topic": "E11",
+    "subject": "english",
+    "skill": "word-stress",
+    "word": "education",
+    "syllables": [
+      "e",
+      "du",
+      "ca",
+      "tion"
+    ],
+    "stressed": 2,
+    "why": "eduCAtion. Before -tion, the syllable just before it is stressed.",
+    "status": "checked"
+  },
+  {
+    "id": "st-examination",
+    "topic": "E11",
+    "subject": "english",
+    "skill": "word-stress",
+    "word": "examination",
+    "syllables": [
+      "e",
+      "xa",
+      "mi",
+      "na",
+      "tion"
+    ],
+    "stressed": 3,
+    "why": "examiNAtion. Before -tion, the syllable just before it is stressed.",
+    "status": "checked"
+  },
+  {
+    "id": "st-ability",
+    "topic": "E11",
+    "subject": "english",
+    "skill": "word-stress",
+    "word": "ability",
+    "syllables": [
+      "a",
+      "bi",
+      "li",
+      "ty"
+    ],
+    "stressed": 1,
+    "why": "aBIlity. Before -ity, the syllable just before it is stressed.",
+    "status": "checked"
+  },
+  {
+    "id": "st-record-noun",
+    "topic": "E11",
+    "subject": "english",
+    "skill": "word-stress",
+    "word": "record",
+    "syllables": [
+      "re",
+      "cord"
+    ],
+    "stressed": 0,
+    "why": "As a noun, REcord. Two-syllable nouns are often stressed first.",
+    "status": "checked",
+    "clue": "the noun: a record"
+  },
+  {
+    "id": "st-record-verb",
+    "topic": "E11",
+    "subject": "english",
+    "skill": "word-stress",
+    "word": "record",
+    "syllables": [
+      "re",
+      "cord"
+    ],
+    "stressed": 1,
+    "why": "As a verb, reCORD. Two-syllable verbs are often stressed second.",
+    "status": "checked",
+    "clue": "the verb: to record"
+  },
+  {
+    "id": "st-banana",
+    "topic": "E11",
+    "subject": "english",
+    "skill": "word-stress",
+    "word": "banana",
+    "syllables": [
+      "ba",
+      "na",
+      "na"
+    ],
+    "stressed": 1,
+    "why": "baNAna.",
+    "status": "checked"
+  },
+  {
+    "id": "st-potato",
+    "topic": "E11",
+    "subject": "english",
+    "skill": "word-stress",
+    "word": "potato",
+    "syllables": [
+      "po",
+      "ta",
+      "to"
+    ],
+    "stressed": 1,
+    "why": "poTAto.",
+    "status": "checked"
+  },
+  {
+    "id": "st-important",
+    "topic": "E11",
+    "subject": "english",
+    "skill": "word-stress",
+    "word": "important",
+    "syllables": [
+      "im",
+      "por",
+      "tant"
+    ],
+    "stressed": 1,
+    "why": "imPORtant.",
+    "status": "checked"
+  },
+  {
+    "id": "st-understand",
+    "topic": "E11",
+    "subject": "english",
+    "skill": "word-stress",
+    "word": "understand",
+    "syllables": [
+      "un",
+      "der",
+      "stand"
+    ],
+    "stressed": 2,
+    "why": "underSTAND.",
+    "status": "checked"
+  },
+  {
+    "id": "st-develop",
+    "topic": "E11",
+    "subject": "english",
+    "skill": "word-stress",
+    "word": "develop",
+    "syllables": [
+      "de",
+      "ve",
+      "lop"
+    ],
+    "stressed": 1,
+    "why": "deVElop.",
+    "status": "checked"
+  },
+  {
+    "id": "st-calendar",
+    "topic": "E11",
+    "subject": "english",
+    "skill": "word-stress",
+    "word": "calendar",
+    "syllables": [
+      "ca",
+      "len",
+      "dar"
+    ],
+    "stressed": 0,
+    "why": "CAlendar.",
+    "status": "checked"
+  },
+  {
+    "id": "st-mathematics",
+    "topic": "E11",
+    "subject": "english",
+    "skill": "word-stress",
+    "word": "mathematics",
+    "syllables": [
+      "ma",
+      "the",
+      "ma",
+      "tics"
+    ],
+    "stressed": 2,
+    "why": "matheMAtics.",
+    "status": "checked"
+  },
+  {
+    "id": "st-hotel",
+    "topic": "E11",
+    "subject": "english",
+    "skill": "word-stress",
+    "word": "hotel",
+    "syllables": [
+      "ho",
+      "tel"
+    ],
+    "stressed": 1,
+    "why": "hoTEL. Not HOtel.",
+    "status": "checked"
+  }
+]

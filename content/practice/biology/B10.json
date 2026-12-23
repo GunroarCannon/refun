@@ -1,0 +1,41 @@
+[
+  {
+    "id": "bio-0003",
+    "subject": "biology",
+    "topic": "B10",
+    "skill": "human-reproduction",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "Where does fertilisation normally take place in humans?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Oviduct",
+        "why": "Sperm meets the egg in the oviduct, also called the fallopian tube."
+      },
+      {
+        "id": "o2",
+        "text": "Uterus",
+        "why": "The embryo is implanted here, some days after fertilisation.",
+        "cast": "almost"
+      },
+      {
+        "id": "o3",
+        "text": "Ovary",
+        "why": "Eggs are made and released here."
+      },
+      {
+        "id": "o4",
+        "text": "Cervix",
+        "why": "This is the neck of the womb. Sperm only passes through it."
+      }
+    ],
+    "answer": "o1",
+    "hint": "It happens before the egg reaches the womb.",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  }
+]

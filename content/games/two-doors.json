@@ -1,0 +1,224 @@
+[
+  {
+    "id": "td-scalar-vector",
+    "topic": "P2",
+    "subject": "physics",
+    "skill": "scalar-or-vector",
+    "title": "Scalar or vector",
+    "left": {
+      "label": "Scalar"
+    },
+    "right": {
+      "label": "Vector"
+    },
+    "items": [
+      {
+        "id": "i1",
+        "text": "Speed",
+        "side": "left",
+        "why": "Speed has size only. Velocity is speed in a direction."
+      },
+      {
+        "id": "i2",
+        "text": "Velocity",
+        "side": "right",
+        "why": "Velocity has size and direction."
+      },
+      {
+        "id": "i3",
+        "text": "Mass",
+        "side": "left",
+        "why": "Mass has no direction."
+      },
+      {
+        "id": "i4",
+        "text": "Weight",
+        "side": "right",
+        "why": "Weight is a force, and it acts downwards."
+      },
+      {
+        "id": "i5",
+        "text": "Distance",
+        "side": "left",
+        "why": "Distance is how far, with no direction."
+      },
+      {
+        "id": "i6",
+        "text": "Displacement",
+        "side": "right",
+        "why": "Displacement is distance in a stated direction."
+      },
+      {
+        "id": "i7",
+        "text": "Acceleration",
+        "side": "right",
+        "why": "Acceleration has a direction, like the velocity it changes."
+      },
+      {
+        "id": "i8",
+        "text": "Energy",
+        "side": "left",
+        "why": "Energy has size only."
+      },
+      {
+        "id": "i9",
+        "text": "Momentum",
+        "side": "right",
+        "why": "Momentum is mass x velocity, so it has a direction."
+      },
+      {
+        "id": "i10",
+        "text": "Temperature",
+        "side": "left",
+        "why": "Temperature has no direction."
+      },
+      {
+        "id": "i11",
+        "text": "Force",
+        "side": "right",
+        "why": "A force always pushes or pulls in a direction."
+      },
+      {
+        "id": "i12",
+        "text": "Time",
+        "side": "left",
+        "why": "Time has size only."
+      }
+    ],
+    "status": "checked"
+  },
+  {
+    "id": "td-hardness",
+    "topic": "C6",
+    "subject": "chemistry",
+    "skill": "hardness-type",
+    "title": "Temporary or permanent hardness",
+    "left": {
+      "label": "Temporary"
+    },
+    "right": {
+      "label": "Permanent"
+    },
+    "items": [
+      {
+        "id": "i1",
+        "text": "Calcium hydrogentrioxocarbonate(IV)",
+        "side": "left",
+        "why": "Hydrogentrioxocarbonates break down on boiling, so this hardness is temporary."
+      },
+      {
+        "id": "i2",
+        "text": "Magnesium hydrogentrioxocarbonate(IV)",
+        "side": "left",
+        "why": "Like the calcium one, it breaks down on boiling."
+      },
+      {
+        "id": "i3",
+        "text": "Calcium tetraoxosulphate(VI)",
+        "side": "right",
+        "why": "Boiling does not remove it, so the hardness is permanent."
+      },
+      {
+        "id": "i4",
+        "text": "Magnesium tetraoxosulphate(VI)",
+        "side": "right",
+        "why": "Boiling does not remove it."
+      },
+      {
+        "id": "i5",
+        "text": "Calcium chloride",
+        "side": "right",
+        "why": "Chlorides are not removed by boiling."
+      },
+      {
+        "id": "i6",
+        "text": "Magnesium chloride",
+        "side": "right",
+        "why": "Chlorides are not removed by boiling."
+      },
+      {
+        "id": "i7",
+        "text": "Removed by boiling",
+        "side": "left",
+        "why": "Only temporary hardness goes on boiling."
+      },
+      {
+        "id": "i9",
+        "text": "Not removed by boiling",
+        "side": "right",
+        "why": "That is what permanent means here."
+      }
+    ],
+    "status": "checked"
+  },
+  {
+    "id": "td-variation",
+    "topic": "B20",
+    "subject": "biology",
+    "skill": "variation-type",
+    "title": "Continuous or discontinuous variation",
+    "left": {
+      "label": "Continuous"
+    },
+    "right": {
+      "label": "Discontinuous"
+    },
+    "items": [
+      {
+        "id": "i1",
+        "text": "Height",
+        "side": "left",
+        "why": "Heights run smoothly from short to tall, with every value in between."
+      },
+      {
+        "id": "i2",
+        "text": "Body mass",
+        "side": "left",
+        "why": "Mass varies smoothly, with no separate groups."
+      },
+      {
+        "id": "i3",
+        "text": "ABO blood group",
+        "side": "right",
+        "why": "Everyone is A, B, AB or O. There is nothing in between."
+      },
+      {
+        "id": "i4",
+        "text": "Tongue rolling",
+        "side": "right",
+        "why": "You can or you cannot. Two clear groups."
+      },
+      {
+        "id": "i5",
+        "text": "Skin colour",
+        "side": "left",
+        "why": "Skin colour shades gradually from light to dark."
+      },
+      {
+        "id": "i6",
+        "text": "Ability to taste PTC",
+        "side": "right",
+        "why": "A taster or a non-taster. Two groups."
+      },
+      {
+        "id": "i7",
+        "text": "Foot length",
+        "side": "left",
+        "why": "Foot length takes any value within a range."
+      },
+      {
+        "id": "i8",
+        "text": "Rhesus factor",
+        "side": "right",
+        "why": "Rhesus positive or rhesus negative. Nothing in between."
+      },
+      {
+        "id": "i9",
+        "text": "Length of a leaf",
+        "side": "left",
+        "why": "Leaf lengths form a smooth range."
+      }
+    ],
+    "status": "checked"
+  }
+]

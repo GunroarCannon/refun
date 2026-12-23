@@ -1,0 +1,45 @@
+[
+  {
+    "id": "phy-0003",
+    "subject": "physics",
+    "topic": "P8",
+    "skill": "machine-efficiency",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "A machine with a velocity ratio of 5 uses an effort of 100 N to lift a load of 400 N. What is its efficiency?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "80%",
+        "why": "MA = 400/100 = 4. Efficiency = MA/VR x 100 = 4/5 x 100 = 80%."
+      },
+      {
+        "id": "o2",
+        "text": "125%",
+        "why": "The fraction is upside down. No machine can be more than 100% efficient."
+      },
+      {
+        "id": "o3",
+        "text": "25%",
+        "why": "That is effort divided by load. The velocity ratio was not used."
+      },
+      {
+        "id": "o4",
+        "text": "20%",
+        "why": "That is 1/VR. The load and effort were not used."
+      }
+    ],
+    "answer": "o1",
+    "hint": "Find the mechanical advantage first.",
+    "calc": {
+      "expr": "(400/100)/5*100",
+      "value": 80,
+      "unit": "%"
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  }
+]

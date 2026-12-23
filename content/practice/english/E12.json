@@ -1,0 +1,41 @@
+[
+  {
+    "id": "eng-0010",
+    "subject": "english",
+    "topic": "E12",
+    "skill": "emphatic-stress",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "The word in capitals is stressed. Which question does the sentence answer? My sister BOUGHT the phone.",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Did your sister borrow the phone?",
+        "why": "The stress on \"bought\" corrects \"borrow\"."
+      },
+      {
+        "id": "o2",
+        "text": "Did your brother buy the phone?",
+        "why": "That would need the stress on \"sister\".",
+        "cast": "almost"
+      },
+      {
+        "id": "o3",
+        "text": "Did your sister buy the laptop?",
+        "why": "That would need the stress on \"phone\"."
+      },
+      {
+        "id": "o4",
+        "text": "Did her sister buy the phone?",
+        "why": "That would need the stress on \"my\"."
+      }
+    ],
+    "answer": "o1",
+    "hint": "Which word is being corrected?",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-12-02"
+    },
+    "status": "checked"
+  }
+]

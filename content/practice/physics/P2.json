@@ -1,0 +1,40 @@
+[
+  {
+    "id": "phy-0010",
+    "subject": "physics",
+    "topic": "P2",
+    "skill": "scalar-or-vector",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "Which of these is a vector quantity?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Momentum",
+        "why": "Momentum has a direction, the same as the velocity."
+      },
+      {
+        "id": "o2",
+        "text": "Kinetic energy",
+        "why": "Energy has size only. Squaring the speed removes any direction."
+      },
+      {
+        "id": "o3",
+        "text": "Pressure",
+        "why": "Pressure acts in all directions at a point in a fluid, so it is a scalar."
+      },
+      {
+        "id": "o4",
+        "text": "Temperature",
+        "why": "Temperature has size only."
+      }
+    ],
+    "answer": "o1",
+    "hint": "Which one would need an arrow?",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  }
+]

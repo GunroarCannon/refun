@@ -1,0 +1,47 @@
+[
+  {
+    "id": "chm-0007",
+    "subject": "chemistry",
+    "topic": "C11",
+    "skill": "faraday-mass",
+    "bank": "practice",
+    "difficulty": 3,
+    "stem": "What mass of copper is deposited when 2 A flows for 965 s through copper(II) tetraoxosulphate(VI) solution? (Cu = 64, F = 96 500 C/mol)",
+    "options": [
+      {
+        "id": "o1",
+        "text": "0.64 g",
+        "why": "Q = 2 x 965 = 1930 C, which is 0.02 mol of electrons. Cu^2+^ needs 2 each: 0.01 mol = 0.64 g."
+      },
+      {
+        "id": "o2",
+        "text": "1.28 g",
+        "why": "Cu^2+^ needs two electrons, so divide by 2.",
+        "cast": "almost"
+      },
+      {
+        "id": "o3",
+        "text": "2.56 g",
+        "why": "That multiplies by 2 where it should divide."
+      },
+      {
+        "id": "o4",
+        "text": "0.01 g",
+        "why": "That is the number of moles. Multiply by 64 to get grams.",
+        "cast": "units"
+      }
+    ],
+    "answer": "o1",
+    "hint": "How many electrons does each copper ion need?",
+    "calc": {
+      "expr": "2*965/96500/2*64",
+      "value": 0.64,
+      "unit": "g"
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  }
+]

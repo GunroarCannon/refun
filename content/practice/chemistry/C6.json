@@ -1,0 +1,41 @@
+[
+  {
+    "id": "chm-0008",
+    "subject": "chemistry",
+    "topic": "C6",
+    "skill": "hardness",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "Which substance causes permanent hardness in water?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Calcium tetraoxosulphate(VI)",
+        "why": "It stays dissolved when water is boiled, so the hardness remains."
+      },
+      {
+        "id": "o2",
+        "text": "Calcium hydrogentrioxocarbonate",
+        "why": "This causes temporary hardness. Boiling breaks it down.",
+        "cast": "almost"
+      },
+      {
+        "id": "o3",
+        "text": "Sodium chloride",
+        "why": "Sodium salts do not make water hard."
+      },
+      {
+        "id": "o4",
+        "text": "Sodium trioxocarbonate(IV)",
+        "why": "This is washing soda. It removes hardness."
+      }
+    ],
+    "answer": "o1",
+    "hint": "Which one survives boiling?",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  }
+]

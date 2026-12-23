@@ -1,0 +1,46 @@
+[
+  {
+    "id": "phy-0008",
+    "subject": "physics",
+    "topic": "P31",
+    "skill": "resistor-networks",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "A 6 Ω and a 3 Ω resistor are in parallel. The pair is in series with a 4 Ω resistor. What is the total resistance?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "6 Ω",
+        "why": "Parallel pair: 6 x 3/(6 + 3) = 2 Ω. Then 2 + 4 = 6 Ω."
+      },
+      {
+        "id": "o2",
+        "text": "13 Ω",
+        "why": "That treats all three as series.",
+        "cast": "skim"
+      },
+      {
+        "id": "o3",
+        "text": "1.33 Ω",
+        "why": "That treats all three as parallel."
+      },
+      {
+        "id": "o4",
+        "text": "8.5 Ω",
+        "why": "Resistors in parallel are not averaged. The total is smaller than the smallest one."
+      }
+    ],
+    "answer": "o1",
+    "hint": "Deal with the parallel pair first.",
+    "calc": {
+      "expr": "6*3/(6+3)+4",
+      "value": 6,
+      "unit": "Ω"
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  }
+]

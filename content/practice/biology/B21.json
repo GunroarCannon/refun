@@ -1,0 +1,85 @@
+[
+  {
+    "id": "bio-0005",
+    "subject": "biology",
+    "topic": "B21",
+    "skill": "monohybrid-cross",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "Tall (T) is dominant over short (t) in peas. Two Tt plants are crossed. What fraction of the offspring is expected to be short?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "1/4",
+        "why": "The cross gives TT, Tt, Tt and tt. Only tt is short."
+      },
+      {
+        "id": "o2",
+        "text": "3/4",
+        "why": "That is the fraction expected to be tall.",
+        "cast": "skim"
+      },
+      {
+        "id": "o3",
+        "text": "1/2",
+        "why": "That is the fraction expected to be Tt, which look tall."
+      },
+      {
+        "id": "o4",
+        "text": "None",
+        "why": "Both parents carry t, so tt is possible."
+      }
+    ],
+    "answer": "o1",
+    "hint": "Draw the four boxes.",
+    "calc": {
+      "expr": "0.5*0.5",
+      "value": 0.25,
+      "unit": ""
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "bio-0006",
+    "subject": "biology",
+    "topic": "B21",
+    "skill": "sex-linkage",
+    "bank": "practice",
+    "difficulty": 3,
+    "stem": "A colour-blind man and a woman with no gene for colour blindness have children. What fraction of their sons is expected to be colour-blind?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "None",
+        "why": "Sons get their X from their mother, and hers are both normal."
+      },
+      {
+        "id": "o2",
+        "text": "All",
+        "why": "Sons get the father's Y, and the gene is on the X."
+      },
+      {
+        "id": "o3",
+        "text": "1/2",
+        "why": "That would be true if the mother were a carrier.",
+        "cast": "almost"
+      },
+      {
+        "id": "o4",
+        "text": "1/4",
+        "why": "That fraction fits a different cross. Follow the X chromosomes."
+      }
+    ],
+    "answer": "o1",
+    "hint": "Which parent gives a son his X?",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  }
+]

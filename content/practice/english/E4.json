@@ -1,0 +1,80 @@
+[
+  {
+    "id": "eng-0004",
+    "subject": "english",
+    "topic": "E4",
+    "skill": "conditionals",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "Choose the option that best explains the sentence. Tunde would have passed if he had read the instructions.",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Tunde did not read the instructions and did not pass",
+        "why": "\"If he had\" with \"would have\" describes something that did not happen."
+      },
+      {
+        "id": "o2",
+        "text": "Tunde read the instructions but did not pass",
+        "why": "The sentence says he did not read them."
+      },
+      {
+        "id": "o3",
+        "text": "Tunde passed because he read the instructions",
+        "why": "Neither part happened."
+      },
+      {
+        "id": "o4",
+        "text": "Tunde may still pass if he reads the instructions",
+        "why": "That would be \"will pass if he reads\". Here it is already over.",
+        "cast": "almost"
+      }
+    ],
+    "answer": "o1",
+    "hint": "Did he read them?",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-12-02"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "eng-0005",
+    "subject": "english",
+    "topic": "E4",
+    "skill": "idioms",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "Choose the option that best explains the sentence. The chairman turned a deaf ear to their complaints.",
+    "options": [
+      {
+        "id": "o1",
+        "text": "He refused to pay attention to the complaints",
+        "why": "To turn a deaf ear means to ignore something on purpose."
+      },
+      {
+        "id": "o2",
+        "text": "He could not hear the complaints",
+        "why": "That takes the idiom word for word."
+      },
+      {
+        "id": "o3",
+        "text": "He listened carefully to the complaints",
+        "why": "That is the opposite.",
+        "cast": "skim"
+      },
+      {
+        "id": "o4",
+        "text": "He promised to act on the complaints",
+        "why": "The idiom says nothing about a promise."
+      }
+    ],
+    "answer": "o1",
+    "hint": "It was his choice.",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-12-02"
+    },
+    "status": "checked"
+  }
+]

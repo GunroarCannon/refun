@@ -1,0 +1,46 @@
+[
+  {
+    "id": "phy-0006",
+    "subject": "physics",
+    "topic": "P15",
+    "skill": "specific-heat",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "How much heat raises the temperature of 2 kg of water from 30 °C to 80 °C? (specific heat capacity of water = 4200 J/kg K)",
+    "options": [
+      {
+        "id": "o1",
+        "text": "420 kJ",
+        "why": "Q = mcΔθ = 2 x 4200 x 50 = 420 000 J = 420 kJ."
+      },
+      {
+        "id": "o2",
+        "text": "672 kJ",
+        "why": "That uses 80 °C. The formula needs the change, 50.",
+        "cast": "almost"
+      },
+      {
+        "id": "o3",
+        "text": "252 kJ",
+        "why": "That uses 30 °C. The formula needs the change, 50."
+      },
+      {
+        "id": "o4",
+        "text": "210 kJ",
+        "why": "The mass was left out."
+      }
+    ],
+    "answer": "o1",
+    "hint": "What is the change in temperature?",
+    "calc": {
+      "expr": "2*4200*(80-30)/1000",
+      "value": 420,
+      "unit": "kJ"
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  }
+]

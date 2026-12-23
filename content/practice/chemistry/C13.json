@@ -1,0 +1,41 @@
+[
+  {
+    "id": "chm-0009",
+    "subject": "chemistry",
+    "topic": "C13",
+    "skill": "catalysts",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "Manganese(IV) oxide speeds up the decomposition of hydrogen peroxide because it",
+    "options": [
+      {
+        "id": "o1",
+        "text": "provides a path with a lower activation energy",
+        "why": "More collisions now have enough energy to react."
+      },
+      {
+        "id": "o2",
+        "text": "gives the particles more energy",
+        "why": "Heating does that. A catalyst does not."
+      },
+      {
+        "id": "o3",
+        "text": "increases the total volume of oxygen formed",
+        "why": "The amount is the same. It only comes sooner.",
+        "cast": "almost"
+      },
+      {
+        "id": "o4",
+        "text": "is used up as a reactant",
+        "why": "A catalyst can be recovered at the end."
+      }
+    ],
+    "answer": "o1",
+    "hint": "What does a catalyst change on an energy diagram?",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  }
+]

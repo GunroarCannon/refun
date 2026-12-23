@@ -1,0 +1,40 @@
+[
+  {
+    "id": "bio-0004",
+    "subject": "biology",
+    "topic": "B8",
+    "skill": "excretory-structures",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "Malpighian tubules are the excretory organs of",
+    "options": [
+      {
+        "id": "o1",
+        "text": "cockroaches",
+        "why": "Insects use Malpighian tubules."
+      },
+      {
+        "id": "o2",
+        "text": "earthworms",
+        "why": "Earthworms use nephridia."
+      },
+      {
+        "id": "o3",
+        "text": "flatworms",
+        "why": "Flatworms use flame cells."
+      },
+      {
+        "id": "o4",
+        "text": "Amoeba",
+        "why": "Amoeba uses a contractile vacuole."
+      }
+    ],
+    "answer": "o1",
+    "hint": "Think of an animal with six legs.",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  }
+]

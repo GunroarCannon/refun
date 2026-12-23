@@ -1,0 +1,41 @@
+[
+  {
+    "id": "eng-0001",
+    "subject": "english",
+    "topic": "E7",
+    "skill": "concord-proximity",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "Choose the option that best completes the sentence. Neither the teacher nor the students ____ in the hall when the light went off.",
+    "options": [
+      {
+        "id": "o1",
+        "text": "were",
+        "why": "With neither and nor, the verb agrees with the nearer noun, \"students\". The time is past."
+      },
+      {
+        "id": "o2",
+        "text": "was",
+        "why": "That agrees with \"teacher\", the noun further away.",
+        "cast": "almost"
+      },
+      {
+        "id": "o3",
+        "text": "are",
+        "why": "The number is right, but \"went off\" shows that the time is past."
+      },
+      {
+        "id": "o4",
+        "text": "is",
+        "why": "Wrong number and wrong time."
+      }
+    ],
+    "answer": "o1",
+    "hint": "Which noun is closest to the gap?",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-12-02"
+    },
+    "status": "checked"
+  }
+]

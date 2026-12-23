@@ -1,0 +1,47 @@
+[
+  {
+    "id": "phy-0009",
+    "subject": "physics",
+    "topic": "P38",
+    "skill": "half-life",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "A radioactive sample has a mass of 80 g and a half-life of 5 days. How much of it has not decayed after 15 days?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "10 g",
+        "why": "15 days is 3 half-lives: 80, 40, 20, 10."
+      },
+      {
+        "id": "o2",
+        "text": "70 g",
+        "why": "That is how much has decayed. Read what is being asked.",
+        "cast": "skim"
+      },
+      {
+        "id": "o3",
+        "text": "26.7 g",
+        "why": "That is 80/3. Halve three times. Do not divide by three."
+      },
+      {
+        "id": "o4",
+        "text": "20 g",
+        "why": "That is after two half-lives, not three.",
+        "cast": "almost"
+      }
+    ],
+    "answer": "o1",
+    "hint": "How many half-lives fit into 15 days?",
+    "calc": {
+      "expr": "80*0.5**(15/5)",
+      "value": 10,
+      "unit": "g"
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  }
+]

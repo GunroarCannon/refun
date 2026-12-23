@@ -1,0 +1,90 @@
+[
+  {
+    "id": "chm-0004",
+    "subject": "chemistry",
+    "topic": "C9",
+    "skill": "ph",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "What is the pH of 0.01 mol/dm^3^ hydrochloric acid?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "2",
+        "why": "HCl ionises fully, so [H^+^] = 10^-2^ and pH = 2."
+      },
+      {
+        "id": "o2",
+        "text": "12",
+        "why": "That is the pOH. Acids have a pH below 7.",
+        "cast": "almost"
+      },
+      {
+        "id": "o3",
+        "text": "1",
+        "why": "That is the pH of 0.1 mol/dm^3^. Count the decimal places."
+      },
+      {
+        "id": "o4",
+        "text": "0.01",
+        "why": "That is the concentration. pH = -log[H^+^]."
+      }
+    ],
+    "answer": "o1",
+    "hint": "Write 0.01 as a power of ten.",
+    "calc": {
+      "expr": "-log10(0.01)",
+      "value": 2,
+      "unit": ""
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "chm-0005",
+    "subject": "chemistry",
+    "topic": "C9",
+    "skill": "titration",
+    "bank": "practice",
+    "difficulty": 3,
+    "stem": "25 cm^3^ of sodium hydroxide solution is neutralised by 20 cm^3^ of 0.1 mol/dm^3^ tetraoxosulphate(VI) acid. What is the concentration of the sodium hydroxide?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "0.16 mol/dm^3^",
+        "why": "One H~2~SO~4~ reacts with two NaOH, so 2 x 0.1 x 20/25 = 0.16."
+      },
+      {
+        "id": "o2",
+        "text": "0.08 mol/dm^3^",
+        "why": "That treats the reaction as 1 to 1. This acid gives two H^+^.",
+        "cast": "almost"
+      },
+      {
+        "id": "o3",
+        "text": "0.04 mol/dm^3^",
+        "why": "The mole ratio was used the wrong way round."
+      },
+      {
+        "id": "o4",
+        "text": "0.25 mol/dm^3^",
+        "why": "The two volumes were swapped."
+      }
+    ],
+    "answer": "o1",
+    "hint": "Write the balanced equation first.",
+    "calc": {
+      "expr": "2*0.1*20/25",
+      "value": 0.16,
+      "unit": "mol/dm^3^"
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  }
+]

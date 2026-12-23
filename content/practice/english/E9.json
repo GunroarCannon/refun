@@ -1,0 +1,41 @@
+[
+  {
+    "id": "eng-0007",
+    "subject": "english",
+    "topic": "E9",
+    "skill": "consonants",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "Which word contains the same consonant sound as the letters in bold? **ch**emist",
+    "options": [
+      {
+        "id": "o1",
+        "text": "account",
+        "why": "\"Chemist\" starts with /k/, and the \"cc\" in \"account\" is also /k/."
+      },
+      {
+        "id": "o2",
+        "text": "cheese",
+        "why": "That is /tʃ/. The spelling matches, but the sound does not.",
+        "cast": "almost"
+      },
+      {
+        "id": "o3",
+        "text": "machine",
+        "why": "That \"ch\" is /ʃ/."
+      },
+      {
+        "id": "o4",
+        "text": "city",
+        "why": "That \"c\" is /s/, and there is no /k/ in the word."
+      }
+    ],
+    "answer": "o1",
+    "hint": "Say \"chemist\" slowly. What is the first sound?",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-12-02"
+    },
+    "status": "checked"
+  }
+]

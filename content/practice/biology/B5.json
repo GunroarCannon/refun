@@ -1,0 +1,40 @@
+[
+  {
+    "id": "bio-0001",
+    "subject": "biology",
+    "topic": "B5",
+    "skill": "food-tests",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "A food sample is warmed with Benedict's solution and gives a brick-red precipitate. The food contains",
+    "options": [
+      {
+        "id": "o1",
+        "text": "reducing sugar",
+        "why": "Benedict's turns from blue to brick red with sugars such as glucose."
+      },
+      {
+        "id": "o2",
+        "text": "starch",
+        "why": "Starch is tested with iodine, which turns blue-black."
+      },
+      {
+        "id": "o3",
+        "text": "protein",
+        "why": "Protein is tested with Biuret or Millon's reagent."
+      },
+      {
+        "id": "o4",
+        "text": "fat",
+        "why": "Fat gives a red colour with Sudan III, or a greasy spot on paper."
+      }
+    ],
+    "answer": "o1",
+    "hint": "Which test needs warming and starts out blue?",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  }
+]

@@ -1,0 +1,41 @@
+[
+  {
+    "id": "eng-0009",
+    "subject": "english",
+    "topic": "E11",
+    "skill": "word-stress",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "In which option is \"photographer\" stressed correctly?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "phoTOgrapher",
+        "why": "The stress is on the second syllable. Compare PHOtograph and photoGRAphic."
+      },
+      {
+        "id": "o2",
+        "text": "PHOtographer",
+        "why": "That is where \"photograph\" is stressed. It moves when -er is added.",
+        "cast": "almost"
+      },
+      {
+        "id": "o3",
+        "text": "photoGRApher",
+        "why": "That is where \"photographic\" is stressed."
+      },
+      {
+        "id": "o4",
+        "text": "photograPHER",
+        "why": "The ending -er is not stressed."
+      }
+    ],
+    "answer": "o1",
+    "hint": "Is it the same as in \"photograph\"?",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-12-02"
+    },
+    "status": "checked"
+  }
+]

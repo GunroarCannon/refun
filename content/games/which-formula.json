@@ -1,0 +1,483 @@
+[
+  {
+    "id": "wf-0001",
+    "subject": "physics",
+    "topic": "P3",
+    "skill": "pick-formula-motion",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "A stone is dropped from the top of a 45 m building. Which formula finds how long it takes to reach the ground?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "s = ut + ½at^2^",
+        "why": "Distance, starting speed (0) and acceleration (g) are known, and time is wanted. This is the one with all four."
+      },
+      {
+        "id": "o2",
+        "text": "v = fλ",
+        "why": "That is for waves. Nothing here has a frequency."
+      },
+      {
+        "id": "o3",
+        "text": "W = Fs cos θ",
+        "why": "That gives work done. No force is given, and time is wanted."
+      },
+      {
+        "id": "o4",
+        "text": "P = hρg",
+        "why": "That is pressure in a liquid. The 45 m is a fall, not a depth."
+      }
+    ],
+    "answer": "o1",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "wf-0002",
+    "subject": "physics",
+    "topic": "P3",
+    "skill": "pick-formula-motion",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "A car moving at 20 m/s brakes steadily and stops in 50 m. Which formula finds its deceleration?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "v^2^ = u^2^ + 2as",
+        "why": "Start speed, end speed (0) and distance are known. No time is given, so this is the equation without t."
+      },
+      {
+        "id": "o2",
+        "text": "v = u + at",
+        "why": "That needs the time, which is not given."
+      },
+      {
+        "id": "o3",
+        "text": "s = ut + ½at^2^",
+        "why": "That also needs the time."
+      },
+      {
+        "id": "o4",
+        "text": "F = ma",
+        "why": "No force or mass is given."
+      }
+    ],
+    "answer": "o1",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "wf-0003",
+    "subject": "physics",
+    "topic": "P6",
+    "skill": "pick-formula-energy",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "A 2 kg ball rolls along the floor at 3 m/s. Which formula finds the energy it has because it is moving?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "KE = ½mv^2^",
+        "why": "Energy of motion uses mass and speed, both given."
+      },
+      {
+        "id": "o2",
+        "text": "PE = mgh",
+        "why": "That is energy due to height. The ball is on the floor."
+      },
+      {
+        "id": "o3",
+        "text": "P = Fv",
+        "why": "That gives power, not energy, and no force is given."
+      },
+      {
+        "id": "o4",
+        "text": "W = Fs cos θ",
+        "why": "No force or distance is given."
+      }
+    ],
+    "answer": "o1",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "wf-0004",
+    "subject": "physics",
+    "topic": "P10",
+    "skill": "pick-formula-pressure",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "A diver is 20 m below the surface of a lake. Which formula finds the pressure the water puts on her?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "P = hρg",
+        "why": "Depth, density of water and g are all that is needed."
+      },
+      {
+        "id": "o2",
+        "text": "P = F/A",
+        "why": "No force or area is given."
+      },
+      {
+        "id": "o3",
+        "text": "PV = nRT",
+        "why": "That is for gases, not a liquid at depth."
+      },
+      {
+        "id": "o4",
+        "text": "P = IV",
+        "why": "That is electrical power."
+      }
+    ],
+    "answer": "o1",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "wf-0005",
+    "subject": "physics",
+    "topic": "P20",
+    "skill": "pick-formula-waves",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "A wave has a frequency of 50 Hz and a wavelength of 4 m. Which formula finds how fast it travels?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "v = fλ",
+        "why": "Speed of a wave = frequency x wavelength."
+      },
+      {
+        "id": "o2",
+        "text": "T = 1/f",
+        "why": "That gives the period, not the speed."
+      },
+      {
+        "id": "o3",
+        "text": "v = u + at",
+        "why": "That is for accelerating bodies."
+      },
+      {
+        "id": "o4",
+        "text": "f = v/4L",
+        "why": "That is for a closed pipe, and no pipe length is given."
+      }
+    ],
+    "answer": "o1",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "wf-0006",
+    "subject": "physics",
+    "topic": "P21",
+    "skill": "pick-formula-echo",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "A girl shouts towards a cliff and hears the echo 2 s later. Sound travels at 340 m/s. Which formula finds how far away the cliff is?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "2d = vt",
+        "why": "In 2 s the sound goes to the cliff and back, so it covers twice the distance."
+      },
+      {
+        "id": "o2",
+        "text": "d = v/t",
+        "why": "Distance is speed x time, not speed divided by time."
+      },
+      {
+        "id": "o3",
+        "text": "v = fλ",
+        "why": "No frequency or wavelength is given."
+      },
+      {
+        "id": "o4",
+        "text": "s = ut + ½at^2^",
+        "why": "Sound does not speed up in air."
+      }
+    ],
+    "answer": "o1",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "draft"
+  },
+  {
+    "id": "wf-0007",
+    "subject": "physics",
+    "topic": "P31",
+    "skill": "pick-formula-circuits",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "A cell of e.m.f. 3 V and internal resistance 1 Ω is joined to a 5 Ω resistor. Which formula finds the current?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "E = I(R + r)",
+        "why": "The current passes through the cell's own resistance as well as the 5 Ω, so both go in."
+      },
+      {
+        "id": "o2",
+        "text": "V = IR",
+        "why": "Using only the 5 Ω leaves out the internal resistance."
+      },
+      {
+        "id": "o3",
+        "text": "P = IV",
+        "why": "That gives power, not current."
+      },
+      {
+        "id": "o4",
+        "text": "R = ρL/A, with ρ the resistivity",
+        "why": "That finds a resistance from length and area, which are not given."
+      }
+    ],
+    "answer": "o1",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "wf-0008",
+    "subject": "physics",
+    "topic": "P15",
+    "skill": "pick-formula-heat",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "How much heat is needed to warm 0.5 kg of water by 20 K? Which formula fits?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Q = mcΔθ",
+        "why": "Mass, specific heat capacity and temperature change: heat to warm something up."
+      },
+      {
+        "id": "o2",
+        "text": "Q = mL",
+        "why": "That is heat to change state, such as melting. The water stays liquid."
+      },
+      {
+        "id": "o3",
+        "text": "Q = IVt",
+        "why": "That is electrical energy, and no current or voltage is given."
+      },
+      {
+        "id": "o4",
+        "text": "PV = nRT",
+        "why": "That is a gas law."
+      }
+    ],
+    "answer": "o1",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "wf-0009",
+    "subject": "physics",
+    "topic": "P32",
+    "skill": "pick-formula-electric-energy",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "An electric iron rated 1000 W is used for 3 hours. Which formula finds the energy it uses, in kWh?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "E = Pt",
+        "why": "Energy = power x time. In kilowatts and hours, that is 1 x 3."
+      },
+      {
+        "id": "o2",
+        "text": "P = I^2^R",
+        "why": "No current or resistance is given."
+      },
+      {
+        "id": "o3",
+        "text": "V = IR",
+        "why": "That links voltage, current and resistance, none of which is given."
+      },
+      {
+        "id": "o4",
+        "text": "Q = It",
+        "why": "That gives charge, not energy."
+      }
+    ],
+    "answer": "o1",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "wf-0010",
+    "subject": "chemistry",
+    "topic": "C2",
+    "skill": "pick-formula-moles",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "How many moles of oxygen are in 11.2 dm^3^ of the gas at s.t.p.? Which formula fits?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "n = V/22.4",
+        "why": "At s.t.p., one mole of any gas fills 22.4 dm^3^."
+      },
+      {
+        "id": "o2",
+        "text": "n = m/M",
+        "why": "That needs the mass, which is not given."
+      },
+      {
+        "id": "o3",
+        "text": "Q = It",
+        "why": "That is for electrolysis."
+      },
+      {
+        "id": "o4",
+        "text": "pH = −log[H^+^]",
+        "why": "That is for acids in solution."
+      }
+    ],
+    "answer": "o1",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "wf-0011",
+    "subject": "chemistry",
+    "topic": "C3",
+    "skill": "pick-formula-diffusion",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "Gas Y diffuses 4 times as fast as oxygen under the same conditions. Which formula finds the molar mass of Y?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "r~1~/r~2~ = √(M~2~/M~1~)",
+        "why": "Graham's law: rate of diffusion is inversely proportional to the square root of molar mass."
+      },
+      {
+        "id": "o2",
+        "text": "P~1~V~1~ = P~2~V~2~",
+        "why": "Boyle's law links pressure and volume, not rates."
+      },
+      {
+        "id": "o3",
+        "text": "V~1~/T~1~ = V~2~/T~2~",
+        "why": "Charles' law links volume and temperature."
+      },
+      {
+        "id": "o4",
+        "text": "P = p~1~ + p~2~",
+        "why": "Dalton's law adds partial pressures."
+      }
+    ],
+    "answer": "o1",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "wf-0012",
+    "subject": "chemistry",
+    "topic": "C11",
+    "skill": "pick-formula-electrolysis",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "For how long must 2 A flow to deposit 0.64 g of copper? Which formula fits?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "m = ItM/(nF)",
+        "why": "Faraday's laws link mass deposited to current, time, molar mass and the charge on the ion."
+      },
+      {
+        "id": "o2",
+        "text": "V = IR",
+        "why": "No voltage or resistance is involved."
+      },
+      {
+        "id": "o3",
+        "text": "n = V/22.4 dm^3^ at s.t.p.",
+        "why": "That is for gas volumes. Copper is a solid."
+      },
+      {
+        "id": "o4",
+        "text": "E = hf",
+        "why": "That is the energy of a photon."
+      }
+    ],
+    "answer": "o1",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "wf-0013",
+    "subject": "chemistry",
+    "topic": "C9",
+    "skill": "pick-formula-titration",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "What volume of 0.1 mol/dm^3^ hydrochloric acid neutralises 25 cm^3^ of 0.2 mol/dm^3^ sodium hydroxide? Which formula fits?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "C~A~V~A~/C~B~V~B~ = n~A~/n~B~",
+        "why": "The titration formula links concentrations and volumes through the mole ratio in the equation."
+      },
+      {
+        "id": "o2",
+        "text": "pH = −log[H^+^]",
+        "why": "That gives the pH, not a volume."
+      },
+      {
+        "id": "o3",
+        "text": "n = V/22.4",
+        "why": "That is for gases at s.t.p."
+      },
+      {
+        "id": "o4",
+        "text": "Rate ∝ 1/√M",
+        "why": "That is Graham's law for gases."
+      }
+    ],
+    "answer": "o1",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  }
+]

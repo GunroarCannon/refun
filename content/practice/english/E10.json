@@ -1,0 +1,41 @@
+[
+  {
+    "id": "eng-0008",
+    "subject": "english",
+    "topic": "E10",
+    "skill": "rhymes",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "Which word rhymes with \"though\"?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "toe",
+        "why": "Both end in the sound /əʊ/."
+      },
+      {
+        "id": "o2",
+        "text": "tough",
+        "why": "It rhymes with \"stuff\".",
+        "cast": "almost"
+      },
+      {
+        "id": "o3",
+        "text": "cough",
+        "why": "It rhymes with \"off\"."
+      },
+      {
+        "id": "o4",
+        "text": "through",
+        "why": "It rhymes with \"too\"."
+      }
+    ],
+    "answer": "o1",
+    "hint": "Ignore the spelling.",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-12-02"
+    },
+    "status": "checked"
+  }
+]

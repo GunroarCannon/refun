@@ -1,0 +1,45 @@
+[
+  {
+    "id": "chm-0006",
+    "subject": "chemistry",
+    "topic": "C10",
+    "skill": "oxidation-numbers",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "What is the oxidation number of manganese in KMnO~4~?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "+7",
+        "why": "K is +1 and four O make -8. So 1 + Mn - 8 = 0, and Mn = +7."
+      },
+      {
+        "id": "o2",
+        "text": "+8",
+        "why": "The potassium was forgotten."
+      },
+      {
+        "id": "o3",
+        "text": "+6",
+        "why": "The +1 from potassium was taken away twice."
+      },
+      {
+        "id": "o4",
+        "text": "+4",
+        "why": "That is manganese in MnO~2~, a different compound."
+      }
+    ],
+    "answer": "o1",
+    "hint": "The whole compound adds up to zero.",
+    "calc": {
+      "expr": "8-1",
+      "value": 7,
+      "unit": ""
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  }
+]

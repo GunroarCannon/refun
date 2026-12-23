@@ -1,0 +1,132 @@
+[
+  {
+    "id": "cf-white-powder",
+    "topic": "C9",
+    "subject": "chemistry",
+    "skill": "tests-for-ions",
+    "title": "The white powder",
+    "intro": "A bag of white powder was left on the laboratory bench. It is one of four salts. Which one?",
+    "clues": [
+      "It dissolves in water and gives a colourless solution.",
+      "Sodium hydroxide solution gives a white precipitate, which dissolves in excess.",
+      "Aqueous ammonia gives a white precipitate that does not dissolve in excess.",
+      "Acidified barium chloride solution gives a white precipitate."
+    ],
+    "suspects": [
+      {
+        "id": "al-sulphate",
+        "name": "Aluminium tetraoxosulphate(VI)",
+        "why": "Al^3+^ gives a white precipitate that dissolves in excess sodium hydroxide but not in excess ammonia, and the barium chloride test shows tetraoxosulphate(VI)."
+      },
+      {
+        "id": "zn-sulphate",
+        "name": "Zinc tetraoxosulphate(VI)",
+        "why": "Zinc's white precipitate dissolves in excess ammonia. Clue 3 rules it out."
+      },
+      {
+        "id": "mg-sulphate",
+        "name": "Magnesium tetraoxosulphate(VI)",
+        "why": "Magnesium's white precipitate does not dissolve in excess sodium hydroxide. Clue 2 rules it out."
+      },
+      {
+        "id": "al-chloride",
+        "name": "Aluminium chloride",
+        "why": "A chloride gives no precipitate with acidified barium chloride. Clue 4 rules it out."
+      }
+    ],
+    "culprit": "al-sulphate",
+    "why": "Clues 2 and 3 together point to Al^3+^, and clue 4 to the tetraoxosulphate(VI) ion.",
+    "endings": [
+      "One clue was not enough to be sure, but you were right. Inspector Why wants to see your working.",
+      "Two clues. A bold arrest, and a correct one.",
+      "Three clues. Careful and correct.",
+      "All four clues. Slow, sure, and the powder is in custody."
+    ],
+    "status": "checked"
+  },
+  {
+    "id": "cf-baby-mixup",
+    "topic": "B21",
+    "subject": "biology",
+    "skill": "abo-inheritance",
+    "title": "The baby mix-up",
+    "intro": "Three couples had babies on the same night, and the name tags fell off. One baby is blood group O. Whose baby is it?",
+    "clues": [
+      "The baby is blood group O, so it carries two O alleles.",
+      "A child gets one allele from each parent.",
+      "A parent with blood group AB has the alleles A and B, and no O.",
+      "Mr Okafor's mother was group O. Mrs Okafor's father was also group O."
+    ],
+    "suspects": [
+      {
+        "id": "okafor",
+        "name": "The Okafors: mother group A, father group B",
+        "why": "Each of them got an O allele from a group O parent, so they are AO and BO. Together they can have an OO child."
+      },
+      {
+        "id": "bello",
+        "name": "The Bellos: mother group AB, father group O",
+        "why": "An AB mother has no O allele to give, so their children are A or B, never O."
+      },
+      {
+        "id": "adeyemi",
+        "name": "The Adeyemis: both group AB",
+        "why": "Neither parent has an O allele. Their children are A, B or AB."
+      }
+    ],
+    "culprit": "okafor",
+    "why": "A group O baby needs an O allele from each parent. Only the Okafors can both give one.",
+    "endings": [
+      "One clue, and a lucky guess. Inspector Why suspects you peeked.",
+      "Two clues. Quick, and correct.",
+      "Three clues. The right family, for the right reason.",
+      "Every clue used. The baby is home, and the paperwork is perfect."
+    ],
+    "status": "checked"
+  },
+  {
+    "id": "cf-blackout",
+    "topic": "P31",
+    "subject": "physics",
+    "skill": "fault-finding",
+    "title": "The blackout",
+    "intro": "The generator is on, but the lamp in the parlour stays dark. Find the fault.",
+    "clues": [
+      "The lamps in the other rooms, on the same fuse, are lit.",
+      "With the switch on, a voltmeter across the switch reads 0 V.",
+      "With the switch on, a voltmeter across the lamp's terminals reads 220 V.",
+      "With the lamp taken out, an ohmmeter across the lamp's terminals shows no reading: the resistance is too high to measure."
+    ],
+    "suspects": [
+      {
+        "id": "filament",
+        "name": "A broken filament in the lamp",
+        "why": "The full voltage reaches the lamp, but no current can flow through a broken filament."
+      },
+      {
+        "id": "fuse",
+        "name": "A blown fuse",
+        "why": "Other lamps on the same fuse are lit, so the fuse is fine."
+      },
+      {
+        "id": "switch",
+        "name": "A faulty switch",
+        "why": "0 V across a closed switch means it conducts. A broken switch would show the full voltage across it."
+      },
+      {
+        "id": "wire",
+        "name": "A cut wire to the parlour",
+        "why": "220 V reaches the lamp's terminals, so the wires are carrying the supply."
+      }
+    ],
+    "culprit": "filament",
+    "why": "Clue 3 shows the supply reaches the lamp. Clue 4 shows the break is inside the lamp itself.",
+    "endings": [
+      "One clue? Brave. Correct, but brave.",
+      "Two clues. A good electrician's guess.",
+      "Three clues. That is how fault-finding is done.",
+      "All four clues. The lamp is changed, and the light is back."
+    ],
+    "status": "checked"
+  }
+]

@@ -1,0 +1,47 @@
+[
+  {
+    "id": "phy-0005",
+    "subject": "physics",
+    "topic": "P14",
+    "skill": "charles-law",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "A gas fills 300 cm^3^ at 27 °C. It is heated to 127 °C at constant pressure. What is its new volume?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "400 cm^3^",
+        "why": "In kelvin: 300 K and 400 K. V = 300 x 400/300 = 400 cm^3^."
+      },
+      {
+        "id": "o2",
+        "text": "1411 cm^3^",
+        "why": "That uses Celsius. Gas laws need kelvin, so add 273 first.",
+        "cast": "units"
+      },
+      {
+        "id": "o3",
+        "text": "225 cm^3^",
+        "why": "The temperatures are swapped. A heated gas should get bigger."
+      },
+      {
+        "id": "o4",
+        "text": "300 cm^3^",
+        "why": "The pressure is constant here, not the volume.",
+        "cast": "skim"
+      }
+    ],
+    "answer": "o1",
+    "hint": "What must you do to both temperatures?",
+    "calc": {
+      "expr": "300*(127+273)/(27+273)",
+      "value": 400,
+      "unit": "cm^3^"
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  }
+]

@@ -1,0 +1,46 @@
+[
+  {
+    "id": "phy-0004",
+    "subject": "physics",
+    "topic": "P11",
+    "skill": "relative-density",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "A stone weighs 50 N in air and 30 N when fully under water. What is its relative density?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "2.5",
+        "why": "Loss of weight = 50 - 30 = 20 N. Relative density = 50/20 = 2.5."
+      },
+      {
+        "id": "o2",
+        "text": "1.67",
+        "why": "That divides by the weight in water. Divide by the loss of weight.",
+        "cast": "almost"
+      },
+      {
+        "id": "o3",
+        "text": "0.4",
+        "why": "The fraction is upside down. A stone sinks, so its value must be above 1."
+      },
+      {
+        "id": "o4",
+        "text": "0.6",
+        "why": "That is weight in water over weight in air."
+      }
+    ],
+    "answer": "o1",
+    "hint": "How much weight did it seem to lose?",
+    "calc": {
+      "expr": "50/(50-30)",
+      "value": 2.5,
+      "unit": ""
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  }
+]

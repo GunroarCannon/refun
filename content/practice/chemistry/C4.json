@@ -1,0 +1,40 @@
+[
+  {
+    "id": "chm-0003",
+    "subject": "chemistry",
+    "topic": "C4",
+    "skill": "isotopes",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "Two isotopes of an element have different numbers of",
+    "options": [
+      {
+        "id": "o1",
+        "text": "neutrons",
+        "why": "Isotopes have the same number of protons, but different numbers of neutrons."
+      },
+      {
+        "id": "o2",
+        "text": "protons",
+        "why": "A different number of protons would make it a different element."
+      },
+      {
+        "id": "o3",
+        "text": "electrons",
+        "why": "Neutral atoms of the same element have the same number of electrons."
+      },
+      {
+        "id": "o4",
+        "text": "electron shells",
+        "why": "The electrons are arranged in the same way, so isotopes react in the same way."
+      }
+    ],
+    "answer": "o1",
+    "hint": "What makes the mass numbers differ?",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  }
+]

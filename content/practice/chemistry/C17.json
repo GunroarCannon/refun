@@ -1,0 +1,40 @@
+[
+  {
+    "id": "chm-0010",
+    "subject": "chemistry",
+    "topic": "C17",
+    "skill": "alkanol-classes",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "Which of these is a secondary alkanol?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Butan-2-ol",
+        "why": "The carbon with the OH is joined to two other carbons."
+      },
+      {
+        "id": "o2",
+        "text": "Propan-1-ol",
+        "why": "The OH is on an end carbon, so it is primary."
+      },
+      {
+        "id": "o3",
+        "text": "Ethanol",
+        "why": "The OH carbon is joined to only one other carbon, so it is primary."
+      },
+      {
+        "id": "o4",
+        "text": "2-methylpropan-2-ol",
+        "why": "The OH carbon is joined to three other carbons, so it is tertiary."
+      }
+    ],
+    "answer": "o1",
+    "hint": "Count the carbons joined to the carbon that holds the OH.",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  }
+]

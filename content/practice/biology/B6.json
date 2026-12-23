@@ -1,0 +1,41 @@
+[
+  {
+    "id": "bio-0002",
+    "subject": "biology",
+    "topic": "B6",
+    "skill": "blood-vessels",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "Which vessel carries blood rich in oxygen from the lungs to the heart?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Pulmonary vein",
+        "why": "Veins go to the heart. In adults, this is the only one carrying oxygen-rich blood."
+      },
+      {
+        "id": "o2",
+        "text": "Pulmonary artery",
+        "why": "This goes the other way, from the heart to the lungs, and is low in oxygen.",
+        "cast": "almost"
+      },
+      {
+        "id": "o3",
+        "text": "Aorta",
+        "why": "This carries oxygen-rich blood from the heart to the body."
+      },
+      {
+        "id": "o4",
+        "text": "Vena cava",
+        "why": "This brings blood low in oxygen back from the body."
+      }
+    ],
+    "answer": "o1",
+    "hint": "Towards the heart: artery or vein?",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  }
+]

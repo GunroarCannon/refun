@@ -1,0 +1,41 @@
+[
+  {
+    "id": "bio-0009",
+    "subject": "biology",
+    "topic": "B18",
+    "skill": "soil-types",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "Which soil holds the most water?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Clay",
+        "why": "Its particles are tiny and close together, so water moves out slowly."
+      },
+      {
+        "id": "o2",
+        "text": "Sand",
+        "why": "Its large spaces let water drain quickly."
+      },
+      {
+        "id": "o3",
+        "text": "Loam",
+        "why": "Loam holds a useful amount and is best for most crops, but clay holds more.",
+        "cast": "almost"
+      },
+      {
+        "id": "o4",
+        "text": "Gravel",
+        "why": "Its very large spaces hold almost no water."
+      }
+    ],
+    "answer": "o1",
+    "hint": "Smallest particles.",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  }
+]

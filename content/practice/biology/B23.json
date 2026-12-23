@@ -1,0 +1,41 @@
+[
+  {
+    "id": "bio-0010",
+    "subject": "biology",
+    "topic": "B23",
+    "skill": "lamarck-darwin",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "\"Giraffes have long necks because their ancestors kept stretching for leaves and passed on the longer necks.\" Whose idea is this?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Lamarck",
+        "why": "He said that used parts grow, and that these changes are inherited."
+      },
+      {
+        "id": "o2",
+        "text": "Darwin",
+        "why": "He said that giraffes born with longer necks survived better and had more young.",
+        "cast": "almost"
+      },
+      {
+        "id": "o3",
+        "text": "Mendel",
+        "why": "He worked out how features are inherited, using peas."
+      },
+      {
+        "id": "o4",
+        "text": "Linnaeus",
+        "why": "He is known for naming and grouping living things."
+      }
+    ],
+    "answer": "o1",
+    "hint": "Did the neck change during the animal's life?",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  }
+]
