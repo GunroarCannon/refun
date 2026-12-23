@@ -4,7 +4,9 @@ Written `Re:Fun` on screen, and `refun` in folder, repository and file names.
 
 An offline web app that helps one student prepare for the UTME (JAMB) on an iPhone. The exam starts 15 March 2027.
 
-**State: planning is done, no app code exists yet.** Update this line when that changes.
+**State: milestones 1 to 5 are built in code (23 December 2026). Not yet checked on a real iPhone. Mocks need 180 approved questions each before the Hall can run one.** Update this line when that changes.
+
+Commands: `npm test` (rules), `npm run typecheck`, `npm run content:check`, `npm run build`, `npx playwright test` (screens in WebKit at iPhone size, screenshots in `screenshots/`), `npm run content:blind -- <file>` (questions without answers, for the blind check).
 
 ## Read first
 

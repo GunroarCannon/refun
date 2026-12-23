@@ -2,7 +2,7 @@
 
 A plan for an iPhone study app for JAMB (UTME) 2027: Use of English, Biology, Chemistry and Physics. No Mac, no App Store, no fees.
 
-**This folder is the plan. The app is not built yet.**
+**The plan, and the app.** The code for milestones 1 to 5 is in `src/`. It has not yet been checked on a real iPhone.
 
 ## Do these first
 
@@ -10,6 +10,15 @@ A plan for an iPhone study app for JAMB (UTME) 2027: Use of English, Biology, Ch
 2. **Start her on the study plan now**, on paper. She should not wait for the app. ([plan](docs/10-study-plan.md))
 3. **Use the new syllabuses.** The PDFs you had are from July 2025. JAMB's current ones are in `sources/`.
 4. **Ask her what she wants** from an app, before much gets built.
+
+## Put it on an iPhone
+
+1. Open **https://gunroarcannon.github.io/refun/** in **Safari** (not Chrome), with data on.
+2. Tap **Share** (the square with an arrow, at the bottom of the screen).
+3. Scroll down, tap **Add to Home Screen**, then **Add**.
+4. Close Safari and open **Re:Fun** from the Home Screen. Study only from the icon: progress made in the Safari tab does not carry over.
+
+The address only works once GitHub Pages is turned on (Settings, Pages, Source: GitHub Actions) and the code is on `main`. Do not change the address or the repository name later: her progress is tied to it.
 
 ## What is in here
 
@@ -31,7 +40,9 @@ A plan for an iPhone study app for JAMB (UTME) 2027: Use of English, Biology, Ch
 | [12 Claude on GitHub](docs/12-claude-on-github.md) | Setup, and what to type |
 | [13 AI after JAMB](docs/13-ai-after-jamb.md) | Studying any PDF with her own Groq or OpenRouter key |
 | [English](docs/subjects/english.md), [Biology](docs/subjects/biology.md), [Chemistry](docs/subjects/chemistry.md), [Physics](docs/subjects/physics.md) | Every syllabus topic: must-knows, traps, activities |
-| `content/samples/` | 40 example questions, 10 per subject |
+| `content/practice/` | Practice questions, one file per topic. The first 40 are blind-checked |
+| `content/games/` | Content for the games |
+| `content/checks/` | Records of blind checks |
 | `.claude/skills/learning-app-design/` | A skill for designing anything that teaches |
 
 ## In short

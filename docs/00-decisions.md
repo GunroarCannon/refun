@@ -28,6 +28,19 @@ To change a decision, edit this file in its own pull request and say why (rule F
 | 20 | Icon: a bold "Re:" on yellow | Your answer | |
 | 21 | AI study from PDFs, after JAMB, with her own key | Your idea. See [13](13-ai-after-jamb.md) | |
 
+## Choices made while building (23 December 2026)
+
+Each is the simplest option that keeps the rules. Change any of them here.
+
+| # | Choice | Why |
+|---|---|---|
+| 22 | Milestones 1 to 5 came as one pull request, one commit per issue, not one pull request per issue (rule F3) | The owner asked for all of it at once |
+| 23 | Until the smartpants busts are copied into the app, the cast is drawn with the same `@dicebear/open-peeps` package as her Peep, with looks set in `content/cast.json` | The busts are not in this repository |
+| 24 | A wrong answer to a skill that is not due yet still sends it back to step 0. A right one changes nothing | docs/06 only covers due or new skills, and rule B3 says what she misses comes back |
+| 25 | English on its own in the Hall is 60 questions in 39 minutes, the same pace as 40 in 26 | docs/03 gives 26 minutes for one subject, which fits 40 questions |
+| 26 | The Hall has a "practice run" of 20 practice questions in 15 minutes, labelled as not a mock | She can learn the keys before Mock 1 exists (rule B8). No mock question is used |
+| 27 | The 40 samples moved to `content/practice/`, one file per topic, with their ids unchanged | docs/08's folder layout |
+
 ## Questions only you can answer
 
 Work can start without these. The "until then" column is what the plan assumes.
