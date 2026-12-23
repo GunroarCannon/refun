@@ -183,5 +183,44 @@
       "syllabus": "2026-10-07"
     },
     "status": "checked"
+  },
+  {
+    "id": "tup-chm-007",
+    "subject": "chemistry",
+    "topic": "C16",
+    "skill": "blast-furnace-parts",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "In the blast furnace used to extract iron, hot air is blown into the furnace through the",
+    "options": [
+      {
+        "id": "o1",
+        "text": "hopper at the top",
+        "why": "The hopper is where the solid charge of iron ore, coke and limestone goes in."
+      },
+      {
+        "id": "o2",
+        "text": "slag notch",
+        "why": "The slag notch is where the molten slag is run off."
+      },
+      {
+        "id": "o3",
+        "text": "tap hole",
+        "why": "The tap hole near the base is where molten iron is drawn off."
+      },
+      {
+        "id": "o4",
+        "text": "tuyeres",
+        "why": "Tuyeres are the nozzles near the bottom through which the hot air blast enters. The air burns the coke to give the heat and carbon(II) oxide."
+      }
+    ],
+    "answer": "o4",
+    "hint": "The hot-air pipes sit near the bottom of the furnace.",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07",
+      "style": "JAMB past-question patterns"
+    },
+    "status": "checked"
   }
 ]

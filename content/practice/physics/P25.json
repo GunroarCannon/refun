@@ -167,5 +167,44 @@
       "syllabus": "2026-10-07"
     },
     "status": "checked"
+  },
+  {
+    "id": "tup-phy-009",
+    "subject": "physics",
+    "topic": "P25",
+    "skill": "lens-image-inside-f",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "A magnifying glass, which is a converging lens of focal length 10 cm, is held 6 cm above a printed word. What kind of image of the word is seen?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "virtual, upright and magnified",
+        "why": "1/v = 1/10 − 1/6 gives v = −15 cm: a virtual image on the same side as the word, 2.5 times bigger. This is how a magnifying glass works."
+      },
+      {
+        "id": "o2",
+        "text": "real, inverted and magnified",
+        "why": "This happens when the object is between F and 2F, that is between 10 cm and 20 cm from this lens."
+      },
+      {
+        "id": "o3",
+        "text": "virtual, upright and diminished",
+        "why": "This is what a diverging lens gives. A converging lens with the object inside F enlarges."
+      },
+      {
+        "id": "o4",
+        "text": "real, inverted and the same size",
+        "why": "This happens only with the object at 2F, 20 cm from this lens."
+      }
+    ],
+    "answer": "o1",
+    "hint": "The object is closer to the lens than the focal point.",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07",
+      "style": "JAMB past-question patterns"
+    },
+    "status": "checked"
   }
 ]

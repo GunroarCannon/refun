@@ -152,5 +152,44 @@
       "syllabus": "2026-10-07"
     },
     "status": "checked"
+  },
+  {
+    "id": "tup-phy-003",
+    "subject": "physics",
+    "topic": "P18",
+    "skill": "gas-pressure-kinetic",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "According to the kinetic theory, the pressure a gas exerts on a wall of its container is equal to",
+    "options": [
+      {
+        "id": "o1",
+        "text": "the force of attraction between the gas molecules and the wall",
+        "why": "Attraction to the wall would pull molecules in and lower the pressure. The theory treats the walls as places molecules bounce off."
+      },
+      {
+        "id": "o2",
+        "text": "the average speed of the molecules divided by the area of the wall",
+        "why": "Speed divided by area is not a force per area. Mass and the change in momentum are missing."
+      },
+      {
+        "id": "o3",
+        "text": "the change in momentum per second of molecules hitting each unit area of the wall",
+        "why": "Each molecule that bounces off the wall changes its momentum. Change in momentum per second is force, and force per unit area is pressure."
+      },
+      {
+        "id": "o4",
+        "text": "the total weight of all the gas molecules that rest on the floor of the container",
+        "why": "Gas molecules do not rest on the floor. They move about at random and strike every wall, the roof included."
+      }
+    ],
+    "answer": "o3",
+    "hint": "Pressure is force per unit area, and force is rate of change of momentum.",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07",
+      "style": "JAMB past-question patterns"
+    },
+    "status": "checked"
   }
 ]

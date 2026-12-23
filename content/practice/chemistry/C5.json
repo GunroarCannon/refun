@@ -189,5 +189,44 @@
       "syllabus": "2026-10-07"
     },
     "status": "checked"
+  },
+  {
+    "id": "tup-chm-002",
+    "subject": "chemistry",
+    "topic": "C5",
+    "skill": "exhaled-air",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "A gas sample is analysed. By volume it holds about 78% nitrogen, 16% oxygen and 4% carbon(IV) oxide, and it is saturated with water vapour. The sample is most likely",
+    "options": [
+      {
+        "id": "o1",
+        "text": "air breathed out by a person",
+        "why": "Breathing uses up some oxygen (21% falls to about 16%) and adds carbon(IV) oxide (to about 4%) and water vapour."
+      },
+      {
+        "id": "o2",
+        "text": "clean, dry atmospheric air",
+        "why": "Atmospheric air has about 21% oxygen and only about 0.03% carbon(IV) oxide, and dry air holds no water vapour."
+      },
+      {
+        "id": "o3",
+        "text": "gas from a carbon(IV) oxide fire extinguisher",
+        "why": "That gas is almost pure carbon(IV) oxide, with no nitrogen or oxygen to speak of."
+      },
+      {
+        "id": "o4",
+        "text": "the gas left after air is passed over heated copper",
+        "why": "Heated copper removes the oxygen, so the gas left is mostly nitrogen with no oxygen at all."
+      }
+    ],
+    "answer": "o1",
+    "hint": "Compare it with ordinary air: about 21% oxygen and 0.03% carbon(IV) oxide.",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07",
+      "style": "JAMB past-question patterns"
+    },
+    "status": "checked"
   }
 ]

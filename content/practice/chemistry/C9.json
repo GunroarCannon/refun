@@ -286,5 +286,49 @@
       "syllabus": "2026-10-07"
     },
     "status": "checked"
+  },
+  {
+    "id": "tup-chm-003",
+    "subject": "chemistry",
+    "topic": "C9",
+    "skill": "dilution",
+    "bank": "practice",
+    "difficulty": 3,
+    "stem": "What volume of distilled water must be added to 150 cm^3^ of 0.80 mol/dm^3^ hydrochloric acid to bring its concentration down to 0.20 mol/dm^3^?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "600 cm^3^",
+        "why": "This is the final volume of the diluted acid. The question asks how much water is added to the 150 cm^3^."
+      },
+      {
+        "id": "o2",
+        "text": "37.5 cm^3^",
+        "why": "This puts the concentrations the wrong way round. Diluting needs a bigger volume, not a smaller one."
+      },
+      {
+        "id": "o3",
+        "text": "750 cm^3^",
+        "why": "This adds the 150 cm^3^ to the final volume instead of taking it away."
+      },
+      {
+        "id": "o4",
+        "text": "450 cm^3^",
+        "why": "V~2~ = 150 x 0.80/0.20 = 600 cm^3^. Water to add = 600 − 150 = 450 cm^3^."
+      }
+    ],
+    "answer": "o4",
+    "hint": "Use C~1~V~1~ = C~2~V~2~ for the final volume, then take away what you started with.",
+    "calc": {
+      "expr": "150*0.80/0.20-150",
+      "value": 450,
+      "unit": "cm^3^"
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07",
+      "style": "JAMB past-question patterns"
+    },
+    "status": "checked"
   }
 ]

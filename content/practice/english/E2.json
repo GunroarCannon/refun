@@ -1,0 +1,119 @@
+[
+  {
+    "id": "tup-eng-006",
+    "subject": "english",
+    "topic": "E2",
+    "skill": "publishing-vocabulary",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "Choose the option that best completes the sentence. Before her first novel could be printed, the author sent the ____ to the publishing house for editing.",
+    "options": [
+      {
+        "id": "o1",
+        "text": "transcript",
+        "why": "A transcript is a written copy of something spoken or of school results."
+      },
+      {
+        "id": "o2",
+        "text": "manuscript",
+        "why": "A manuscript is the author's text of a book before it is edited and printed."
+      },
+      {
+        "id": "o3",
+        "text": "postscript",
+        "why": "A postscript (P.S.) is a short note added at the end of a letter."
+      },
+      {
+        "id": "o4",
+        "text": "inscription",
+        "why": "An inscription is words carved or written on something, such as a plaque or the first page of a gift copy."
+      }
+    ],
+    "answer": "o2",
+    "hint": "What do we call the author's own copy of a book before it is published?",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07",
+      "style": "JAMB past-question patterns"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "tup-eng-007",
+    "subject": "english",
+    "topic": "E2",
+    "skill": "publishing-vocabulary",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "Choose the option that best completes the sentence. For every copy of his book that is sold, the writer earns a ____ from the publisher.",
+    "options": [
+      {
+        "id": "o1",
+        "text": "dividend",
+        "why": "A dividend is a share of a company's profit paid to its shareholders, not a payment per book sold."
+      },
+      {
+        "id": "o2",
+        "text": "levy",
+        "why": "A levy is a charge someone has to pay, such as a tax. The writer receives this money."
+      },
+      {
+        "id": "o3",
+        "text": "royalty",
+        "why": "A royalty is the sum paid to an author for each copy of the book sold."
+      },
+      {
+        "id": "o4",
+        "text": "rebate",
+        "why": "A rebate is part of a payment given back to the buyer."
+      }
+    ],
+    "answer": "o3",
+    "hint": "What is the payment an author gets on each copy sold?",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07",
+      "style": "JAMB past-question patterns"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "tup-eng-008",
+    "subject": "english",
+    "topic": "E2",
+    "skill": "publishing-vocabulary",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "Choose the option that best completes the sentence. A week before the launch, the publisher sent ____ copies of the book to critics, who did not have to pay for them.",
+    "options": [
+      {
+        "id": "o1",
+        "text": "complementary",
+        "why": "Complementary means completing or going well with something. It is spelt with an e and does not mean free."
+      },
+      {
+        "id": "o2",
+        "text": "compulsory",
+        "why": "Compulsory means required by a rule. Nothing in the sentence forces anyone."
+      },
+      {
+        "id": "o3",
+        "text": "comprehensive",
+        "why": "Comprehensive means complete or covering everything. It says nothing about payment."
+      },
+      {
+        "id": "o4",
+        "text": "complimentary",
+        "why": "Complimentary copies are given free, often to reviewers or guests."
+      }
+    ],
+    "answer": "o4",
+    "hint": "Two words here sound alike. Which one means \"free of charge\"?",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07",
+      "style": "JAMB past-question patterns"
+    },
+    "status": "checked"
+  }
+]

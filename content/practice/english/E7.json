@@ -1203,5 +1203,122 @@
       "syllabus": "2026-12-02"
     },
     "status": "checked"
+  },
+  {
+    "id": "tup-eng-001",
+    "subject": "english",
+    "topic": "E7",
+    "skill": "make-bare-infinitive",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "Choose the option that best completes the sentence. The class teacher made the latecomers ____ the assembly ground before lessons began.",
+    "options": [
+      {
+        "id": "o1",
+        "text": "to sweep",
+        "why": "\"To\" is needed only in the passive: the latecomers were made to sweep. In the active, make takes the bare infinitive."
+      },
+      {
+        "id": "o2",
+        "text": "sweeping",
+        "why": "Make does not take an -ing form after its object."
+      },
+      {
+        "id": "o3",
+        "text": "sweep",
+        "why": "Make someone do something: the bare infinitive follows the object."
+      },
+      {
+        "id": "o4",
+        "text": "swept",
+        "why": "The past tense is already shown by made. The second verb stays in its base form."
+      }
+    ],
+    "answer": "o3",
+    "hint": "After make + object in the active voice, use the verb with no \"to\".",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07",
+      "style": "JAMB past-question patterns"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "tup-eng-002",
+    "subject": "english",
+    "topic": "E7",
+    "skill": "however-word-order",
+    "bank": "practice",
+    "difficulty": 3,
+    "stem": "Choose the option that best completes the sentence. ____, Ada refused to close the shop until she had served the last customer.",
+    "options": [
+      {
+        "id": "o1",
+        "text": "However tired she was",
+        "why": "However + adjective + subject + verb: no matter how tired she was, she kept the shop open."
+      },
+      {
+        "id": "o2",
+        "text": "However she was tired",
+        "why": "Here however would mean \"but\", which needs a full sentence of its own. It cannot open this sentence before Ada."
+      },
+      {
+        "id": "o3",
+        "text": "How tired was she, however",
+        "why": "This is the order of a question. It cannot start a statement."
+      },
+      {
+        "id": "o4",
+        "text": "However was she tired",
+        "why": "Subject and verb are wrongly turned round. In this clause the subject comes before the verb."
+      }
+    ],
+    "answer": "o1",
+    "hint": "However + adjective + subject + verb means \"no matter how\".",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07",
+      "style": "JAMB past-question patterns"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "tup-eng-003",
+    "subject": "english",
+    "topic": "E7",
+    "skill": "verb-preposition",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "Choose the option that best completes the sentence. Every trader in the market must comply ____ the new sanitation rules.",
+    "options": [
+      {
+        "id": "o1",
+        "text": "to",
+        "why": "\"Comply to\" is a common error. We conform to rules but comply with them."
+      },
+      {
+        "id": "o2",
+        "text": "with",
+        "why": "Comply with is the fixed pairing: to obey a rule or request."
+      },
+      {
+        "id": "o3",
+        "text": "by",
+        "why": "We abide by rules, but comply does not take by."
+      },
+      {
+        "id": "o4",
+        "text": "for",
+        "why": "Comply is never followed by for."
+      }
+    ],
+    "answer": "o2",
+    "hint": "Comply takes one fixed preposition.",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07",
+      "style": "JAMB past-question patterns"
+    },
+    "status": "checked"
   }
 ]

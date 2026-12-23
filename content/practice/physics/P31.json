@@ -216,5 +216,88 @@
       "syllabus": "2026-10-07"
     },
     "status": "checked"
+  },
+  {
+    "id": "tup-phy-007",
+    "subject": "physics",
+    "topic": "P31",
+    "skill": "potentiometer-vs-voltmeter",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "A potentiometer is preferred to a voltmeter for measuring the e.m.f. of a cell because, at the balance point,",
+    "options": [
+      {
+        "id": "o1",
+        "text": "the internal resistance of the cell becomes very large",
+        "why": "The internal resistance of the cell does not change. What changes is that no current flows through it."
+      },
+      {
+        "id": "o2",
+        "text": "the current through the cell is at its maximum",
+        "why": "At balance the current through the cell is zero, not a maximum."
+      },
+      {
+        "id": "o3",
+        "text": "no current is drawn from the cell being tested",
+        "why": "With no current there is no lost voltage across the internal resistance, so the reading is the true e.m.f. A voltmeter always draws some current."
+      },
+      {
+        "id": "o4",
+        "text": "the driver cell stops sending current along the wire",
+        "why": "The driver cell keeps a steady current in the wire. That current is what sets up the p.d. along it."
+      }
+    ],
+    "answer": "o3",
+    "hint": "What does a voltmeter take from the cell that a balanced potentiometer does not?",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07",
+      "style": "JAMB past-question patterns"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "tup-phy-008",
+    "subject": "physics",
+    "topic": "P31",
+    "skill": "cell-efficiency",
+    "bank": "practice",
+    "difficulty": 3,
+    "stem": "A battery of e.m.f. 12 V is connected to a lamp. While the current flows, the p.d. across the battery terminals is 9 V. What is the efficiency of the battery in this circuit?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "25%",
+        "why": "That is the share of the energy wasted in the internal resistance, 3 V out of 12 V."
+      },
+      {
+        "id": "o2",
+        "text": "33%",
+        "why": "This divides the lost volts by the terminal p.d., 3/9. Efficiency compares the terminal p.d. with the e.m.f."
+      },
+      {
+        "id": "o3",
+        "text": "133%",
+        "why": "This is 12/9, upside down. No battery can be more than 100% efficient."
+      },
+      {
+        "id": "o4",
+        "text": "75%",
+        "why": "Efficiency = IV/IE = V/E = 9/12 = 0.75, so 75%. The other 3 V is lost inside the battery."
+      }
+    ],
+    "answer": "o4",
+    "hint": "Efficiency = useful power out / total power = terminal p.d. / e.m.f.",
+    "calc": {
+      "expr": "9/12*100",
+      "value": 75,
+      "unit": "%"
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07",
+      "style": "JAMB past-question patterns"
+    },
+    "status": "checked"
   }
 ]

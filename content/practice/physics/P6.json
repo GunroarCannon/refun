@@ -166,5 +166,44 @@
       "syllabus": "2026-10-07"
     },
     "status": "checked"
+  },
+  {
+    "id": "tup-phy-001",
+    "subject": "physics",
+    "topic": "P6",
+    "skill": "forms-of-energy",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "A lorry moves along a level highway at a steady 20 m s^-1^. What form of energy does it have because of its motion?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Potential energy",
+        "why": "Potential energy depends on height or position. On a level road the height does not change."
+      },
+      {
+        "id": "o2",
+        "text": "Kinetic energy",
+        "why": "Any moving body has kinetic energy, ½mv^2^. It depends on the speed."
+      },
+      {
+        "id": "o3",
+        "text": "Chemical energy",
+        "why": "Chemical energy is stored in the fuel in the tank. It is not the energy the lorry has because it is moving."
+      },
+      {
+        "id": "o4",
+        "text": "Sound energy",
+        "why": "The engine makes some sound, but that is a small waste product, not the energy of motion."
+      }
+    ],
+    "answer": "o2",
+    "hint": "Ask which energy depends on speed.",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07",
+      "style": "JAMB past-question patterns"
+    },
+    "status": "checked"
   }
 ]

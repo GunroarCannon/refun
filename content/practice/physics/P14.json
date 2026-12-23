@@ -214,5 +214,44 @@
       "syllabus": "2026-10-07"
     },
     "status": "checked"
+  },
+  {
+    "id": "tup-phy-010",
+    "subject": "physics",
+    "topic": "P14",
+    "skill": "pressure-law-graph",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "For a fixed mass of gas kept at constant volume, a graph of pressure against temperature is a straight line through the origin only when",
+    "options": [
+      {
+        "id": "o1",
+        "text": "the temperature is measured in degrees Celsius",
+        "why": "On the Celsius scale the line is straight but cuts the temperature axis at about −273 °C, not at the origin."
+      },
+      {
+        "id": "o2",
+        "text": "the temperature is measured in kelvin",
+        "why": "Pressure is proportional to absolute temperature, so zero pressure falls at 0 K and the line passes through the origin."
+      },
+      {
+        "id": "o3",
+        "text": "the pressure is measured in millimetres of mercury",
+        "why": "Changing the pressure unit only changes the scale of the axis. It does not move the line."
+      },
+      {
+        "id": "o4",
+        "text": "the gas is kept below 0 °C throughout",
+        "why": "The temperature range does not matter. On the Celsius scale the line never passes through the origin."
+      }
+    ],
+    "answer": "o2",
+    "hint": "Where does the line cut the temperature axis on the Celsius scale?",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07",
+      "style": "JAMB past-question patterns"
+    },
+    "status": "checked"
   }
 ]

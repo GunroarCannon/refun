@@ -163,5 +163,49 @@
       "syllabus": "2026-10-07"
     },
     "status": "checked"
+  },
+  {
+    "id": "tup-phy-005",
+    "subject": "physics",
+    "topic": "P37",
+    "skill": "faradays-second-law",
+    "bank": "practice",
+    "difficulty": 3,
+    "stem": "The same quantity of electricity is passed through two cells joined in series. One holds silver trioxonitrate(V) solution and the other holds copper(II) tetraoxosulphate(VI) solution. If 5.40 g of silver is deposited, what mass of copper is deposited? (Ag = 108, Cu = 64; silver ions carry a charge of +1 and copper ions +2.)",
+    "options": [
+      {
+        "id": "o1",
+        "text": "1.60 g",
+        "why": "Chemical equivalents: silver 108/1 = 108, copper 64/2 = 32. Mass of copper = 5.40 x 32/108 = 1.60 g."
+      },
+      {
+        "id": "o2",
+        "text": "3.20 g",
+        "why": "This uses 64 for copper and forgets that each copper ion needs two electrons, so its chemical equivalent is 32."
+      },
+      {
+        "id": "o3",
+        "text": "18.2 g",
+        "why": "This turns the ratio upside down: 5.40 x 108/32. Copper has the smaller chemical equivalent, so less copper is deposited."
+      },
+      {
+        "id": "o4",
+        "text": "5.40 g",
+        "why": "The same charge does not deposit the same mass of every element. It deposits masses in proportion to their chemical equivalents."
+      }
+    ],
+    "answer": "o1",
+    "hint": "Masses deposited by the same charge are in the ratio of the chemical equivalents, atomic mass divided by charge.",
+    "calc": {
+      "expr": "5.40*(64/2)/(108/1)",
+      "value": 1.6,
+      "unit": "g"
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07",
+      "style": "JAMB past-question patterns"
+    },
+    "status": "checked"
   }
 ]

@@ -370,5 +370,83 @@
       "syllabus": "2026-10-07"
     },
     "status": "checked"
+  },
+  {
+    "id": "tup-chm-004",
+    "subject": "chemistry",
+    "topic": "C17",
+    "skill": "uses-of-alkanes",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "Alkanes such as propane and butane are used mainly as",
+    "options": [
+      {
+        "id": "o1",
+        "text": "bleaching agents",
+        "why": "Bleaching is done by oxidising agents such as chlorine. Alkanes are fairly unreactive."
+      },
+      {
+        "id": "o2",
+        "text": "fertilisers for crops",
+        "why": "Fertilisers supply nitrogen, phosphorus and potassium. Alkanes hold only carbon and hydrogen."
+      },
+      {
+        "id": "o3",
+        "text": "fuels for cooking and heating",
+        "why": "Alkanes burn in air giving out a lot of heat, so their main use is as fuels: cooking gas, kerosene, petrol and diesel."
+      },
+      {
+        "id": "o4",
+        "text": "drying agents in the laboratory",
+        "why": "Drying agents, such as calcium chloride, take up water. Alkanes do not."
+      }
+    ],
+    "answer": "o3",
+    "hint": "Think of what fills a cooking gas cylinder.",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07",
+      "style": "JAMB past-question patterns"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "tup-chm-005",
+    "subject": "chemistry",
+    "topic": "C17",
+    "skill": "structural-isomers",
+    "bank": "practice",
+    "difficulty": 3,
+    "stem": "Which of these compounds is a structural isomer of 2-methylbut-2-ene?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Pent-1-ene",
+        "why": "2-methylbut-2-ene is C~5~H~10~. Pent-1-ene is also C~5~H~10~ but its carbon atoms are joined differently, so the two are structural isomers."
+      },
+      {
+        "id": "o2",
+        "text": "2-methylbutane",
+        "why": "This is the alkane C~5~H~12~. It has two more hydrogen atoms, so it is not an isomer."
+      },
+      {
+        "id": "o3",
+        "text": "But-2-ene",
+        "why": "This is C~4~H~8~, with one carbon atom fewer."
+      },
+      {
+        "id": "o4",
+        "text": "Pent-2-yne",
+        "why": "This is the alkyne C~5~H~8~, with two fewer hydrogen atoms."
+      }
+    ],
+    "answer": "o1",
+    "hint": "Isomers share a molecular formula. Work out the formula of 2-methylbut-2-ene first.",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07",
+      "style": "JAMB past-question patterns"
+    },
+    "status": "checked"
   }
 ]

@@ -430,5 +430,44 @@
       "syllabus": "2026-12-02"
     },
     "status": "checked"
+  },
+  {
+    "id": "tup-eng-004",
+    "subject": "english",
+    "topic": "E6",
+    "skill": "synonyms-in-context",
+    "bank": "practice",
+    "difficulty": 3,
+    "stem": "Choose the option nearest in meaning to the word in bold. The market could not be moved to its new site without the **sanction** of the local government council.",
+    "options": [
+      {
+        "id": "o1",
+        "text": "approval",
+        "why": "Here sanction means official permission. The move needed the council to approve it."
+      },
+      {
+        "id": "o2",
+        "text": "punishment",
+        "why": "Sanction can mean a penalty, as in trade sanctions, but the sentence is about permission needed for the move."
+      },
+      {
+        "id": "o3",
+        "text": "criticism",
+        "why": "The council's criticism would not be needed before the market could move."
+      },
+      {
+        "id": "o4",
+        "text": "knowledge",
+        "why": "Knowledge fits the gap but does not mean the same as sanction. Knowing about a move is not permitting it."
+      }
+    ],
+    "answer": "o1",
+    "hint": "Sanction has two almost opposite meanings. Which one fits \"without the ... of the council\"?",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07",
+      "style": "JAMB past-question patterns"
+    },
+    "status": "checked"
   }
 ]

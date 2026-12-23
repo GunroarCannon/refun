@@ -229,5 +229,49 @@
       "syllabus": "2026-10-07"
     },
     "status": "checked"
+  },
+  {
+    "id": "tup-chm-006",
+    "subject": "chemistry",
+    "topic": "C4",
+    "skill": "shared-pairs-co2",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "How many pairs of electrons are shared between the atoms in one molecule of carbon(IV) oxide, CO~2~?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "2 pairs",
+        "why": "There are two bonds, but each is a double bond made of two shared pairs."
+      },
+      {
+        "id": "o2",
+        "text": "4 pairs",
+        "why": "O=C=O: each double bond is two shared pairs, so 2 x 2 = 4 shared pairs."
+      },
+      {
+        "id": "o3",
+        "text": "6 pairs",
+        "why": "This seems to count the two lone pairs on each oxygen plus one pair per bond. Lone pairs are not shared."
+      },
+      {
+        "id": "o4",
+        "text": "8 pairs",
+        "why": "The molecule has 8 pairs of outer electrons in all, but 4 of them are lone pairs on the oxygen atoms."
+      }
+    ],
+    "answer": "o2",
+    "hint": "Carbon forms a double bond with each oxygen atom.",
+    "calc": {
+      "expr": "2*2",
+      "value": 4,
+      "unit": "pairs"
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07",
+      "style": "JAMB past-question patterns"
+    },
+    "status": "checked"
   }
 ]

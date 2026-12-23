@@ -157,5 +157,49 @@
       "syllabus": "2026-10-07"
     },
     "status": "checked"
+  },
+  {
+    "id": "tup-phy-004",
+    "subject": "physics",
+    "topic": "P1",
+    "skill": "vernier-precision",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "On a vernier caliper, the main scale is marked in millimetres, and 10 divisions of the vernier scale span 9 mm of the main scale. What is the smallest length the caliper can read?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "0.9 mm",
+        "why": "That is the length of one vernier division, 9 mm shared over 10. The reading step is the difference from 1 mm."
+      },
+      {
+        "id": "o2",
+        "text": "1 mm",
+        "why": "That is the main scale alone. The vernier is there to read finer than this."
+      },
+      {
+        "id": "o3",
+        "text": "0.01 mm",
+        "why": "That is the step of a micrometer screw gauge, which is ten times finer than a vernier caliper."
+      },
+      {
+        "id": "o4",
+        "text": "0.1 mm",
+        "why": "Least count = 1 mm − 0.9 mm = 0.1 mm, which is 0.01 cm."
+      }
+    ],
+    "answer": "o4",
+    "hint": "Least count = one main scale division minus one vernier division.",
+    "calc": {
+      "expr": "1-9/10",
+      "value": 0.1,
+      "unit": "mm"
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07",
+      "style": "JAMB past-question patterns"
+    },
+    "status": "checked"
   }
 ]

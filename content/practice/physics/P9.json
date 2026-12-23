@@ -169,5 +169,44 @@
       "syllabus": "2026-10-07"
     },
     "status": "checked"
+  },
+  {
+    "id": "tup-phy-002",
+    "subject": "physics",
+    "topic": "P9",
+    "skill": "elasticity",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "A steel spring stretched by a small load goes back to its original length once the load is taken off. Which property does this show?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Elasticity",
+        "why": "Elasticity is the ability of a material to regain its shape and size when the force that deformed it is removed."
+      },
+      {
+        "id": "o2",
+        "text": "Plasticity",
+        "why": "A plastic material stays deformed after the force is removed. The spring did the opposite."
+      },
+      {
+        "id": "o3",
+        "text": "Brittleness",
+        "why": "A brittle material breaks with little or no stretching, like glass."
+      },
+      {
+        "id": "o4",
+        "text": "Malleability",
+        "why": "Malleability is being hammered into sheets without breaking. It says nothing about springing back."
+      }
+    ],
+    "answer": "o1",
+    "hint": "Think of the word for springing back.",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07",
+      "style": "JAMB past-question patterns"
+    },
+    "status": "checked"
   }
 ]

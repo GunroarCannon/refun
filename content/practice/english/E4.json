@@ -473,5 +473,44 @@
       "syllabus": "2026-12-02"
     },
     "status": "checked"
+  },
+  {
+    "id": "tup-eng-005",
+    "subject": "english",
+    "topic": "E4",
+    "skill": "idioms",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "Choose the option that best explains the sentence. After the team's poor display, the coach dressed the players down in the changing room.",
+    "options": [
+      {
+        "id": "o1",
+        "text": "The coach helped the players change out of their kits.",
+        "why": "This takes \"dressed\" literally. The idiom has nothing to do with clothes."
+      },
+      {
+        "id": "o2",
+        "text": "The coach told the players to dress more simply.",
+        "why": "This also reads the words literally. To dress someone down is to scold them."
+      },
+      {
+        "id": "o3",
+        "text": "The coach dropped the players to a lower team.",
+        "why": "Down here does not mean a lower team or rank."
+      },
+      {
+        "id": "o4",
+        "text": "The coach scolded the players severely.",
+        "why": "To dress someone down means to criticise or scold them sharply."
+      }
+    ],
+    "answer": "o4",
+    "hint": "Do not take \"dress\" literally here.",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07",
+      "style": "JAMB past-question patterns"
+    },
+    "status": "checked"
   }
 ]

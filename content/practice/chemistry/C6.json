@@ -222,5 +222,44 @@
       "syllabus": "2026-10-07"
     },
     "status": "checked"
+  },
+  {
+    "id": "tup-chm-001",
+    "subject": "chemistry",
+    "topic": "C6",
+    "skill": "hardness-ions",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "Hardness in water is caused mainly by which dissolved ions?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Sodium and potassium ions",
+        "why": "Sodium and potassium salts do not make water hard. Their soaps dissolve, and washing soda adds sodium ions to soften water."
+      },
+      {
+        "id": "o2",
+        "text": "Calcium and magnesium ions",
+        "why": "Calcium and magnesium ions react with soap to form insoluble scum. Their salts cause both temporary and permanent hardness."
+      },
+      {
+        "id": "o3",
+        "text": "Hydrogen and hydroxide ions",
+        "why": "These ions decide whether water is acidic or alkaline, not whether it is hard."
+      },
+      {
+        "id": "o4",
+        "text": "Ammonium and chloride ions",
+        "why": "Ammonium chloride is very soluble and forms no scum with soap."
+      }
+    ],
+    "answer": "o2",
+    "hint": "Hard water will not lather easily with soap. Which metal ions form scum?",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07",
+      "style": "JAMB past-question patterns"
+    },
+    "status": "checked"
   }
 ]

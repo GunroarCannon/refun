@@ -209,5 +209,44 @@
       "syllabus": "2026-10-07"
     },
     "status": "checked"
+  },
+  {
+    "id": "tup-phy-006",
+    "subject": "physics",
+    "topic": "P24",
+    "skill": "shaving-mirror",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "A man wants a mirror that gives an upright, enlarged image of his face when he holds it close, so that he can shave easily. Which mirror should he buy?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Convex mirror",
+        "why": "A convex mirror always gives an upright but smaller image. It suits driving, not shaving."
+      },
+      {
+        "id": "o2",
+        "text": "Concave mirror",
+        "why": "With the face between the mirror and its focus, a concave mirror gives a virtual, upright and magnified image."
+      },
+      {
+        "id": "o3",
+        "text": "Plane mirror",
+        "why": "A plane mirror gives an upright image of the same size, so it does not enlarge."
+      },
+      {
+        "id": "o4",
+        "text": "Two plane mirrors joined at 90°",
+        "why": "This gives several images, each the same size as the object, not an enlarged one."
+      }
+    ],
+    "answer": "o2",
+    "hint": "Which mirror magnifies when the object is inside its focal length?",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07",
+      "style": "JAMB past-question patterns"
+    },
+    "status": "checked"
   }
 ]

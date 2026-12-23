@@ -198,5 +198,44 @@
       "syllabus": "2026-10-07"
     },
     "status": "checked"
+  },
+  {
+    "id": "tup-chm-008",
+    "subject": "chemistry",
+    "topic": "C7",
+    "skill": "colloid-types",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "Smoke is a colloid in which",
+    "options": [
+      {
+        "id": "o1",
+        "text": "liquid droplets are dispersed in a gas",
+        "why": "That describes mist or fog, not smoke."
+      },
+      {
+        "id": "o2",
+        "text": "gas bubbles are dispersed in a liquid",
+        "why": "That describes a foam, such as soap lather."
+      },
+      {
+        "id": "o3",
+        "text": "solid particles are dispersed in a gas",
+        "why": "Smoke is fine solid particles, such as soot, spread through air."
+      },
+      {
+        "id": "o4",
+        "text": "solid particles are dispersed in a liquid",
+        "why": "That describes a sol, such as starch solution or paint."
+      }
+    ],
+    "answer": "o3",
+    "hint": "Smoke is made of tiny bits of soot carried in air.",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07",
+      "style": "JAMB past-question patterns"
+    },
+    "status": "checked"
   }
 ]
