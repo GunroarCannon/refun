@@ -36,6 +36,7 @@ async function answerOne(page: Page, pick = 0) {
 
 async function firstRun(page: Page, answerAll = true) {
   await page.goto('./');
+  await page.getByRole('button', { name: "Let's set it up" }).click();
   await expect(page.getByRole('heading', { name: 'When is your exam?' })).toBeVisible();
   await page.getByRole('button', { name: 'Next' }).click();
   await page.getByRole('button', { name: 'Next' }).click();
@@ -76,29 +77,46 @@ test('a backup moves to a fresh copy with a transfer code', async ({ page, brows
   await p2.getByLabel('Transfer code').fill(transfer);
   await p2.getByRole('button', { name: 'Bring it in' }).click();
   // Her settings came across too, so the first-run questions are skipped.
-  await expect(p2.getByRole('heading', { name: 'When is your exam?' })).toBeHidden();
+  await expect(p2.getByRole('heading', { name: 'JAMB, a little every day' })).toBeHidden();
   await p2.goto('./#/details');
   await expect(p2.locator('pre')).toContainText(`Answers saved: ${saved}`);
   await fresh.close();
 });
 
-test('not installed: the picture guide, and studying is blocked', async ({ page }) => {
+test('an iPhone in Safari: the picture guide first, then it can carry on in the tab', async ({ page }) => {
   await page.goto('./');
   await expect(page.getByRole('heading', { name: 'Put Re:Fun on your Home Screen' })).toBeVisible();
   await page.waitForTimeout(700);
   await shot(page, '01-install-guide');
+  await page.getByRole('button', { name: 'Use it here in Safari for now' }).click();
+  await expect(page.getByRole('heading', { name: 'JAMB, a little every day' })).toBeVisible();
+  // It remembers, so a reload does not send her back to the guide.
+  await page.reload();
+  await expect(page.getByRole('heading', { name: 'JAMB, a little every day' })).toBeVisible();
 });
 
 test('from the link to the first question, then every main screen', async ({ page }) => {
   await installed(page);
   await page.goto('./');
-  await shot(page, '02-first-run-exam-date');
+  await expect(page.getByRole('heading', { name: 'JAMB, a little every day' })).toBeVisible();
+  await page.waitForTimeout(1600);
+  await shot(page, '02-welcome');
+  await page.getByRole('button', { name: "Let's set it up" }).click();
+  await expect(page.getByRole('heading', { name: 'When is your exam?' })).toBeVisible();
+  await page.waitForTimeout(900);
+  await shot(page, '41-first-run-exam-date');
   await page.getByRole('button', { name: 'Next' }).click();
+  await expect(page.getByRole('heading', { name: 'Which days can you study?' })).toBeVisible();
+  await page.waitForTimeout(900);
+  await shot(page, '42-first-run-days');
   await page.getByRole('button', { name: 'Next' }).click();
   await page.getByRole('button', { name: 'I eat' }).click();
   await page.waitForTimeout(500);
   await shot(page, '03-first-run-cue');
   await page.getByRole('button', { name: 'Next' }).click();
+  await expect(page.getByRole('heading', { name: 'A look around' })).toBeVisible();
+  await page.waitForTimeout(2200);
+  await shot(page, '43-look-around');
   await page.getByRole('button', { name: 'Start the look around' }).click();
   await expect(page.locator('.stem')).toBeVisible();
   await shot(page, '04-question');
@@ -143,6 +161,7 @@ test('from the link to the first question, then every main screen', async ({ pag
   await page.goto('./#/settings');
   await shot(page, '13-settings');
   await page.goto('./#/hall');
+  await expect(page.getByText('Mock 1', { exact: true })).toBeVisible();
   await shot(page, '14-hall');
   await page.goto('./#/about');
   await page.waitForTimeout(700);
@@ -246,4 +265,37 @@ test('larger text and dark mode still fit', async ({ page }) => {
   await shot(page, '24-large-text-dark');
   const overflow = await page.evaluate(() => document.documentElement.scrollWidth > window.innerWidth);
   expect(overflow).toBe(false);
+});
+
+test('a full mock paper: passages for comprehension and cloze, readable in dark mode', async ({ page }) => {
+  await installed(page);
+  await firstRun(page);
+  await page.getByRole('button', { name: 'Skip for now' }).click();
+  await page.goto('./#/settings');
+  await page.getByRole('button', { name: 'On', exact: true }).first().click();
+  await page.goto('./#/hall');
+  await expect(page.getByText('Mock 1', { exact: true })).toBeVisible();
+  await page.getByRole('button', { name: /Full paper/ }).first().click();
+  await page.getByRole('button', { name: 'Skip' }).click();
+  await expect(page.locator('.timer')).toBeVisible();
+  await expect(page.locator('.qcount')).toContainText('Question 1 of 180');
+  await expect(page.locator('.passage')).toBeVisible();
+  // Every text in the Hall is dark on light, even with the app in dark mode.
+  const pale = await page.evaluate(() => {
+    const bad: string[] = [];
+    for (const el of document.querySelectorAll('.hall *')) {
+      const c = getComputedStyle(el as Element).color.match(/\d+/g)?.map(Number);
+      if (c && c.length >= 3 && (el as HTMLElement).innerText?.trim() && c[0] > 140 && c[1] > 140 && c[2] > 140 && !(el as Element).closest('.btn.main, .done, .grid, [aria-pressed="true"]')) bad.push((el as HTMLElement).className || el.tagName);
+    }
+    return bad;
+  });
+  expect(pale, 'pale text in the Hall').toEqual([]);
+  await shot(page, '44-mock-comprehension');
+  for (let i = 0; i < 5; i++) await page.keyboard.press('n');
+  await expect(page.locator('.passage .gap.here')).toBeVisible();
+  await shot(page, '45-mock-cloze');
+  await page.keyboard.press('n');
+  await page.getByRole('button', { name: 'Biology' }).click();
+  await expect(page.locator('.qcount')).toContainText('Question 61 of 180. Biology');
+  await shot(page, '46-mock-biology');
 });

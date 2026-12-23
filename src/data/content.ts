@@ -1,7 +1,7 @@
 // Content bundled into the app. Only checked and approved questions reach her (rule A5).
 import topicsFile from '../../content/topics.json';
 import castFile from '../../content/cast.json';
-import type { Question, Subject, Topic } from '../core/types';
+import type { Passage, Question, Subject, Topic } from '../core/types';
 import type { Rival } from '../core/rivals';
 
 const SHOWN = new Set(['checked', 'approved']);
@@ -52,11 +52,19 @@ export const cast = castFile as unknown as { characters: CastCharacter[]; lines:
 export const rivals: Rival[] = cast.rivals ?? [];
 export const castById = new Map(cast.characters.map((c) => [c.id, c]));
 
+const passageFiles = import.meta.glob<Passage>('../../content/passages/*.json', { eager: true, import: 'default' });
+export const passageById = new Map<string, Passage>(Object.values(passageFiles).filter((p) => SHOWN.has(p.status)).map((p) => [p.id, p]));
+
 export const mockIds: string[] = Object.keys(mockFiles).map((p) => p.split('/').pop()!.replace('.json', '')).sort();
 export async function loadMock(id: string): Promise<Question[]> {
   const entry = Object.entries(mockFiles).find(([p]) => p.endsWith(`/${id}.json`));
   if (!entry) return [];
   const file = await entry[1]();
-  // Mocks use approved questions only (docs/09).
-  return (file.questions ?? []).filter((q) => q.status === 'approved' && q.bank === 'mock');
+  // Mocks use checked or approved questions (docs/00, decision 36: the owner asked for mocks now,
+  // so the blind-checked questions count without waiting for a person's approval).
+  return (file.questions ?? []).filter((q) => SHOWN.has(q.status) && q.bank === 'mock');
+}
+export async function mockTitle(id: string): Promise<string> {
+  const entry = Object.entries(mockFiles).find(([p]) => p.endsWith(`/${id}.json`));
+  return (entry && (await entry[1]()).title) || id.replace('mock-', 'Mock ').replace(/ 0(\d)/, ' $1');
 }

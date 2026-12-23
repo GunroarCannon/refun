@@ -11,9 +11,9 @@ test('opens with no internet after the first load, including the lab and the dra
   await page.waitForTimeout(1500);
   await context.setOffline(true);
   await page.reload();
-  await expect(page.getByRole('heading', { name: 'When is your exam?' })).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'JAMB, a little every day' })).toBeVisible();
   await page.goto('./#/hall');
-  await expect(page.getByRole('heading', { name: 'When is your exam?' })).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'JAMB, a little every day' })).toBeVisible();
   // Every file the app needs is in the offline cache, the drawing code included.
   const missing = await page.evaluate(async () => {
     const urls = [...document.querySelectorAll('script[src], link[rel=stylesheet]')].map((e) => (e as HTMLScriptElement).src || (e as HTMLLinkElement).href);

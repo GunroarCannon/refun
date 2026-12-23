@@ -37,9 +37,14 @@ export interface Question {
   worked?: string[];
   calc?: { expr: string; value: number; unit?: string };
   passage?: string;
+  /** For a cloze question: which numbered gap in the passage it fills. */
+  blank?: number;
   shuffle?: boolean;
   status: 'draft' | 'checked' | 'approved' | 'retired';
 }
+
+/** A reading passage for comprehension or cloze questions. Gaps are written [1], [2] and so on. */
+export interface Passage { id: string; kind: 'comprehension' | 'cloze'; title: string; text: string; status: string }
 
 export interface Topic {
   code: string;

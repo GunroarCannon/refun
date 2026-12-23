@@ -35,7 +35,7 @@ jobs:
           echo "Compressed JavaScript and CSS (limit 150 KB of app code, docs/07):"
           for f in dist/assets/*.js dist/assets/*.css; do printf '%8d  %s\n' "$(gzip -c "$f" | wc -c)" "$f"; done
       - name: Install WebKit
-        run: npx playwright install --with-deps webkit
+        run: npx playwright install --with-deps webkit chromium
       - name: Screens in WebKit, iPhone SE size
         run: npx playwright test
       - name: Screenshots

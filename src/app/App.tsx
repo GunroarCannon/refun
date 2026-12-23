@@ -12,7 +12,7 @@ import { setSound } from '../ui/sound';
 import { FirstRun } from './FirstRun';
 import { Hall } from './Hall';
 import { Home } from './Home';
-import { Install, isInstalled } from './Install';
+import { Install, isInstalled, isIPhone } from './Install';
 import { MockResult } from './MockResult';
 import { MockRun } from './MockRun';
 import { PeepEditor } from './PeepEditor';
@@ -21,25 +21,20 @@ import { Session } from './Session';
 import { Details, Settings } from './Settings';
 import { About } from './About';
 import { Topics, TopicPage } from './Topics';
-import { go, useRoute, useStore } from './store';
+import { useRoute, useStore } from './store';
 
 export function App() {
   const store = useStore();
   const route = useRoute();
-  const [computer, setComputer] = useState<boolean | null>(null);
-  useEffect(() => { getKV('computerMode', false).then(setComputer); }, []);
+  // In a browser tab: an iPhone sees the Home Screen guide first, with a way to carry on here.
+  // Anything else goes straight in, so a laptop works too (docs/00, decision 37).
+  const [inBrowser, setInBrowser] = useState<boolean | null>(null);
+  useEffect(() => { getKV('useInBrowser', false).then((v) => setInBrowser(v || !isIPhone())); }, []);
   useEffect(() => { setSound(store.settings.sound); }, [store.settings.sound]);
 
-  if (!store.ready || computer === null) return <main class="screen bare" aria-busy="true" />;
+  if (!store.ready || inBrowser === null) return <main class="screen bare" aria-busy="true" />;
 
-  // Not installed: show the picture guide. On a computer: the Hall only, for mocks.
-  if (!isInstalled()) {
-    if (!computer) return <Install onComputer={() => { setComputer(true); go('hall'); }} />;
-    const [head, a] = route;
-    if (head === 'hall' && a === 'run') return <MockRun id={route[2]} />;
-    if (head === 'hall' && a === 'result') return <MockResult id={route[2]} />;
-    return <Hall />;
-  }
+  if (!isInstalled() && !inBrowser) return <Install onUseHere={() => setInBrowser(true)} />;
 
   const [head, a] = route;
   if (head === 'details') return <Details />;

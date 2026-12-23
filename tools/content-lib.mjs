@@ -127,6 +127,8 @@ export function checkQuestions(files, topics, passages = new Map()) {
       const a = all[i].q;
       const b = all[j].q;
       if (!a.stem || !b.stem) continue;
+      // Cloze gaps share one stem by design; the passage is what differs.
+      if (a.blank && b.blank) continue;
       const s = similarity(a.stem, b.stem);
       const limit = a.bank !== b.bank ? 0.7 : 0.85;
       if (s >= limit) err(all[j].path, b.id, `nearly the same as ${a.id} (${Math.round(s * 100)}% of words shared)`);

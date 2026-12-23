@@ -41,10 +41,10 @@ export default defineConfig({
         ],
       },
       workbox: {
-        // Everything she needs offline is saved at first open, except mocks,
-        // which are saved the first time each one is opened.
+        // Everything she needs offline is saved at first open, the mock papers included,
+        // so the Hall works with no data even if she has never opened it online (decision 36).
         globPatterns: ['**/*.{js,css,html,svg,png,woff2}'],
-        globIgnores: ['**/mock-*.js'],
+        maximumFileSizeToCacheInBytes: 4 * 1024 * 1024,
         navigateFallback: 'index.html',
         cleanupOutdatedCaches: true,
         runtimeCaching: [

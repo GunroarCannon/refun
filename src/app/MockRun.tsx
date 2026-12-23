@@ -4,12 +4,40 @@ import { useEffect, useRef, useState } from 'preact/hooks';
 import { answer, formatClock, goTo, keyAction, timeLeft, type MockState } from '../core/mock';
 import { SUBJECTS, SUBJECT_NAMES, type Question } from '../core/types';
 import { getMock, saveMock } from '../data/repo';
+import { passageById } from '../data/content';
 import { Calculator } from '../ui/Calculator';
 import { RichText } from '../ui/RichText';
 import { PRACTICE_RUN, questionsFor, recordMock } from './Hall';
 import { go, now, useStore } from './store';
 
 const LETTERS = ['A', 'B', 'C', 'D'];
+
+/** The passage a question belongs to, with its own gap picked out for a cloze question. */
+export function PassageBox({ id, blank }: { id: string; blank?: number }) {
+  const p = passageById.get(id);
+  const [open, setOpen] = useState(true);
+  if (!p) return null;
+  return (
+    <section class="passage" aria-label={p.title}>
+      <div class="spread">
+        <b>{p.kind === 'cloze' ? 'Cloze passage' : 'Passage'}: {p.title}</b>
+        <button class="btn quietbtn" onClick={() => setOpen(!open)} aria-expanded={open}>{open ? 'Hide' : 'Show'}</button>
+      </div>
+      {open && (
+        <div class="passage-text">
+          {p.text.split(/\n\s*\n/).map((para, k) => (
+            <p key={k}>{para.split(/(\[\d+\])/).map((bit, i) => {
+              const m = /^\[(\d+)\]$/.exec(bit);
+              if (!m) return bit;
+              const here = Number(m[1]) === blank;
+              return <span key={i} class={`gap${here ? ' here' : ''}`} aria-label={`gap ${m[1]}${here ? ', this question' : ''}`}>{m[1]}</span>;
+            })}</p>
+          ))}
+        </div>
+      )}
+    </section>
+  );
+}
 
 export function MockRun({ id }: { id: string }) {
   const store = useStore();
@@ -103,9 +131,10 @@ export function MockRun({ id }: { id: string }) {
             {m.questionIds.map((x, i) => <button key={x} class={`${m.answers[x] ? 'done' : ''}${i === m.current ? ' here' : ''}`} onClick={() => { void update(goTo(m, i)); setGrid(false); }} aria-label={`Question ${i + 1}${m.answers[x] ? ', answered' : ''}`}>{i + 1}</button>)}
           </div>
         )}
-        <p class="small" style={{ color: '#555', marginTop: '12px' }}>Question {m.current + 1} of {m.questionIds.length}{q ? `. ${SUBJECT_NAMES[q.subject]}` : ''}</p>
+        <p class="qcount">Question {m.current + 1} of {m.questionIds.length}{q ? `. ${SUBJECT_NAMES[q.subject]}` : ''}</p>
         {q && (
           <>
+            {q.passage && <PassageBox key={q.passage} id={q.passage} blank={q.blank} />}
             <p class="stem"><RichText text={q.stem} /></p>
             <div class="options" role="radiogroup" aria-label="Options">
               {q.options.map((o, i) => (

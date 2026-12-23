@@ -49,6 +49,10 @@ Each is the simplest option that keeps the rules. Change any of them here.
 | 33 | An About page under Settings explains the psychology behind each part, with sources | The owner asked for it |
 | 34 | An open placebo: a 20-second ready ritual before the first session of the day, and an optional worry page before mocks. Both say what they are, and the ritual can be turned off | The owner asked for a placebo. Evidence (open-label placebo, nerves as energy, writing worries down) is from other settings, and the About page says so. It never fakes a score or progress |
 | 35 | Progress can move to a new address or phone with a backup file or a compressed transfer code, offered on the first screen | Storage belongs to the address (docs/07, trap 2). The owner asked for a way to keep the same save |
+| 36 | Mocks use blind-checked questions without waiting for a person's approval. Two original 180-question papers, plus a mixed paper drawn from practice. All mock files are saved for offline at first open | The owner asked for full mocks now. The novel's 10 questions are replaced by 10 grammar questions until someone who has read the book writes them |
+| 37 | The app no longer blocks a browser tab. A computer goes straight in; an iPhone in Safari sees the Home Screen guide with "Use it here in Safari for now" | The owner could not get past the guide on a laptop. A transfer code now moves progress to the installed app |
+| 38 | The Hall sets its own light colours, so dark mode cannot turn its text pale | The owner found mock text hard to read |
+| 39 | First run: a welcome screen, coloured step headers with a back button, a big day count and week tiles | The owner found the intro bland |
 
 ## Questions only you can answer
 

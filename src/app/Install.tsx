@@ -2,6 +2,12 @@
 // Safari tab does not carry over to the installed app (docs/03, docs/07 trap 1).
 import { setKV } from '../data/repo';
 
+/** An iPhone or iPad, including an iPad that says it is a Mac. */
+export function isIPhone(): boolean {
+  const ua = navigator.userAgent;
+  return /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+}
+
 export function isInstalled(): boolean {
   const nav = navigator as Navigator & { standalone?: boolean };
   return nav.standalone === true || window.matchMedia?.('(display-mode: standalone)').matches;
@@ -60,7 +66,7 @@ const STEPS = [
   { pic: <PicDone />, title: 'Tap Add', text: 'Then close Safari and open Re:Fun from its new icon.' },
 ];
 
-export function Install({ onComputer }: { onComputer: () => void }) {
+export function Install({ onUseHere }: { onUseHere: () => void }) {
   return (
     <main class="screen bare install">
       <div class="install-hero">
@@ -82,9 +88,9 @@ export function Install({ onComputer }: { onComputer: () => void }) {
         ))}
       </ol>
       <div class="install-note">
-        <b>Why not study here?</b> Answers saved in this Safari tab stay in the tab. The Home Screen app keeps its own, so start from the icon.
+        <b>Good to know.</b> Answers saved in this Safari tab stay in the tab, and the Home Screen app keeps its own. If you start here, move your progress across later with a transfer code from Settings.
       </div>
-      <button class="linkbtn" onClick={async () => { await setKV('computerMode', true); onComputer(); }}>I am on a computer, for a mock</button>
+      <button class="btn wide" onClick={async () => { await setKV('useInBrowser', true); onUseHere(); }}>Use it here in Safari for now</button>
     </main>
   );
 }
