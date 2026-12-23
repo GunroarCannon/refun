@@ -1,0 +1,37 @@
+{
+  "name": "refun",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:screens": "playwright test",
+    "content:check": "node tools/check-content.mjs",
+    "content:blind": "node tools/print-blind.mjs"
+  },
+  "dependencies": {
+    "@dicebear/core": "9.4.3",
+    "@dicebear/open-peeps": "9.4.3",
+    "@fontsource/bricolage-grotesque": "5.3.2",
+    "@fontsource/nunito": "5.3.1",
+    "@fontsource/patrick-hand": "5.3.1",
+    "dexie": "4.4.7",
+    "preact": "11.3.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.66.1",
+    "@preact/preset-vite": "2.10.6",
+    "@types/node": "22.20.8",
+    "fake-indexeddb": "6.2.9",
+    "jsdom": "31.3.0",
+    "typescript": "7.1.2",
+    "vite": "8.4.5",
+    "vite-plugin-pwa": "2.0.0",
+    "vitest": "5.1.2",
+    "workbox-window": "7.4.1"
+  }
+}

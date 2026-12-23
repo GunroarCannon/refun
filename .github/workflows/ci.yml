@@ -1,0 +1,47 @@
+name: Checks
+
+# Tests, type check and content check on every pull request (roadmap issue 1),
+# plus the screen walk-through in WebKit at iPhone size, with screenshots to download.
+on:
+  pull_request:
+  push:
+    branches-ignore: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  checks:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Type check
+        run: npm run typecheck
+      - name: Rule tests (scheduler, scoring, storage, content checker)
+        run: npm test
+      - name: Content check
+        run: npm run content:check
+      - name: Build
+        run: npm run build
+      - name: Size of the app code
+        run: |
+          echo "Compressed JavaScript and CSS (limit 150 KB of app code, docs/07):"
+          for f in dist/assets/*.js dist/assets/*.css; do printf '%8d  %s\n' "$(gzip -c "$f" | wc -c)" "$f"; done
+      - name: Install WebKit
+        run: npx playwright install --with-deps webkit
+      - name: Screens in WebKit, iPhone SE size
+        run: npx playwright test
+      - name: Screenshots
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: screenshots
+          path: screenshots/
+          if-no-files-found: ignore

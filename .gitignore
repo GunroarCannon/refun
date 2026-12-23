@@ -10,3 +10,7 @@ dist/
 # Backups of the learner's progress
 *.refun-backup.json
 private/
+
+screenshots/
+test-results/
+playwright-report/
