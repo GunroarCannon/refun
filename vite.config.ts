@@ -7,8 +7,9 @@ import { readFileSync } from 'node:fs';
 const pkg = JSON.parse(readFileSync(new URL('./package.json', import.meta.url), 'utf8'));
 
 // The web address is chosen once and never changed (docs/00, decision 6).
-// GitHub Pages serves this repository at /refun/.
-const BASE = '/refun/';
+// Vercel serves the site at the root. GitHub Pages serves this repository at /refun/.
+// BASE_PATH overrides both.
+const BASE = process.env.BASE_PATH ?? (process.env.VERCEL ? '/' : '/refun/');
 
 export default defineConfig({
   base: BASE,

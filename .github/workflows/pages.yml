@@ -1,10 +1,9 @@
 name: Publish to GitHub Pages
 
-# Runs after a pull request is merged into main. Turn Pages on first:
-# Settings, Pages, Source: GitHub Actions (docs/12, step 6).
+# The app is hosted on Vercel (docs/00, decision 28). This GitHub Pages copy only runs by hand,
+# from the Actions tab, after turning Pages on (Settings, Pages, Source: GitHub Actions).
+# Pick one address for her and keep it: progress is tied to the address.
 on:
-  push:
-    branches: [main]
   workflow_dispatch:
 
 permissions:

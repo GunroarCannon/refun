@@ -30,3 +30,20 @@ export function updateState() {
 export function applyUpdate() {
   void update?.(true);
 }
+
+/**
+ * The one thing that needs the internet: fetching a newer version, with new questions.
+ * Everything else works with no connection. Returns what happened, in words for her.
+ */
+export async function checkForUpdate(): Promise<string> {
+  if (!navigator.onLine) return 'No internet right now. Everything still works; try again when you have data.';
+  try {
+    const reg = await navigator.serviceWorker?.getRegistration();
+    if (!reg) return 'Updates start working after the app is opened from the Home Screen once.';
+    await reg.update();
+    await new Promise((r) => setTimeout(r, 1500));
+    return state.waiting || reg.waiting || reg.installing ? 'A new version is downloading. It starts next time you open the app.' : 'You have the newest version.';
+  } catch {
+    return 'Could not check just now. Everything still works offline.';
+  }
+}

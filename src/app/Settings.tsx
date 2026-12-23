@@ -11,7 +11,7 @@ import { IconBack } from '../ui/icons';
 import { PeepImg, lookFromPeep } from '../ui/Peep';
 import { setSound } from '../ui/sound';
 import { now, useStore } from './store';
-import { updateState, applyUpdate } from './pwa';
+import { updateState, applyUpdate, checkForUpdate } from './pwa';
 
 const DAYS = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'];
 
@@ -34,6 +34,7 @@ export function Settings() {
   const store = useStore();
   const { settings } = store;
   const [msg, setMsg] = useState('');
+  const [upMsg, setUpMsg] = useState('');
   const [reports, setReports] = useState<Report[]>([]);
   const upd = updateState();
   useEffect(() => { allReports().then(setReports); }, []);
@@ -130,7 +131,10 @@ export function Settings() {
       <h2>About</h2>
       <p>Re:Fun version {__APP_VERSION__}.{upd.waiting ? ' A new version is ready. It starts next time you open the app.' : ''}</p>
       {upd.waiting && <button class="btn wide" onClick={applyUpdate}>Start the new version now</button>}
-      <p class="quiet small">{upd.offlineReady ? 'Ready to use offline.' : 'Saving files for offline use. Keep it open with data for a moment.'}</p>
+      <p class="quiet small">{upd.offlineReady ? 'Ready to use offline. Lessons, questions, games, the lab and mocks all work with no data.' : 'Saving files for offline use. Keep it open with data for a moment.'}</p>
+      <p class="small">With data on, Re:Fun can fetch new questions and fixes. Nothing about you is sent.</p>
+      <button class="btn wide" onClick={async () => setUpMsg(await checkForUpdate())}>Check for new questions</button>
+      {upMsg && <p role="status"><b>{upMsg}</b></p>}
       <p class="quiet small">People drawn with Open Peeps by Pablo Stanley (CC0). Fonts: Bricolage Grotesque, Nunito and Patrick Hand (SIL Open Font License).</p>
       <a class="btn quietbtn" href="#/details">Show details</a>
     </main>
