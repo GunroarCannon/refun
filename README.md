@@ -20,7 +20,7 @@ A plan for an iPhone study app for JAMB (UTME) 2027: Use of English, Biology, Ch
 
 Hosting: import this repository into Vercel (Add New, Project, pick `refun`). Framework preset Vite, build command `npm run build`, output directory `dist`, install command `npm ci`. `vercel.json` already says all of this. Every push to `main` then updates the site.
 
-Do not change the address later: her progress is tied to it. If you ever also use GitHub Pages, that is a different address with its own, separate progress.
+Do not change the address later: her progress is tied to it. If it ever has to change, move her progress with a backup file or a transfer code: Settings, Keep your progress safe, then on the new copy's first screen, Bring my progress. If you ever also use GitHub Pages, that is a different address with its own, separate progress.
 
 ## What is in here
 

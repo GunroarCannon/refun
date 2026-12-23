@@ -1,8 +1,6 @@
 // Settings: exam date, her Peep, colours, text size, sound, humour, backup and restore (docs/03).
 import { useEffect, useState } from 'preact/hooks';
-import { localDay } from '../core/dates';
 import { plainText } from '../core/markup';
-import { backupFileName, makeBackup, parseBackup, restoreBackup } from '../data/backup';
 import { questionById } from '../data/content';
 import type { Report } from '../data/db';
 import { allReports } from '../data/repo';
@@ -10,25 +8,11 @@ import { PALETTES, type Humour, type TextSize, type Theme } from '../data/settin
 import { IconBack } from '../ui/icons';
 import { PeepImg, lookFromPeep } from '../ui/Peep';
 import { setSound } from '../ui/sound';
-import { now, useStore } from './store';
+import { BringProgress, SaveProgress } from '../ui/MoveProgress';
+import { useStore } from './store';
 import { updateState, applyUpdate, checkForUpdate } from './pwa';
 
 const DAYS = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'];
-
-export async function shareFile(name: string, text: string, type = 'application/json'): Promise<'shared' | 'downloaded' | 'cancelled'> {
-  const file = new File([text], name, { type });
-  const nav = navigator as Navigator & { canShare?: (d: unknown) => boolean };
-  if (nav.share && nav.canShare?.({ files: [file] })) {
-    try { await nav.share({ files: [file], title: name }); return 'shared'; } catch { return 'cancelled'; }
-  }
-  const url = URL.createObjectURL(file);
-  const a = document.createElement('a');
-  a.href = url;
-  a.download = name;
-  a.click();
-  setTimeout(() => URL.revokeObjectURL(url), 5000);
-  return 'downloaded';
-}
 
 export function Settings() {
   const store = useStore();
@@ -38,24 +22,6 @@ export function Settings() {
   const [reports, setReports] = useState<Report[]>([]);
   const upd = updateState();
   useEffect(() => { allReports().then(setReports); }, []);
-
-  async function backup() {
-    try {
-      const b = await makeBackup(__APP_VERSION__, now());
-      const r = await shareFile(backupFileName(localDay(new Date(now()))), JSON.stringify(b));
-      setMsg(r === 'cancelled' ? 'The backup was not saved.' : 'Backup ready. Keep it in Files, or send it to yourself.');
-    } catch {
-      setMsg('The backup was not saved. Your phone may be out of space. Free some up and try again.');
-    }
-  }
-
-  async function restore(file: File) {
-    const b = parseBackup(await file.text());
-    if (!b) { setMsg('That file is not a Re:Fun backup.'); return; }
-    const r = await restoreBackup(b);
-    await store.reload();
-    setMsg(`Restored. ${r.attemptsAdded} answers added, ${r.attemptsAlreadyThere} were already here. Nothing was overwritten.`);
-  }
 
   async function shareReports() {
     const text = ['Re:Fun: questions that look wrong', ...reports.map((r) => {
@@ -108,23 +74,24 @@ export function Settings() {
       <Choice<TextSize> value={settings.textSize} options={[['normal', 'Normal'], ['large', 'Large'], ['larger', 'Larger']]} onChange={(textSize) => store.saveSettings({ textSize })} />
       <h3>Sound</h3>
       <Choice<string> value={settings.sound ? 'on' : 'off'} options={[['on', 'On'], ['off', 'Off']]} onChange={(v) => { setSound(v === 'on'); void store.saveSettings({ sound: v === 'on' }); }} />
+      <h3>Ready ritual before the first session of the day</h3>
+      <Choice<string> value={settings.ritual ? 'on' : 'off'} options={[['on', 'On'], ['off', 'Off']]} onChange={(v) => store.saveSettings({ ritual: v === 'on' })} />
       <h3>Humour</h3>
       <Choice<Humour> value={settings.humour} options={[['full', 'Full'], ['little', 'A little'], ['off', 'Off']]} onChange={(humour) => store.saveSettings({ humour })} />
 
-      <h2>Backup</h2>
-      <p>Your progress lives only on this phone. Deleting the icon can delete it, so save a backup every week.</p>
-      <button class="btn main" onClick={backup}>Save a backup</button>
-      <label class="btn wide" style={{ marginTop: '10px' }}>
-        Restore from a backup
-        <input type="file" accept=".json,application/json" class="sr-only" onChange={(e) => { const f = (e.target as HTMLInputElement).files?.[0]; if (f) void restore(f); }} />
-      </label>
-      {msg && <p role="status" style={{ marginTop: '10px' }}><b>{msg}</b></p>}
+      <h2 id="backup">Keep your progress safe</h2>
+      <p>Your progress lives on this phone, tied to this web address. Deleting the icon, a new phone or a new address would start it from zero, unless you have a backup. Save one every week.</p>
+      <SaveProgress />
+      <h3>Bring progress in</h3>
+      <p class="small quiet">From a backup file, or a transfer code from another copy of Re:Fun. It is added to what is here. Nothing is overwritten.</p>
+      <BringProgress />
 
       <h2>Questions that look wrong</h2>
       {reports.length ? (
         <>
           <p>{reports.length === 1 ? 'One question' : `${reports.length} questions`} saved. Share the list so they can be checked.</p>
           <button class="btn wide" onClick={shareReports}>Share the list</button>
+          {msg && <p role="status"><b>{msg}</b></p>}
         </>
       ) : <p class="quiet">None yet. Tap "This looks wrong" on any question.</p>}
 
@@ -137,6 +104,7 @@ export function Settings() {
       {upMsg && <p role="status"><b>{upMsg}</b></p>}
       <p class="quiet small">People drawn with Open Peeps by Pablo Stanley (CC0). Fonts: Bricolage Grotesque, Nunito and Patrick Hand (SIL Open Font License).</p>
       <a class="btn quietbtn" href="#/details">Show details</a>
+      <a class="btn quietbtn" href="#/about">How Re:Fun helps you learn</a>
     </main>
   );
 }
@@ -179,6 +147,7 @@ export function Details() {
       <h1>Details</h1>
       <pre style={{ whiteSpace: 'pre-wrap', fontSize: '0.85rem' }}>{info}</pre>
       <button class="btn wide" onClick={() => navigator.clipboard?.writeText(info)}>Copy as text</button>
+      <a class="btn quietbtn" href="#/about">How Re:Fun helps you learn</a>
     </main>
   );
 }

@@ -9,7 +9,8 @@ import { prettyDay } from '../core/dates';
 import { SUBJECT_NAMES } from '../core/types';
 import { questionById, topicByCode, topics } from '../data/content';
 import type { SavedSession } from '../data/db';
-import { addReport, getSession, newId, saveSession } from '../data/repo';
+import { addReport, getKV, getSession, newId, saveSession, setKV } from '../data/repo';
+import { Ritual } from '../ui/Ritual';
 import { CastSays, line } from '../ui/Cast';
 import { Confetti } from '../ui/Confetti';
 import { IconClose } from '../ui/icons';
@@ -22,6 +23,7 @@ export function Session({ id }: { id: string }) {
   const store = useStore();
   const [s, setS] = useState<SavedSession | null | undefined>(undefined);
   const [intro, setIntro] = useState<string | null>(null);
+  const [ritual, setRitual] = useState(false);
   const [before] = useState(() => allStatuses(store.attempts, topics.map((t) => t.code)));
   const [earlier] = useState(() => store.attempts);
 
@@ -29,6 +31,7 @@ export function Session({ id }: { id: string }) {
     getSession(id).then((x) => {
       setS(x ?? null);
       if (!x) return;
+      if (x.position === 0 && x.kind === 'session' && store.settings.ritual) getKV('ritualDay', '').then((d) => setRitual(d !== store.today));
       // Coming back after a long gap mid-session: Five Minutes says hello.
       if (x.position > 0 && x.status === 'running' && now() - x.updatedAt > 30 * 60000 && store.settings.humour === 'full') setIntro('fiveMinutes');
     });
@@ -39,6 +42,14 @@ export function Session({ id }: { id: string }) {
 
   const done = s.position >= s.items.length || s.status === 'done';
   if (done) return <SessionEnd s={s} before={before} earlier={earlier} />;
+
+  if (ritual) {
+    return (
+      <main class="screen bare">
+        <Ritual seed={s.id} onDone={() => { setRitual(false); void setKV('ritualDay', store.today); }} />
+      </main>
+    );
+  }
 
   if (intro) {
     return (

@@ -40,6 +40,15 @@ export function Hall() {
     Promise.all(mockIds.map(async (id) => [id, (await loadMock(id)).length] as const)).then((rows) => setAvailable(Object.fromEntries(rows)));
   }, []);
 
+  const [worry, setWorry] = useState<null | (() => void)>(null);
+  const [worryText, setWorryText] = useState('');
+
+  /** Before a real mock: an optional two minutes to write down worries. Nothing is saved. */
+  function startWithWorries(mockId: string, bp: Blueprint) {
+    setWorryText('');
+    setWorry(() => () => void start(mockId, bp));
+  }
+
   async function start(mockId: string, bp: Blueprint, untimed = false) {
     const qs = mockId === PRACTICE_RUN ? practice : await loadMock(mockId);
     const ids = mockId === PRACTICE_RUN ? practiceRunIds() : assemble(qs, bp, newId());
@@ -79,9 +88,9 @@ export function Hall() {
         {mocksReady.map((id) => (
           <div key={id} class="card stack" style={{ borderWidth: '1px', marginBottom: '10px' }}>
             <b>{id.replace('mock-', 'Mock ').replace(/ 0(\d)/, ' $1')}</b>
-            <button class="btn main" onClick={() => start(id, FULL)}>{FULL.label}</button>
+            <button class="btn main" onClick={() => startWithWorries(id, FULL)}>{FULL.label}</button>
             <div class="row wrap">
-              <button class="btn" onClick={() => start(id, HALF)}>{HALF.label}</button>
+              <button class="btn" onClick={() => startWithWorries(id, HALF)}>{HALF.label}</button>
               {SUBJECTS.map((s) => <button key={s} class="btn" onClick={() => start(id, subjectBlueprint(s))}>{SUBJECT_NAMES[s]} only</button>)}
             </div>
           </div>
@@ -105,6 +114,19 @@ export function Hall() {
         )}
         {computer && <p class="small quiet">This is a computer. Results stay here until you copy them to your phone.</p>}
       </main>
+      {worry && (
+        <div class="dialog-back">
+          <div class="dialog" role="dialog" aria-label="Before you start">
+            <h2 style={{ marginTop: 0, fontFamily: 'inherit' }}>Before you start</h2>
+            <p>Nervous? That is your body getting ready. If it helps, write down every worry for two minutes. Nothing here is saved.</p>
+            <textarea class="input" rows={5} value={worryText} onInput={(e) => setWorryText((e.target as HTMLTextAreaElement).value)} aria-label="Worries, not saved" />
+            <div class="row" style={{ marginTop: '10px' }}>
+              <button class="btn" onClick={() => { const go = worry; setWorry(null); setWorryText(''); go(); }}>Skip</button>
+              <button class="btn main" onClick={() => { const go = worry; setWorry(null); setWorryText(''); go(); }}>Done, start</button>
+            </div>
+          </div>
+        </div>
+      )}
       {!computer && <Tabs here="hall" />}
     </div>
   );

@@ -25,6 +25,8 @@ export interface Settings {
   peep: PeepLook | null;
   firstRunDone: boolean;
   lookAroundDone: boolean;
+  /** The ready ritual before the first session of the day. */
+  ritual: boolean;
 }
 
 export const DEFAULT_SETTINGS: Settings = {
@@ -40,6 +42,7 @@ export const DEFAULT_SETTINGS: Settings = {
   peep: null,
   firstRunDone: false,
   lookAroundDone: false,
+  ritual: true,
 };
 
 export const PALETTES: { id: string; name: string; colours: Record<'app' | Subject, string> }[] = [

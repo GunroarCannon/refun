@@ -4,6 +4,7 @@ import { daysBetween } from '../core/dates';
 import { askToPersist } from '../data/repo';
 import { go, useStore } from './store';
 import { startLookAround } from './actions';
+import { BringProgress } from '../ui/MoveProgress';
 
 const DAYS = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'];
 const CUES = ['I eat', 'I get home from school', 'I bathe', 'I wash the plates', 'I finish my homework'];
@@ -12,6 +13,7 @@ export function FirstRun() {
   const store = useStore();
   const { settings } = store;
   const [step, setStep] = useState(0);
+  const [bring, setBring] = useState(false);
   const [examDay, setExamDay] = useState(settings.examDay);
   const [days, setDays] = useState<number[]>(settings.studyDays);
   const [cue, setCue] = useState(settings.ifThen);
@@ -33,6 +35,11 @@ export function FirstRun() {
           </label>
           {examDay && <p class="quiet">{daysBetween(store.today, examDay)} days from today.</p>}
           <button class="btn main" disabled={!examDay} onClick={() => setStep(1)}>Next</button>
+          <div class="card" style={{ marginTop: '26px' }}>
+            <b>Used Re:Fun before?</b>
+            <p class="small quiet" style={{ marginTop: '2px' }}>On another phone, or at another web address. Bring your progress across with a backup file or a transfer code.</p>
+            {bring ? <BringProgress /> : <button class="btn wide" onClick={() => setBring(true)}>Bring my progress</button>}
+          </div>
         </>
       )}
       {step === 1 && (

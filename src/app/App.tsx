@@ -19,6 +19,7 @@ import { PeepEditor } from './PeepEditor';
 import { Play } from './Play';
 import { Session } from './Session';
 import { Details, Settings } from './Settings';
+import { About } from './About';
 import { Topics, TopicPage } from './Topics';
 import { go, useRoute, useStore } from './store';
 
@@ -42,6 +43,7 @@ export function App() {
 
   const [head, a] = route;
   if (head === 'details') return <Details />;
+  if (head === 'about') return <About />;
   if (!store.settings.firstRunDone) return <FirstRun />;
   if (head === 'session' && a) return <Session id={a} />;
   if (!store.settings.lookAroundDone) return <FirstRun />;

@@ -412,3 +412,15 @@ body { background-image: repeating-linear-gradient(to bottom, transparent 0 31px
 .today-parts { display: flex; flex-wrap: wrap; gap: 6px 14px; color: var(--quiet); }
 .today-parts b { color: var(--text); font-family: 'Bricolage Grotesque', sans-serif; font-size: 1.1rem; }
 .rivals-strip { display: flex; align-items: center; gap: 12px; margin-top: 18px; }
+/* Ready ritual */
+.ritual { display: flex; flex-direction: column; align-items: stretch; gap: 14px; padding-top: 20px; }
+.ritual .tag { align-self: center; }
+.breath { position: relative; width: 190px; height: 190px; margin: 18px auto 8px; display: flex; align-items: center; justify-content: center; }
+.breath::before { content: ''; position: absolute; inset: 0; border-radius: 50%; border: var(--line) dashed var(--quiet); }
+.breath span { display: block; width: 100%; height: 100%; border-radius: 50%; background: var(--loud); border: var(--line) solid var(--ink); box-shadow: var(--lift3); transition: transform 4s ease-in-out; transform: scale(0.45); }
+.breath.in span { transform: scale(1); transition-duration: 4s; }
+.breath.out span { transform: scale(0.45); transition-duration: 6s; }
+@media (prefers-reduced-motion: reduce) { .breath span { transition: none; transform: scale(0.8); } }
+.about h2 { margin-top: 1.8rem; }
+.about .ev { font-size: 0.8rem; color: var(--quiet); }
+.about .card { margin: 10px 0; }

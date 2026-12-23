@@ -11,6 +11,7 @@ import { practice, readyCount, rivals, skillWeight, topicByCode, topics } from '
 import type { SavedSession } from '../data/db';
 import { getKV, runningSession, setKV } from '../data/repo';
 import { CastSays, line } from '../ui/Cast';
+import { saveBackupFile } from '../ui/MoveProgress';
 import { IconSettings } from '../ui/icons';
 import { PeepImg, lookFromPeep } from '../ui/Peep';
 import { Tabs } from '../ui/Tabs';
@@ -24,7 +25,9 @@ export function Home() {
   const { settings, attempts, today, states } = store;
   const [running, setRunning] = useState<SavedSession | undefined>();
   const [sleepShown, setSleepShown] = useState<string>('');
-  useEffect(() => { runningSession().then(setRunning); getKV('sleepNudge', '').then(setSleepShown); }, []);
+  const [lastBackup, setLastBackup] = useState<number | null>(null);
+  const [backupMsg, setBackupMsg] = useState('');
+  useEffect(() => { runningSession().then(setRunning); getKV('sleepNudge', '').then(setSleepShown); getKV<number | null>('lastBackup', null).then(setLastBackup); }, []);
 
   const left = daysBetween(today, settings.examDay);
   const studied = new Set(attempts.map((a) => a.day));
@@ -112,6 +115,15 @@ export function Home() {
             </span>
             <span class="tag">Duel</span>
           </a>
+        )}
+
+        {attempts.length >= 20 && (lastBackup === null || now() - lastBackup > 7 * 86400000) && (
+          <div class="card" style={{ marginTop: '18px' }}>
+            <b>Save a backup</b>
+            <p class="small quiet" style={{ marginTop: '2px' }}>It keeps your progress safe if the phone, the app or its web address ever changes. {lastBackup ? 'The last one was over a week ago.' : 'You have not saved one yet.'}</p>
+            <button class="btn wide" onClick={async () => { const m = await saveBackupFile(); setBackupMsg(m); setLastBackup(await getKV<number | null>('lastBackup', null)); }}>Save a backup file</button>
+            {backupMsg && <p role="status" class="small"><b>{backupMsg}</b></p>}
+          </div>
         )}
 
         <h2>This week</h2>

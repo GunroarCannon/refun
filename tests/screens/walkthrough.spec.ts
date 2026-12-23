@@ -12,6 +12,18 @@ async function installed(page: Page) {
   await page.addInitScript(() => Object.defineProperty(navigator, 'standalone', { get: () => true }));
 }
 
+/** Starts today's session, through the ready ritual if it shows. */
+async function startToday(page: Page, shotName?: string) {
+  await page.getByRole('button', { name: 'Start', exact: true }).click();
+  const ritual = page.getByRole('button', { name: 'Start now' });
+  await Promise.race([ritual.waitFor(), page.locator('.stem').waitFor()]);
+  if (await ritual.isVisible()) {
+    if (shotName) { await page.waitForTimeout(2500); await shot(page, shotName); }
+    await ritual.click();
+  }
+  await expect(page.locator('.stem')).toBeVisible();
+}
+
 /** Answers whatever question is showing: the first option, then Sure if asked, then Next. */
 async function answerOne(page: Page, pick = 0) {
   const show = page.getByRole('button', { name: 'Show options' });
@@ -37,6 +49,37 @@ async function firstRun(page: Page, answerAll = true) {
   await expect(page.getByRole('heading', { name: 'That was the look around' })).toBeVisible();
   await page.getByRole('button', { name: 'Next' }).click();
 }
+
+test('a backup moves to a fresh copy with a transfer code', async ({ page, browser }) => {
+  await installed(page);
+  await firstRun(page);
+  await page.getByRole('button', { name: 'Skip for now' }).click();
+  await page.goto('./#/details');
+  const saved = (await page.locator('pre').textContent())!.match(/Answers saved: (\d+)/)![1];
+  // Make the code the way the app does, through the page.
+  await page.goto('./#/settings');
+  await page.evaluate(() => { (navigator as any).share = undefined; Object.defineProperty(navigator, 'clipboard', { value: { writeText: (t: string) => { (window as any).__copied = t; return Promise.resolve(); } } }); });
+  await page.getByRole('button', { name: 'Share a transfer code' }).click();
+  await expect(page.getByText('Transfer code ready')).toBeVisible();
+  const transfer = await page.evaluate(() => (window as any).__copied as string);
+  expect(transfer.startsWith('REFUN')).toBe(true);
+
+  // A brand new copy, as at a new web address.
+  const fresh = await browser.newContext({ ...test.info().project.use });
+  const p2 = await fresh.newPage();
+  await installed(p2);
+  await p2.goto('./');
+  await p2.getByRole('button', { name: 'Bring my progress' }).click();
+  await p2.waitForTimeout(400);
+  await shot(p2, '40-bring-progress');
+  await p2.getByLabel('Transfer code').fill(transfer);
+  await p2.getByRole('button', { name: 'Bring it in' }).click();
+  // Her settings came across too, so the first-run questions are skipped.
+  await expect(p2.getByRole('heading', { name: 'When is your exam?' })).toBeHidden();
+  await p2.goto('./#/details');
+  await expect(p2.locator('pre')).toContainText(`Answers saved: ${saved}`);
+  await fresh.close();
+});
 
 test('not installed: the picture guide, and studying is blocked', async ({ page }) => {
   await page.goto('./');
@@ -76,9 +119,8 @@ test('from the link to the first question, then every main screen', async ({ pag
   await page.waitForTimeout(500);
   await shot(page, '07-today');
 
-  // A session: warm-up with options hidden first, then the split.
-  await page.getByRole('button', { name: 'Start' }).click();
-  await expect(page.locator('.stem')).toBeVisible();
+  // A session: the ready ritual, a warm-up with options hidden first, then the split.
+  await startToday(page, '36-ready-ritual');
   await shot(page, '08-session-question');
   await answerOne(page, 0);
   await page.waitForTimeout(400);
@@ -101,6 +143,17 @@ test('from the link to the first question, then every main screen', async ({ pag
   await shot(page, '13-settings');
   await page.goto('./#/hall');
   await shot(page, '14-hall');
+  await page.goto('./#/about');
+  await page.waitForTimeout(700);
+  await shot(page, '37-about');
+  await page.evaluate(() => window.scrollTo(0, document.body.scrollHeight * 0.62));
+  await page.waitForTimeout(300);
+  await shot(page, '38-about-placebo');
+  await page.goto('./#/settings');
+  await page.locator('#backup').scrollIntoViewIfNeeded();
+  await page.evaluate(() => window.scrollBy(0, -20));
+  await page.waitForTimeout(500);
+  await shot(page, '39-settings-backup');
 });
 
 test('the Hall: a practice run with the keyboard only, and a result to copy', async ({ page }) => {
@@ -187,7 +240,7 @@ test('larger text and dark mode still fit', async ({ page }) => {
   await page.getByRole('button', { name: 'Larger' }).click();
   await page.getByRole('button', { name: 'On', exact: true }).first().click();
   await page.goto('./#/today');
-  await page.getByRole('button', { name: 'Start' }).click();
+  await startToday(page);
   await answerOne(page, 1);
   await shot(page, '24-large-text-dark');
   const overflow = await page.evaluate(() => document.documentElement.scrollWidth > window.innerWidth);

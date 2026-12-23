@@ -46,6 +46,9 @@ Each is the simplest option that keeps the rules. Change any of them here.
 | 30 | The Lab: eight simulations (projectiles, gas laws, waves, cell and lamp, pendulum, converging lens, half-life, pH), predict first, then slide | The owner asked for simulations now. Slider Lab was planned for later. All drawn in SVG here, so they work offline and add no download |
 | 31 | Sounds are made on the phone with Web Audio, and oral English questions can be heard with the phone's own voice after answering | No audio files to download. The phone's voice is only a helper: the answer comes from checked content |
 | 32 | Her Peep offers 35 head styles, not all 48 | Hats, grey styles and the one-sided ones looked odd at phone size |
+| 33 | An About page under Settings explains the psychology behind each part, with sources | The owner asked for it |
+| 34 | An open placebo: a 20-second ready ritual before the first session of the day, and an optional worry page before mocks. Both say what they are, and the ritual can be turned off | The owner asked for a placebo. Evidence (open-label placebo, nerves as energy, writing worries down) is from other settings, and the About page says so. It never fakes a score or progress |
+| 35 | Progress can move to a new address or phone with a backup file or a compressed transfer code, offered on the first screen | Storage belongs to the address (docs/07, trap 2). The owner asked for a way to keep the same save |
 
 ## Questions only you can answer
 
