@@ -1,0 +1,154 @@
+[
+  {
+    "id": "bio-0105",
+    "subject": "biology",
+    "topic": "B2",
+    "skill": "kingdoms",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "Mushrooms are placed in the kingdom Fungi and not Plantae mainly because they",
+    "options": [
+      {
+        "id": "o1",
+        "text": "grow in damp soil under trees and on old logs",
+        "why": "Many plants grow in damp soil too. Where something grows does not decide its kingdom."
+      },
+      {
+        "id": "o2",
+        "text": "reproduce by spores",
+        "why": "Ferns and mosses also make spores, and they are plants.",
+        "cast": "almost"
+      },
+      {
+        "id": "o3",
+        "text": "have cell walls",
+        "why": "Plant cells have walls as well. Fungal walls are made of chitin, not cellulose."
+      },
+      {
+        "id": "o4",
+        "text": "have no chlorophyll and feed on dead matter",
+        "why": "Fungi cannot make their own food. They absorb food from dead or living matter, so they are not plants."
+      }
+    ],
+    "answer": "o4",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "bio-0106",
+    "subject": "biology",
+    "topic": "B2",
+    "skill": "kingdoms",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "An organism is a single cell whose genetic material has no nuclear membrane around it. It belongs to the kingdom",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Protista",
+        "why": "Protists such as Amoeba are single-celled, but they have a true nucleus with a membrane.",
+        "cast": "almost"
+      },
+      {
+        "id": "o2",
+        "text": "Monera",
+        "why": "Monera, such as bacteria and blue-green algae, have no true nucleus."
+      },
+      {
+        "id": "o3",
+        "text": "Fungi",
+        "why": "Yeast is a single-celled fungus, but it has a true nucleus."
+      },
+      {
+        "id": "o4",
+        "text": "Plantae",
+        "why": "Plants are many-celled, and every cell has a true nucleus."
+      }
+    ],
+    "answer": "o2",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "bio-0107",
+    "subject": "biology",
+    "topic": "B2",
+    "skill": "animal-groups",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "Whales live in the sea and have a fish-like shape, yet they are classed as mammals because they",
+    "options": [
+      {
+        "id": "o1",
+        "text": "have flippers, fins and a streamlined body shape",
+        "why": "Fish share that shape because they live the same way. Shape does not make a mammal.",
+        "cast": "almost"
+      },
+      {
+        "id": "o2",
+        "text": "lay their eggs in the open sea",
+        "why": "Whales give birth to live young. They do not lay eggs."
+      },
+      {
+        "id": "o3",
+        "text": "breathe with lungs and feed their young on milk",
+        "why": "Mammals have lungs and mammary glands. Whales come up to breathe air and suckle their calves."
+      },
+      {
+        "id": "o4",
+        "text": "are cold-blooded like fish",
+        "why": "Whales keep a constant body temperature. Fish do not."
+      }
+    ],
+    "answer": "o3",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "bio-0108",
+    "subject": "biology",
+    "topic": "B2",
+    "skill": "plant-life-cycles",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "In a fern, the leafy plant with fronds that people usually see is the",
+    "options": [
+      {
+        "id": "o1",
+        "text": "sporophyte",
+        "why": "The fern plant is the sporophyte. It makes spores in sori under its fronds."
+      },
+      {
+        "id": "o2",
+        "text": "gametophyte",
+        "why": "In mosses the main plant is the gametophyte. In ferns the gametophyte is the small heart-shaped prothallus.",
+        "cast": "almost"
+      },
+      {
+        "id": "o3",
+        "text": "sorus",
+        "why": "A sorus is a cluster of sporangia under a frond. It is only a small part of the plant."
+      },
+      {
+        "id": "o4",
+        "text": "protonema",
+        "why": "The protonema is the thread-like early stage of a moss, not a fern plant."
+      }
+    ],
+    "answer": "o1",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  }
+]

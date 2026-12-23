@@ -1,0 +1,154 @@
+[
+  {
+    "id": "bio-0196",
+    "subject": "biology",
+    "topic": "B24",
+    "skill": "homologous-analogous",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "The wing of a bat and the wing of a housefly do the same job but have different origins. They are",
+    "options": [
+      {
+        "id": "o1",
+        "text": "homologous structures",
+        "why": "Homologous structures share an origin and basic plan, like a bat wing and a human arm.",
+        "cast": "almost"
+      },
+      {
+        "id": "o2",
+        "text": "vestigial structures",
+        "why": "Vestigial structures are reduced and no longer used, like the human appendix."
+      },
+      {
+        "id": "o3",
+        "text": "fossilised structures",
+        "why": "Fossils are remains preserved in rock. These are living structures."
+      },
+      {
+        "id": "o4",
+        "text": "analogous structures",
+        "why": "Analogous structures do the same job but are built differently, from different origins."
+      }
+    ],
+    "answer": "o4",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "bio-0197",
+    "subject": "biology",
+    "topic": "B24",
+    "skill": "homologous-analogous",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "The arm of a human, the flipper of a whale and the wing of a bat are built on the same plan of bones. This is evidence that they",
+    "options": [
+      {
+        "id": "o1",
+        "text": "are used in the same way",
+        "why": "They do different jobs: grasping, swimming and flying."
+      },
+      {
+        "id": "o2",
+        "text": "evolved separately to look alike",
+        "why": "That would give analogous structures. These share a plan, so they are homologous.",
+        "cast": "almost"
+      },
+      {
+        "id": "o3",
+        "text": "share a common ancestor",
+        "why": "The same bone plan used for different jobs suggests these animals came from one ancestor."
+      },
+      {
+        "id": "o4",
+        "text": "changed by use and disuse in each lifetime",
+        "why": "That is Lamarck's idea, not evidence from anatomy."
+      }
+    ],
+    "answer": "o3",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "bio-0198",
+    "subject": "biology",
+    "topic": "B24",
+    "skill": "fossil-evidence",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "In undisturbed layers of sedimentary rock, the oldest fossils are usually found",
+    "options": [
+      {
+        "id": "o1",
+        "text": "in the lowest layers",
+        "why": "Layers settle one on top of another, so the deepest layers formed first."
+      },
+      {
+        "id": "o2",
+        "text": "in the top layers",
+        "why": "The top layers formed last, so they hold the youngest fossils.",
+        "cast": "almost"
+      },
+      {
+        "id": "o3",
+        "text": "in the middle layers",
+        "why": "The middle layers are younger than those below them."
+      },
+      {
+        "id": "o4",
+        "text": "scattered at random through all the layers",
+        "why": "Fossils follow the order in which the layers formed."
+      }
+    ],
+    "answer": "o1",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "bio-0199",
+    "subject": "biology",
+    "topic": "B24",
+    "skill": "molecular-evidence",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "Which observation is molecular evidence for evolution?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Early human embryos have gill-like pouches, as fish embryos do",
+        "why": "That is evidence from embryology, not from molecules.",
+        "cast": "almost"
+      },
+      {
+        "id": "o2",
+        "text": "Humans and chimpanzees have very similar DNA",
+        "why": "Molecular evidence compares DNA and proteins. Closely related species have the most similar DNA."
+      },
+      {
+        "id": "o3",
+        "text": "Bat wings and bird wings do the same job",
+        "why": "That is comparative anatomy, and these wings are analogous."
+      },
+      {
+        "id": "o4",
+        "text": "Kangaroos live mainly in Australia",
+        "why": "That is evidence from distribution."
+      }
+    ],
+    "answer": "o2",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  }
+]

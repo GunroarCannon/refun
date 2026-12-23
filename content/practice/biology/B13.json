@@ -1,0 +1,154 @@
+[
+  {
+    "id": "bio-0151",
+    "subject": "biology",
+    "topic": "B13",
+    "skill": "abiotic-biotic",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "Which of these is a **biotic** factor affecting fish in a pond?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Decay bacteria in the mud",
+        "why": "Bacteria are living things, so they are a biotic factor, even though they live in the soil or mud."
+      },
+      {
+        "id": "o2",
+        "text": "Dissolved oxygen in the water",
+        "why": "Oxygen is a non-living factor, so it is abiotic.",
+        "cast": "skim"
+      },
+      {
+        "id": "o3",
+        "text": "Temperature of the water",
+        "why": "Temperature is a physical factor, so it is abiotic."
+      },
+      {
+        "id": "o4",
+        "text": "Acidity (pH) of the water",
+        "why": "pH is a chemical factor, so it is abiotic."
+      }
+    ],
+    "answer": "o1",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "bio-0152",
+    "subject": "biology",
+    "topic": "B13",
+    "skill": "ecological-instruments",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "Which instrument is used to measure relative humidity?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Anemometer",
+        "why": "An anemometer measures wind speed.",
+        "cast": "almost"
+      },
+      {
+        "id": "o2",
+        "text": "Wind vane",
+        "why": "A wind vane shows wind direction."
+      },
+      {
+        "id": "o3",
+        "text": "Hygrometer",
+        "why": "A hygrometer, such as the wet and dry bulb type, measures how much water vapour is in the air."
+      },
+      {
+        "id": "o4",
+        "text": "Barometer",
+        "why": "A barometer measures air pressure."
+      }
+    ],
+    "answer": "o3",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "bio-0153",
+    "subject": "biology",
+    "topic": "B13",
+    "skill": "ecological-instruments",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "A student wants to compare how clear the water is at two points in a stream. Which instrument should be used?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "pH meter",
+        "why": "A pH meter measures acidity, not clearness."
+      },
+      {
+        "id": "o2",
+        "text": "Secchi disc",
+        "why": "A Secchi disc is lowered until it just disappears. The depth shows how clear the water is."
+      },
+      {
+        "id": "o3",
+        "text": "Hydrometer",
+        "why": "A hydrometer measures the density of a liquid.",
+        "cast": "almost"
+      },
+      {
+        "id": "o4",
+        "text": "Thermometer",
+        "why": "A thermometer measures temperature."
+      }
+    ],
+    "answer": "o2",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "bio-0154",
+    "subject": "biology",
+    "topic": "B13",
+    "skill": "abiotic-biotic",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "Few small plants grow on the floor of a dense rainforest, even though water is plentiful. The main abiotic factor limiting them is",
+    "options": [
+      {
+        "id": "o1",
+        "text": "water",
+        "why": "The question says water is plentiful, so it is not the limit.",
+        "cast": "skim"
+      },
+      {
+        "id": "o2",
+        "text": "temperature",
+        "why": "The rainforest is warm all year, which suits plant growth."
+      },
+      {
+        "id": "o3",
+        "text": "wind",
+        "why": "There is little wind under the canopy, but plants do not need wind to grow."
+      },
+      {
+        "id": "o4",
+        "text": "light",
+        "why": "The thick canopy of tall trees blocks most of the sunlight before it reaches the floor."
+      }
+    ],
+    "answer": "o4",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  }
+]

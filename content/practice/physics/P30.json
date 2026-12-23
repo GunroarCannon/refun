@@ -1,0 +1,164 @@
+[
+  {
+    "id": "phy-0217",
+    "subject": "physics",
+    "topic": "P30",
+    "skill": "primary-and-secondary",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "Which of these is a secondary cell, one that can be recharged?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "A dry zinc-carbon torch cell",
+        "why": "That is a primary cell. Its chemicals are used up for good."
+      },
+      {
+        "id": "o2",
+        "text": "A Leclanché cell",
+        "why": "That is a primary cell."
+      },
+      {
+        "id": "o3",
+        "text": "A lead-acid accumulator",
+        "why": "Passing current back through it reverses the chemical change, so it can be recharged."
+      },
+      {
+        "id": "o4",
+        "text": "A Daniell cell",
+        "why": "That is a primary cell."
+      }
+    ],
+    "answer": "o3",
+    "hint": "Which one is in a car battery?",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "phy-0218",
+    "subject": "physics",
+    "topic": "P30",
+    "skill": "cell-defects",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "In a simple cell, bubbles of hydrogen collect on the copper plate and the current falls. What is this defect called?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Polarisation",
+        "why": "Hydrogen on the copper plate adds resistance and a back e.m.f. A depolariser removes it."
+      },
+      {
+        "id": "o2",
+        "text": "Local action",
+        "why": "That is when impurities in the zinc make tiny cells that eat the zinc away."
+      },
+      {
+        "id": "o3",
+        "text": "Electrolysis",
+        "why": "Electrolysis is using current to cause a chemical change."
+      },
+      {
+        "id": "o4",
+        "text": "Sulphation",
+        "why": "That is a fault of lead-acid cells left uncharged."
+      }
+    ],
+    "answer": "o1",
+    "hint": "Hydrogen on the copper: what is its name?",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "phy-0219",
+    "subject": "physics",
+    "topic": "P30",
+    "skill": "cells-in-series",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "Two cells, each of e.m.f. 1.5 V and internal resistance 0.5 Ω, are joined in series with a 2 Ω resistor. What current flows?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "1.5 A",
+        "why": "Internal resistance was left out. 3.0/2 = 1.5 A."
+      },
+      {
+        "id": "o2",
+        "text": "0.5 A",
+        "why": "That uses only one cell's e.m.f. In series the e.m.f.s add."
+      },
+      {
+        "id": "o3",
+        "text": "0.6 A",
+        "why": "That uses one cell: 1.5/(2 + 0.5). In series the e.m.f.s and the resistances add."
+      },
+      {
+        "id": "o4",
+        "text": "1 A",
+        "why": "E = 3.0 V, r = 1.0 Ω. I = E/(R + r) = 3.0/(2 + 1) = 1 A."
+      }
+    ],
+    "answer": "o4",
+    "hint": "In series, e.m.f.s add and internal resistances add.",
+    "calc": {
+      "expr": "(1.5+1.5)/(2+0.5+0.5)",
+      "value": 1,
+      "unit": "A"
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "phy-0220",
+    "subject": "physics",
+    "topic": "P30",
+    "skill": "cells-in-parallel",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "Four identical cells, each of e.m.f. 2 V, are joined in parallel. What is the e.m.f. of the combination?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "8 V",
+        "why": "That adds them, which is for cells in series."
+      },
+      {
+        "id": "o2",
+        "text": "2 V",
+        "why": "Identical cells in parallel give the e.m.f. of one cell. They last longer and have less internal resistance."
+      },
+      {
+        "id": "o3",
+        "text": "0.5 V",
+        "why": "That divides by 4. The e.m.f. stays at one cell's value."
+      },
+      {
+        "id": "o4",
+        "text": "4 V",
+        "why": "There is no halving or doubling. Parallel keeps one cell's e.m.f."
+      }
+    ],
+    "answer": "o2",
+    "hint": "Parallel cells: same e.m.f.",
+    "calc": {
+      "expr": "2",
+      "value": 2,
+      "unit": "V"
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  }
+]

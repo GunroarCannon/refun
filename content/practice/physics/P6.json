@@ -1,0 +1,170 @@
+[
+  {
+    "id": "phy-0121",
+    "subject": "physics",
+    "topic": "P6",
+    "skill": "kinetic-energy",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "The speed of a car doubles. How does its kinetic energy change?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "2 times as large",
+        "why": "The speed is squared in ½mv^2^, so doubling it gives 4 times."
+      },
+      {
+        "id": "o2",
+        "text": "8 times as large",
+        "why": "That cubes the 2. Speed is only squared."
+      },
+      {
+        "id": "o3",
+        "text": "4 times as large",
+        "why": "KE = ½mv^2^. Doubling v multiplies KE by 2^2^ = 4."
+      },
+      {
+        "id": "o4",
+        "text": "It stays the same",
+        "why": "The mass is the same, but the speed changed, so the energy changes."
+      }
+    ],
+    "answer": "o3",
+    "hint": "Look at the power on v.",
+    "calc": {
+      "expr": "2**2",
+      "value": 4,
+      "unit": ""
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "phy-0122",
+    "subject": "physics",
+    "topic": "P6",
+    "skill": "work-at-angle",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "A boy pulls a load 10 m along level ground with a rope at 60° to the ground. The tension is 50 N. How much work does the rope do on the load?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "250 J",
+        "why": "W = Fs cos θ = 50 x 10 x cos 60° = 250 J. Only the part along the ground does work."
+      },
+      {
+        "id": "o2",
+        "text": "500 J",
+        "why": "The angle was ignored. Only F cos θ acts along the motion."
+      },
+      {
+        "id": "o3",
+        "text": "433 J",
+        "why": "That uses sin 60°. The part along the ground uses cos."
+      },
+      {
+        "id": "o4",
+        "text": "1000 J",
+        "why": "That divides by cos 60°. The work cannot be more than Fs."
+      }
+    ],
+    "answer": "o1",
+    "hint": "Which part of the force points along the ground?",
+    "calc": {
+      "expr": "50*10*cos(radians(60))",
+      "value": 250,
+      "unit": "J"
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "phy-0123",
+    "subject": "physics",
+    "topic": "P6",
+    "skill": "power",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "A pump lifts 200 kg of water through a height of 15 m in 60 s. What is its power? (g = 10 m/s^2^)",
+    "options": [
+      {
+        "id": "o1",
+        "text": "30 000 W",
+        "why": "That is the work in joules. It still has to be divided by the time.",
+        "cast": "almost"
+      },
+      {
+        "id": "o2",
+        "text": "50 W",
+        "why": "g was left out. Weight is mg, not m."
+      },
+      {
+        "id": "o3",
+        "text": "1.8 x 10^6^ W",
+        "why": "That multiplies by the time. Power = work divided by time."
+      },
+      {
+        "id": "o4",
+        "text": "500 W",
+        "why": "Work = mgh = 200 x 10 x 15 = 30 000 J. Power = 30 000/60 = 500 W."
+      }
+    ],
+    "answer": "o4",
+    "hint": "Find the work first.",
+    "calc": {
+      "expr": "200*10*15/60",
+      "value": 500,
+      "unit": "W"
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "phy-0124",
+    "subject": "physics",
+    "topic": "P6",
+    "skill": "energy-sources",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "Which of these energy sources is renewable?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Diesel burnt in a generator",
+        "why": "Diesel comes from crude oil, which takes millions of years to form."
+      },
+      {
+        "id": "o2",
+        "text": "Hydroelectric power from Kainji Dam",
+        "why": "Rain keeps refilling the river, so the water source does not run out."
+      },
+      {
+        "id": "o3",
+        "text": "Natural gas piped from the Niger Delta",
+        "why": "Natural gas is a fossil fuel and runs out."
+      },
+      {
+        "id": "o4",
+        "text": "Coal mined at Enugu",
+        "why": "Coal is a fossil fuel. Once used, it is gone."
+      }
+    ],
+    "answer": "o2",
+    "hint": "Which one is refilled by nature?",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  }
+]

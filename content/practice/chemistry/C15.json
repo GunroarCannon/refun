@@ -1,0 +1,187 @@
+[
+  {
+    "id": "chm-0171",
+    "subject": "chemistry",
+    "topic": "C15",
+    "skill": "gas-tests",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "Which observation identifies chlorine gas?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "It turns lime water milky",
+        "why": "That is the test for carbon(IV) oxide."
+      },
+      {
+        "id": "o2",
+        "text": "It relights a glowing splint held in the gas",
+        "why": "That is the test for oxygen."
+      },
+      {
+        "id": "o3",
+        "text": "It burns with a pop",
+        "why": "That is the test for hydrogen."
+      },
+      {
+        "id": "o4",
+        "text": "Damp blue litmus turns red, then white",
+        "why": "Chlorine forms acids with water, turning litmus red, and then bleaches the colour away."
+      }
+    ],
+    "answer": "o4",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "chm-0172",
+    "subject": "chemistry",
+    "topic": "C15",
+    "skill": "haber-process",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "Which catalyst is used in the Haber process for making ammonia?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Vanadium(V) oxide",
+        "why": "Vanadium(V) oxide is the catalyst in the contact process for tetraoxosulphate(VI) acid."
+      },
+      {
+        "id": "o2",
+        "text": "Finely divided iron",
+        "why": "Iron speeds up N~2~ + 3H~2~ ⇌ 2NH~3~. Finely divided means a large surface area."
+      },
+      {
+        "id": "o3",
+        "text": "Platinum-rhodium gauze",
+        "why": "Platinum-rhodium gauze is used to oxidise ammonia when making trioxonitrate(V) acid."
+      },
+      {
+        "id": "o4",
+        "text": "Nickel",
+        "why": "Nickel is used to harden vegetable oils into margarine."
+      }
+    ],
+    "answer": "o2",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "chm-0173",
+    "subject": "chemistry",
+    "topic": "C15",
+    "skill": "contact-process",
+    "bank": "practice",
+    "difficulty": 3,
+    "stem": "In the contact process, sulphur(VI) oxide is absorbed in concentrated tetraoxosulphate(VI) acid instead of in water. Why?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Sulphur(VI) oxide does not dissolve in water",
+        "why": "It reacts with water very readily. The problem is that the reaction is too violent."
+      },
+      {
+        "id": "o2",
+        "text": "With water, it forms a fine mist of acid that is hard to collect",
+        "why": "Sulphur(VI) oxide reacts so violently with water that a fog of acid droplets forms. Absorbing it in the acid avoids this."
+      },
+      {
+        "id": "o3",
+        "text": "Water would turn it back into sulphur(IV) oxide",
+        "why": "Water does not reduce sulphur(VI) oxide."
+      },
+      {
+        "id": "o4",
+        "text": "The concentrated acid is the catalyst",
+        "why": "The catalyst in the contact process is vanadium(V) oxide, used earlier."
+      }
+    ],
+    "answer": "o2",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "chm-0174",
+    "subject": "chemistry",
+    "topic": "C15",
+    "skill": "types-of-oxides",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "Which oxide is amphoteric?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Carbon(II) oxide",
+        "why": "Carbon(II) oxide reacts with neither acids nor alkalis. It is a neutral oxide."
+      },
+      {
+        "id": "o2",
+        "text": "Sulphur(IV) oxide",
+        "why": "Sulphur(IV) oxide reacts with alkalis only. It is an acidic oxide."
+      },
+      {
+        "id": "o3",
+        "text": "Sodium oxide",
+        "why": "Sodium oxide reacts with acids only. It is a basic oxide."
+      },
+      {
+        "id": "o4",
+        "text": "Zinc oxide",
+        "why": "Zinc oxide reacts with acids and with alkalis, so it is amphoteric."
+      }
+    ],
+    "answer": "o4",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "chm-0175",
+    "subject": "chemistry",
+    "topic": "C15",
+    "skill": "allotropes-of-carbon",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "Graphite conducts electricity but diamond does not. Why?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Each carbon in graphite has one electron free to move",
+        "why": "In graphite each carbon bonds to only three others, so one electron per atom is delocalised. In diamond all four are in bonds."
+      },
+      {
+        "id": "o2",
+        "text": "Graphite's layers slide easily over each other",
+        "why": "That is true, and explains why graphite is a lubricant, but sliding layers do not carry current."
+      },
+      {
+        "id": "o3",
+        "text": "Graphite is a different isotope of carbon",
+        "why": "Graphite and diamond are allotropes: the same atoms arranged differently, not different isotopes."
+      },
+      {
+        "id": "o4",
+        "text": "Diamond is made of ions held in a lattice",
+        "why": "Diamond is a giant covalent structure. It contains no ions."
+      }
+    ],
+    "answer": "o1",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  }
+]

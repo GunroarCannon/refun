@@ -1,0 +1,166 @@
+[
+  {
+    "id": "phy-0237",
+    "subject": "physics",
+    "topic": "P35",
+    "skill": "transformer-turns",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "A transformer has 200 turns on its primary and 1000 turns on its secondary. The primary is connected to 240 V a.c. What is the secondary voltage?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "48 V",
+        "why": "The turns ratio is upside down. More secondary turns steps the voltage up."
+      },
+      {
+        "id": "o2",
+        "text": "1200 V",
+        "why": "V~s~/V~p~ = N~s~/N~p~, so V~s~ = 240 x 1000/200 = 1200 V."
+      },
+      {
+        "id": "o3",
+        "text": "5 V",
+        "why": "5 is only the turns ratio. Multiply it by 240 V.",
+        "cast": "almost"
+      },
+      {
+        "id": "o4",
+        "text": "2.4 x 10^5^ V",
+        "why": "That multiplies by the secondary turns but forgets to divide by the primary turns."
+      }
+    ],
+    "answer": "o2",
+    "hint": "V~s~/V~p~ = N~s~/N~p~",
+    "calc": {
+      "expr": "240*1000/200",
+      "value": 1200,
+      "unit": "V"
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "phy-0238",
+    "subject": "physics",
+    "topic": "P35",
+    "skill": "transformer-on-dc",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "A transformer is connected to a steady 12 V battery. After the switch is closed, what steady voltage appears across the secondary?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "A steady 12 V multiplied by the turns ratio, as with a.c.",
+        "why": "The turns ratio rule only works with a.c."
+      },
+      {
+        "id": "o2",
+        "text": "12 V, the same as the input",
+        "why": "No steady voltage is induced at all with d.c."
+      },
+      {
+        "id": "o3",
+        "text": "A voltage that grows each second",
+        "why": "A steady current gives a steady flux, so the induced voltage is zero."
+      },
+      {
+        "id": "o4",
+        "text": "No steady output, as the flux does not change",
+        "why": "A transformer needs a changing flux. Steady d.c. gives a constant flux, so nothing is induced."
+      }
+    ],
+    "answer": "o4",
+    "hint": "What does induction need?",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "phy-0239",
+    "subject": "physics",
+    "topic": "P35",
+    "skill": "faradays-law",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "A coil of 200 turns has the flux through each turn change by 0.03 Wb in 0.1 s. What is the average induced e.m.f.?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "60 V",
+        "why": "E = NΔΦ/Δt = 200 x 0.03/0.1 = 60 V."
+      },
+      {
+        "id": "o2",
+        "text": "0.3 V",
+        "why": "The number of turns was left out."
+      },
+      {
+        "id": "o3",
+        "text": "0.6 V",
+        "why": "That multiplies by the time. Divide by it."
+      },
+      {
+        "id": "o4",
+        "text": "6 V",
+        "why": "That is NΔΦ. It still has to be divided by the time.",
+        "cast": "almost"
+      }
+    ],
+    "answer": "o1",
+    "hint": "E = NΔΦ/Δt",
+    "calc": {
+      "expr": "200*0.03/0.1",
+      "value": 60,
+      "unit": "V"
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "phy-0240",
+    "subject": "physics",
+    "topic": "P35",
+    "skill": "laminated-core",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "Why is a transformer core made of thin, insulated sheets?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "To cut down hysteresis loss in the iron",
+        "why": "Hysteresis loss is cut by using soft iron, not by layers."
+      },
+      {
+        "id": "o2",
+        "text": "To make the core lighter to carry about",
+        "why": "The sheets weigh about the same as a solid block."
+      },
+      {
+        "id": "o3",
+        "text": "To cut down eddy currents in the core",
+        "why": "The insulated layers block the loops of current that would heat the core and waste energy."
+      },
+      {
+        "id": "o4",
+        "text": "To let the core carry the main current",
+        "why": "The current flows in the coils, not the core."
+      }
+    ],
+    "answer": "o3",
+    "hint": "What currents flow inside the core?",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  }
+]

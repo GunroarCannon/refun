@@ -1,0 +1,167 @@
+[
+  {
+    "id": "phy-0161",
+    "subject": "physics",
+    "topic": "P16",
+    "skill": "latent-heat",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "How much heat is needed to melt 0.2 kg of ice at 0 °C? (Specific latent heat of fusion = 3.4 x 10^5^ J/kg)",
+    "options": [
+      {
+        "id": "o1",
+        "text": "1.7 x 10^6^ J",
+        "why": "That divides L by m. Q = mL."
+      },
+      {
+        "id": "o2",
+        "text": "6.8 x 10^7^ J",
+        "why": "The mass was used as 200 g. Use 0.2 kg.",
+        "cast": "units"
+      },
+      {
+        "id": "o3",
+        "text": "6.8 x 10^4^ J",
+        "why": "Q = mL = 0.2 x 3.4 x 10^5^ = 6.8 x 10^4^ J."
+      },
+      {
+        "id": "o4",
+        "text": "0 J, as the temperature does not change",
+        "why": "Melting needs heat even though the temperature stays at 0 °C."
+      }
+    ],
+    "answer": "o3",
+    "hint": "Q = mL",
+    "calc": {
+      "expr": "0.2*3.4e5",
+      "value": 68000,
+      "unit": "J"
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "phy-0162",
+    "subject": "physics",
+    "topic": "P16",
+    "skill": "ice-to-warm-water",
+    "bank": "practice",
+    "difficulty": 3,
+    "stem": "How much heat turns 0.1 kg of ice at 0 °C into water at 20 °C? (L = 3.4 x 10^5^ J/kg, c of water = 4200 J/kg K)",
+    "options": [
+      {
+        "id": "o1",
+        "text": "4.24 x 10^4^ J",
+        "why": "Melt: 0.1 x 3.4 x 10^5^ = 34 000 J. Warm: 0.1 x 4200 x 20 = 8400 J. Total 42 400 J."
+      },
+      {
+        "id": "o2",
+        "text": "3.4 x 10^4^ J",
+        "why": "That only melts the ice. The water still has to be warmed to 20 °C.",
+        "cast": "almost"
+      },
+      {
+        "id": "o3",
+        "text": "8.4 x 10^3^ J",
+        "why": "That only warms the water. The ice must melt first."
+      },
+      {
+        "id": "o4",
+        "text": "2.56 x 10^4^ J",
+        "why": "That subtracts the two heats. Each is taken in, so add them."
+      }
+    ],
+    "answer": "o1",
+    "hint": "Two stages: melt, then warm.",
+    "calc": {
+      "expr": "0.1*3.4e5+0.1*4200*20",
+      "value": 42400,
+      "unit": "J"
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "phy-0163",
+    "subject": "physics",
+    "topic": "P16",
+    "skill": "heating-curve",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "While ice melts, its temperature stays at 0 °C even though heat keeps flowing in. Where does that heat go?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "It all escapes to the surroundings",
+        "why": "The ice takes in the heat. That is why the ice melts."
+      },
+      {
+        "id": "o2",
+        "text": "It raises the kinetic energy of the molecules",
+        "why": "More kinetic energy would show as a rise in temperature."
+      },
+      {
+        "id": "o3",
+        "text": "It goes into raising the temperature of the container",
+        "why": "The container is at 0 °C too. The heat goes into melting."
+      },
+      {
+        "id": "o4",
+        "text": "It frees molecules from their fixed places",
+        "why": "Latent heat works against the forces holding the molecules in place, so their average speed, and temperature, stay the same."
+      }
+    ],
+    "answer": "o4",
+    "hint": "Temperature measures the kinetic energy of the molecules.",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "phy-0164",
+    "subject": "physics",
+    "topic": "P16",
+    "skill": "impurities",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "What is the effect of dissolving salt in water?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "It lowers the boiling point and raises the freezing point",
+        "why": "That is the wrong way round on each point.",
+        "cast": "skim"
+      },
+      {
+        "id": "o2",
+        "text": "It raises the boiling point and lowers the freezing point",
+        "why": "Impurities raise the boiling point and lower the melting point. That is why salt melts ice on roads."
+      },
+      {
+        "id": "o3",
+        "text": "It raises the boiling point and the freezing point",
+        "why": "Salt lowers the freezing point."
+      },
+      {
+        "id": "o4",
+        "text": "It changes neither point, only the taste",
+        "why": "Dissolved substances change the two points."
+      }
+    ],
+    "answer": "o2",
+    "hint": "Think of salt on icy roads.",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  }
+]

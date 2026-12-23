@@ -1,0 +1,188 @@
+[
+  {
+    "id": "chm-0190",
+    "subject": "chemistry",
+    "topic": "C18",
+    "skill": "biotechnology",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "Fresh palm wine becomes more alcoholic as it stands for a day. What causes this?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Oxygen from the air turns sugar into ethanol",
+        "why": "Fermentation does not need oxygen. With air, ethanol is later turned into ethanoic acid, which makes it sour."
+      },
+      {
+        "id": "o2",
+        "text": "The water in it evaporates and leaves pure ethanol",
+        "why": "Little water is lost in a day, and the ethanol is newly made, not left behind."
+      },
+      {
+        "id": "o3",
+        "text": "Sunlight splits the water into ethanol",
+        "why": "Ethanol contains carbon. It cannot come from water alone."
+      },
+      {
+        "id": "o4",
+        "text": "Yeasts in it ferment sugars into ethanol",
+        "why": "Yeast enzymes turn the sugar in palm sap into ethanol and carbon(IV) oxide, which is why it fizzes."
+      }
+    ],
+    "answer": "o4",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "chm-0191",
+    "subject": "chemistry",
+    "topic": "C18",
+    "skill": "soap-making",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "Soap is made industrially by boiling fats or oils with",
+    "options": [
+      {
+        "id": "o1",
+        "text": "sodium hydroxide",
+        "why": "This is saponification. The alkali breaks the fat into soap and glycerol."
+      },
+      {
+        "id": "o2",
+        "text": "sodium chloride",
+        "why": "Salt is added afterwards to make the soap separate out. It does not make soap."
+      },
+      {
+        "id": "o3",
+        "text": "concentrated tetraoxosulphate(VI) acid",
+        "why": "Soap is the sodium salt of a fatty acid, so it needs an alkali, not an acid."
+      },
+      {
+        "id": "o4",
+        "text": "ethanol",
+        "why": "Ethanol may dissolve fats, but it does not turn them into soap."
+      }
+    ],
+    "answer": "o1",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "chm-0192",
+    "subject": "chemistry",
+    "topic": "C18",
+    "skill": "raw-materials",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "Cement is made mainly by heating",
+    "options": [
+      {
+        "id": "o1",
+        "text": "sand and sodium trioxocarbonate(IV)",
+        "why": "Sand, soda and limestone are used to make glass."
+      },
+      {
+        "id": "o2",
+        "text": "bauxite and cryolite",
+        "why": "Those are used to extract aluminium."
+      },
+      {
+        "id": "o3",
+        "text": "limestone and clay",
+        "why": "Strong heating of limestone and clay in a kiln gives clinker, which is ground with a little gypsum to make cement."
+      },
+      {
+        "id": "o4",
+        "text": "crude oil and steam",
+        "why": "Those are used in the petrochemical industry."
+      }
+    ],
+    "answer": "o3",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "chm-0193",
+    "subject": "chemistry",
+    "topic": "C18",
+    "skill": "heavy-and-fine-chemicals",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "Which is a heavy chemical, made in very large amounts?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Paracetamol",
+        "why": "Drugs are fine chemicals, made in small amounts to a very high purity."
+      },
+      {
+        "id": "o2",
+        "text": "Perfume",
+        "why": "Perfumes are fine chemicals, made in small amounts."
+      },
+      {
+        "id": "o3",
+        "text": "Tetraoxosulphate(VI) acid",
+        "why": "It is made in millions of tonnes for fertilisers, detergents and batteries. That makes it a heavy chemical."
+      },
+      {
+        "id": "o4",
+        "text": "Vitamin C tablets",
+        "why": "Vitamins sold as tablets are fine chemicals, made in small amounts at high purity."
+      }
+    ],
+    "answer": "o3",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "chm-0194",
+    "subject": "chemistry",
+    "topic": "C18",
+    "skill": "fertilisers",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "Ammonia from the Haber process reacts with trioxonitrate(V) acid to make a fertiliser. Which one?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Ammonium trioxonitrate(V)",
+        "why": "NH~3~ + HNO~3~ → NH~4~NO~3~. It supplies nitrogen, which plants need for growth."
+      },
+      {
+        "id": "o2",
+        "text": "Ammonium tetraoxosulphate(VI)",
+        "why": "That forms when ammonia reacts with tetraoxosulphate(VI) acid, not trioxonitrate(V) acid.",
+        "cast": "skim"
+      },
+      {
+        "id": "o3",
+        "text": "Calcium phosphate",
+        "why": "Calcium phosphate supplies phosphorus and is not made from ammonia."
+      },
+      {
+        "id": "o4",
+        "text": "Potassium chloride",
+        "why": "Potassium chloride supplies potassium and contains no nitrogen."
+      }
+    ],
+    "answer": "o1",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  }
+]

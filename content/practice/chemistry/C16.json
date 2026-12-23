@@ -1,0 +1,187 @@
+[
+  {
+    "id": "chm-0176",
+    "subject": "chemistry",
+    "topic": "C16",
+    "skill": "extracting-aluminium",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "Aluminium is extracted by electrolysis of its molten oxide, not by heating the oxide with carbon. Why?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Electrolysis is cheaper than using carbon",
+        "why": "Electrolysis is expensive because it uses so much electricity. It is used because carbon cannot do the job."
+      },
+      {
+        "id": "o2",
+        "text": "Aluminium oxide does not melt",
+        "why": "It melts at a very high temperature, which is why cryolite is added. It does melt."
+      },
+      {
+        "id": "o3",
+        "text": "Aluminium is more reactive than carbon",
+        "why": "Carbon can only remove oxygen from metals below it in the reactivity series. Aluminium holds its oxygen too tightly."
+      },
+      {
+        "id": "o4",
+        "text": "Carbon would react with the cryolite",
+        "why": "Cryolite is there to lower the melting point. It is not the reason carbon fails."
+      }
+    ],
+    "answer": "o3",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "chm-0177",
+    "subject": "chemistry",
+    "topic": "C16",
+    "skill": "blast-furnace",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "Why is limestone added to the blast furnace in the extraction of iron?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "To reduce the iron(III) oxide",
+        "why": "Carbon(II) oxide, made from the coke, is the reducing agent."
+      },
+      {
+        "id": "o2",
+        "text": "To provide heat",
+        "why": "The heat comes from burning coke in the hot air blast."
+      },
+      {
+        "id": "o3",
+        "text": "To remove sand as slag",
+        "why": "Limestone decomposes to calcium oxide, which reacts with silica impurities to form molten calcium silicate, the slag."
+      },
+      {
+        "id": "o4",
+        "text": "To make the iron harder",
+        "why": "Hardness depends on the carbon left in the iron, not on limestone."
+      }
+    ],
+    "answer": "o3",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "chm-0178",
+    "subject": "chemistry",
+    "topic": "C16",
+    "skill": "alloys",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "Brass is an alloy made mainly of",
+    "options": [
+      {
+        "id": "o1",
+        "text": "copper and zinc",
+        "why": "Brass is mostly copper with zinc. It is hard, does not rust and is used for taps and door handles."
+      },
+      {
+        "id": "o2",
+        "text": "copper and tin",
+        "why": "Copper and tin make bronze."
+      },
+      {
+        "id": "o3",
+        "text": "iron and a little carbon",
+        "why": "That is steel."
+      },
+      {
+        "id": "o4",
+        "text": "tin and lead",
+        "why": "That is soft solder."
+      }
+    ],
+    "answer": "o1",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "chm-0179",
+    "subject": "chemistry",
+    "topic": "C16",
+    "skill": "transition-metals",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "Which is a typical property of transition metals?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "They have low melting points",
+        "why": "Most transition metals have high melting points. Low melting points are typical of group 1."
+      },
+      {
+        "id": "o2",
+        "text": "They show only one oxidation state",
+        "why": "Variable oxidation states, such as Fe^2+^ and Fe^3+^, are a key feature of transition metals."
+      },
+      {
+        "id": "o3",
+        "text": "They react violently with cold water",
+        "why": "That describes the group 1 metals. Transition metals react slowly or not at all."
+      },
+      {
+        "id": "o4",
+        "text": "They form coloured compounds",
+        "why": "Compounds such as copper(II) tetraoxosulphate(VI), blue, and pale green iron(II) tetraoxosulphate(VI) are typical."
+      }
+    ],
+    "answer": "o4",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "chm-0180",
+    "subject": "chemistry",
+    "topic": "C16",
+    "skill": "solvay-process",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "Which set of raw materials is used in the Solvay process for sodium trioxocarbonate(IV)?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Bauxite, cryolite and carbon",
+        "why": "Those are used to extract aluminium."
+      },
+      {
+        "id": "o2",
+        "text": "Brine, limestone and ammonia",
+        "why": "Sodium chloride solution and carbon(IV) oxide from limestone react in the presence of ammonia. The ammonia is recycled."
+      },
+      {
+        "id": "o3",
+        "text": "Iron ore, coke and limestone",
+        "why": "Those go into the blast furnace to make iron."
+      },
+      {
+        "id": "o4",
+        "text": "Sulphur, air and water",
+        "why": "Those are used in the contact process for tetraoxosulphate(VI) acid."
+      }
+    ],
+    "answer": "o2",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  }
+]

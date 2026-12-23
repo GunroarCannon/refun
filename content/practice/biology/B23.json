@@ -37,5 +37,157 @@
       "syllabus": "2026-10-07"
     },
     "status": "checked"
+  },
+  {
+    "id": "bio-0192",
+    "subject": "biology",
+    "topic": "B23",
+    "skill": "natural-selection",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "In Darwin's theory, which individuals are most likely to survive and reproduce?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Those whose variations best suit the environment",
+        "why": "Fittest means best suited to the surroundings. These survive, breed and pass on their features."
+      },
+      {
+        "id": "o2",
+        "text": "The largest and strongest, in every case",
+        "why": "Fittest does not mean strongest. A small, well-hidden animal may be fitter.",
+        "cast": "almost"
+      },
+      {
+        "id": "o3",
+        "text": "Those that changed their bodies during life to cope",
+        "why": "Changes gained during life are not inherited. That is Lamarck's idea."
+      },
+      {
+        "id": "o4",
+        "text": "Those born first in each generation",
+        "why": "Birth order does not decide survival in Darwin's theory."
+      }
+    ],
+    "answer": "o1",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "bio-0193",
+    "subject": "biology",
+    "topic": "B23",
+    "skill": "lamarck-darwin",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "A blacksmith builds big arm muscles by years of work. According to Lamarck, his children will",
+    "options": [
+      {
+        "id": "o1",
+        "text": "be born with stronger arms",
+        "why": "Lamarck believed features gained by use are passed on to the young."
+      },
+      {
+        "id": "o2",
+        "text": "not inherit muscles he gained in his lifetime",
+        "why": "That is the modern view, and it is right, but the question asks what Lamarck said.",
+        "cast": "skim"
+      },
+      {
+        "id": "o3",
+        "text": "have weaker arms through disuse",
+        "why": "Disuse would apply to the children's own unused parts, not to their father's strong arms."
+      },
+      {
+        "id": "o4",
+        "text": "inherit the muscles only if they are sons",
+        "why": "Lamarck said nothing about sex. Muscle size is not a sex-linked trait."
+      }
+    ],
+    "answer": "o1",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "bio-0194",
+    "subject": "biology",
+    "topic": "B23",
+    "skill": "lamarck-darwin",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "Which idea belongs to Darwin and not to Lamarck?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Use and disuse",
+        "why": "Use and disuse is Lamarck's idea.",
+        "cast": "almost"
+      },
+      {
+        "id": "o2",
+        "text": "Inheritance of acquired traits",
+        "why": "Passing on features gained in a lifetime is Lamarck's idea."
+      },
+      {
+        "id": "o3",
+        "text": "Natural selection",
+        "why": "Darwin said nature selects the best suited among existing variations."
+      },
+      {
+        "id": "o4",
+        "text": "An inner drive to improve",
+        "why": "Changing because of a need or inner drive is Lamarck's idea."
+      }
+    ],
+    "answer": "o3",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "bio-0195",
+    "subject": "biology",
+    "topic": "B23",
+    "skill": "natural-selection",
+    "bank": "practice",
+    "difficulty": 3,
+    "stem": "After years of spraying the same insecticide, most mosquitoes in a town are resistant to it. The best explanation is that",
+    "options": [
+      {
+        "id": "o1",
+        "text": "mosquitoes became resistant because they needed to",
+        "why": "Changing because of need is Lamarck's idea, not natural selection.",
+        "cast": "almost"
+      },
+      {
+        "id": "o2",
+        "text": "resistant ones already existed and survived to breed",
+        "why": "A few mosquitoes were resistant by chance. The spray killed the rest, so the resistant ones bred and their young took over."
+      },
+      {
+        "id": "o3",
+        "text": "the insecticide caused every mosquito to change",
+        "why": "The spray does not create resistance. It kills those that lack it."
+      },
+      {
+        "id": "o4",
+        "text": "the insecticide grew weaker over time",
+        "why": "It is the same chemical. The mosquito population changed."
+      }
+    ],
+    "answer": "o2",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
   }
 ]

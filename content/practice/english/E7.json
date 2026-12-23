@@ -37,5 +37,1171 @@
       "syllabus": "2026-12-02"
     },
     "status": "checked"
+  },
+  {
+    "id": "eng-0131",
+    "subject": "english",
+    "topic": "E7",
+    "skill": "concord-head-noun",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "Choose the option that best completes the sentence. The list of candidates for the debate ____ on the notice board.",
+    "options": [
+      {
+        "id": "o1",
+        "text": "is",
+        "why": "The subject is \"list\", which is singular. \"Of candidates\" only describes it."
+      },
+      {
+        "id": "o2",
+        "text": "are",
+        "why": "That agrees with \"candidates\", which is inside the phrase \"of candidates\".",
+        "cast": "almost"
+      },
+      {
+        "id": "o3",
+        "text": "were",
+        "why": "Plural, and it agrees with the wrong noun."
+      },
+      {
+        "id": "o4",
+        "text": "have",
+        "why": "\"Have\" is plural and does not make sense before a place."
+      }
+    ],
+    "answer": "o1",
+    "hint": "What is the list, or the candidates, on the board?",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-12-02"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "eng-0132",
+    "subject": "english",
+    "topic": "E7",
+    "skill": "concord-each",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "Choose the option that best completes the sentence. Each of the girls ____ a copy of the novel.",
+    "options": [
+      {
+        "id": "o1",
+        "text": "have",
+        "why": "That agrees with \"girls\". The subject is \"each\", which is singular.",
+        "cast": "almost"
+      },
+      {
+        "id": "o2",
+        "text": "are having",
+        "why": "Plural, and \"have\" for owning something is not used in the continuous form."
+      },
+      {
+        "id": "o3",
+        "text": "has",
+        "why": "\"Each\" is singular, so it takes the singular verb \"has\"."
+      },
+      {
+        "id": "o4",
+        "text": "were",
+        "why": "Plural, and \"were a copy\" does not make sense."
+      }
+    ],
+    "answer": "o3",
+    "hint": "\"Each\" means one at a time.",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-12-02"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "eng-0133",
+    "subject": "english",
+    "topic": "E7",
+    "skill": "concord-proximity",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "Choose the option that best completes the sentence. Either the prefects or the head boy ____ the classrooms every evening.",
+    "options": [
+      {
+        "id": "o1",
+        "text": "lock",
+        "why": "That agrees with \"prefects\", the subject further away.",
+        "cast": "almost"
+      },
+      {
+        "id": "o2",
+        "text": "locking",
+        "why": "A sentence needs a full verb. \"Locking\" alone cannot be the verb."
+      },
+      {
+        "id": "o3",
+        "text": "have locked",
+        "why": "Plural, and \"every evening\" calls for the simple present."
+      },
+      {
+        "id": "o4",
+        "text": "locks",
+        "why": "With either and or, the verb agrees with the nearer subject, \"head boy\", which is singular."
+      }
+    ],
+    "answer": "o4",
+    "hint": "Which noun is closest to the gap?",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-12-02"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "eng-0134",
+    "subject": "english",
+    "topic": "E7",
+    "skill": "concord-proximity",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "Choose the option that best completes the sentence. Either you or I ____ to blame for the broken window.",
+    "options": [
+      {
+        "id": "o1",
+        "text": "are",
+        "why": "That agrees with \"you\", which is further from the verb.",
+        "cast": "almost"
+      },
+      {
+        "id": "o2",
+        "text": "is",
+        "why": "\"Is\" goes with he, she or it, not with \"I\"."
+      },
+      {
+        "id": "o3",
+        "text": "am",
+        "why": "With either and or, the verb agrees with the nearer subject, \"I\", so \"am\"."
+      },
+      {
+        "id": "o4",
+        "text": "were",
+        "why": "\"Were\" does not agree with \"I\" in a plain statement, and the time is now."
+      }
+    ],
+    "answer": "o3",
+    "hint": "Agree with the pronoun next to the gap.",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-12-02"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "eng-0135",
+    "subject": "english",
+    "topic": "E7",
+    "skill": "concord-added-phrase",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "Choose the option that best completes the sentence. The principal, together with the teachers, ____ in the staff room now.",
+    "options": [
+      {
+        "id": "o1",
+        "text": "is",
+        "why": "\"Together with the teachers\" is added information. The subject is \"the principal\", singular."
+      },
+      {
+        "id": "o2",
+        "text": "are",
+        "why": "That counts the teachers as part of the subject. They are not.",
+        "cast": "almost"
+      },
+      {
+        "id": "o3",
+        "text": "were",
+        "why": "Plural, and \"now\" shows the present."
+      },
+      {
+        "id": "o4",
+        "text": "have",
+        "why": "\"Have in the staff room\" does not make sense, and it is plural."
+      }
+    ],
+    "answer": "o1",
+    "hint": "Cover the words between the commas.",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-12-02"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "eng-0136",
+    "subject": "english",
+    "topic": "E7",
+    "skill": "concord-added-phrase",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "Choose the option that best completes the sentence. The girls, as well as their brother, ____ to the market on Saturdays.",
+    "options": [
+      {
+        "id": "o1",
+        "text": "goes",
+        "why": "That agrees with \"brother\", which is in the added phrase.",
+        "cast": "almost"
+      },
+      {
+        "id": "o2",
+        "text": "go",
+        "why": "The subject is \"the girls\", plural. \"As well as their brother\" does not change it."
+      },
+      {
+        "id": "o3",
+        "text": "is going",
+        "why": "Singular, and \"on Saturdays\" is a habit, which takes the simple present."
+      },
+      {
+        "id": "o4",
+        "text": "has gone",
+        "why": "Singular, and it does not suit a regular habit."
+      }
+    ],
+    "answer": "o2",
+    "hint": "Cover the words between the commas.",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-12-02"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "eng-0137",
+    "subject": "english",
+    "topic": "E7",
+    "skill": "sequence-of-tenses",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "Choose the option that best completes the sentence. Bisi told me that she ____ ill the day before.",
+    "options": [
+      {
+        "id": "o1",
+        "text": "has been",
+        "why": "The present perfect does not follow a past reporting verb like \"told\".",
+        "cast": "almost"
+      },
+      {
+        "id": "o2",
+        "text": "is",
+        "why": "The present does not fit \"the day before\"."
+      },
+      {
+        "id": "o3",
+        "text": "had been",
+        "why": "After a past reporting verb, an earlier time moves back to the past perfect."
+      },
+      {
+        "id": "o4",
+        "text": "will be",
+        "why": "The future cannot describe the day before."
+      }
+    ],
+    "answer": "o3",
+    "hint": "\"Told\" is past. \"The day before\" is earlier still.",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-12-02"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "eng-0138",
+    "subject": "english",
+    "topic": "E7",
+    "skill": "past-perfect",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "Choose the option that best completes the sentence. By the time we got to the stadium, the match ____.",
+    "options": [
+      {
+        "id": "o1",
+        "text": "had started",
+        "why": "The match started before we got there, both in the past, so the past perfect is needed."
+      },
+      {
+        "id": "o2",
+        "text": "has started",
+        "why": "The present perfect does not fit with the past \"got\".",
+        "cast": "almost"
+      },
+      {
+        "id": "o3",
+        "text": "starts",
+        "why": "The present tense does not fit a past event."
+      },
+      {
+        "id": "o4",
+        "text": "will start",
+        "why": "The future does not fit a story already in the past."
+      }
+    ],
+    "answer": "o1",
+    "hint": "Which happened first: the arrival or the start?",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-12-02"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "eng-0139",
+    "subject": "english",
+    "topic": "E7",
+    "skill": "conditionals",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "Choose the option that best completes the sentence. If it rains tomorrow, we ____ the inter-house sports.",
+    "options": [
+      {
+        "id": "o1",
+        "text": "would postpone",
+        "why": "\"Would\" goes with \"if it rained\", an unlikely or imagined case.",
+        "cast": "almost"
+      },
+      {
+        "id": "o2",
+        "text": "would have postponed",
+        "why": "That goes with \"if it had rained\", about the past."
+      },
+      {
+        "id": "o3",
+        "text": "postponed",
+        "why": "The past tense does not fit \"tomorrow\"."
+      },
+      {
+        "id": "o4",
+        "text": "will postpone",
+        "why": "A real possibility: if plus present, then \"will\" plus verb."
+      }
+    ],
+    "answer": "o4",
+    "hint": "\"If\" plus the present goes with which future form?",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-12-02"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "eng-0140",
+    "subject": "english",
+    "topic": "E7",
+    "skill": "conditionals",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "Choose the option that best completes the sentence. If I ____ you, I would accept the scholarship.",
+    "options": [
+      {
+        "id": "o1",
+        "text": "am",
+        "why": "\"If I am you\" treats the situation as real. It cannot be."
+      },
+      {
+        "id": "o2",
+        "text": "were",
+        "why": "An imagined situation uses \"were\" for every person: if I were you."
+      },
+      {
+        "id": "o3",
+        "text": "had been",
+        "why": "\"Had been\" goes with \"would have accepted\", about the past.",
+        "cast": "almost"
+      },
+      {
+        "id": "o4",
+        "text": "will be",
+        "why": "\"Will\" is not used in the if-clause here."
+      }
+    ],
+    "answer": "o2",
+    "hint": "The speaker can never be the listener.",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-12-02"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "eng-0141",
+    "subject": "english",
+    "topic": "E7",
+    "skill": "question-tags",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "Choose the option that best completes the sentence. Let us go home now, ____?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "don't we",
+        "why": "There is no \"do\" in the sentence to pick up."
+      },
+      {
+        "id": "o2",
+        "text": "shall we",
+        "why": "A suggestion with \"let us\" takes the tag \"shall we\"."
+      },
+      {
+        "id": "o3",
+        "text": "won't we",
+        "why": "\"Let us\" does not take \"will\" in a suggestion.",
+        "cast": "almost"
+      },
+      {
+        "id": "o4",
+        "text": "isn't it",
+        "why": "\"Isn't it\" is a common error. A tag repeats the sentence's own helping verb."
+      }
+    ],
+    "answer": "o2",
+    "hint": "\"Let us\" has its own tag.",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-12-02"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "eng-0142",
+    "subject": "english",
+    "topic": "E7",
+    "skill": "question-tags",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "Choose the option that best completes the sentence. Nobody came to the meeting, ____?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "didn't they",
+        "why": "That treats the sentence as positive. \"Nobody\" makes it negative.",
+        "cast": "almost"
+      },
+      {
+        "id": "o2",
+        "text": "isn't it",
+        "why": "The sentence is in the past with \"came\", and \"it\" does not refer to nobody."
+      },
+      {
+        "id": "o3",
+        "text": "hadn't they",
+        "why": "There is no \"had\" in the sentence, and the tag should be positive."
+      },
+      {
+        "id": "o4",
+        "text": "did they",
+        "why": "\"Nobody\" makes the sentence negative, so the tag is positive. \"They\" refers back to nobody."
+      }
+    ],
+    "answer": "o4",
+    "hint": "Is \"nobody\" positive or negative?",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-12-02"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "eng-0143",
+    "subject": "english",
+    "topic": "E7",
+    "skill": "prepositions",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "Choose the option that best completes the sentence. We congratulated Ngozi ____ her success in the examination.",
+    "options": [
+      {
+        "id": "o1",
+        "text": "on",
+        "why": "We congratulate someone on something."
+      },
+      {
+        "id": "o2",
+        "text": "for",
+        "why": "\"Congratulate for\" is a common error. We thank for, but congratulate on."
+      },
+      {
+        "id": "o3",
+        "text": "at",
+        "why": "\"At\" is not used with congratulate."
+      },
+      {
+        "id": "o4",
+        "text": "with",
+        "why": "\"With\" is not used with congratulate."
+      }
+    ],
+    "answer": "o1",
+    "hint": "Which preposition follows congratulate?",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-12-02"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "eng-0144",
+    "subject": "english",
+    "topic": "E7",
+    "skill": "prepositions",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "Choose the option that best completes the sentence. The new student is quite capable ____ leading the debate team.",
+    "options": [
+      {
+        "id": "o1",
+        "text": "to",
+        "why": "\"Capable to lead\" is a common error. Capable takes \"of\" plus an -ing form."
+      },
+      {
+        "id": "o2",
+        "text": "for",
+        "why": "\"Capable for\" is not standard English."
+      },
+      {
+        "id": "o3",
+        "text": "of",
+        "why": "We say capable of doing something."
+      },
+      {
+        "id": "o4",
+        "text": "in",
+        "why": "\"Capable in\" is not standard English."
+      }
+    ],
+    "answer": "o3",
+    "hint": "capable + ?",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-12-02"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "eng-0145",
+    "subject": "english",
+    "topic": "E7",
+    "skill": "phrasal-verbs",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "Choose the option that best completes the sentence. The meeting has been ____ until next week because the chairman is ill.",
+    "options": [
+      {
+        "id": "o1",
+        "text": "put up",
+        "why": "To put up means to build, raise or give someone a place to stay."
+      },
+      {
+        "id": "o2",
+        "text": "put out",
+        "why": "To put out means to stop a fire or switch off a light."
+      },
+      {
+        "id": "o3",
+        "text": "put on",
+        "why": "To put on means to wear, or to stage a show."
+      },
+      {
+        "id": "o4",
+        "text": "put off",
+        "why": "To put off means to postpone."
+      }
+    ],
+    "answer": "o4",
+    "hint": "Which phrasal verb means postpone?",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-12-02"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "eng-0146",
+    "subject": "english",
+    "topic": "E7",
+    "skill": "phrasal-verbs",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "Choose the option that best completes the sentence. I cannot ____ the noise from my neighbour's generator any longer.",
+    "options": [
+      {
+        "id": "o1",
+        "text": "put up",
+        "why": "Without \"with\", it means to build or to raise, not to tolerate.",
+        "cast": "almost"
+      },
+      {
+        "id": "o2",
+        "text": "put across",
+        "why": "To put across means to explain an idea clearly."
+      },
+      {
+        "id": "o3",
+        "text": "put up with",
+        "why": "To put up with means to tolerate something unpleasant."
+      },
+      {
+        "id": "o4",
+        "text": "put away",
+        "why": "To put away means to store something in its place."
+      }
+    ],
+    "answer": "o3",
+    "hint": "You need a three-word verb meaning tolerate.",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-12-02"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "eng-0147",
+    "subject": "english",
+    "topic": "E7",
+    "skill": "pronoun-case",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "Choose the option that best completes the sentence. Keep this secret between you and ____.",
+    "options": [
+      {
+        "id": "o1",
+        "text": "me",
+        "why": "After a preposition such as \"between\", use the object form \"me\"."
+      },
+      {
+        "id": "o2",
+        "text": "I",
+        "why": "\"I\" is the subject form. After a preposition we need the object form.",
+        "cast": "almost"
+      },
+      {
+        "id": "o3",
+        "text": "myself",
+        "why": "\"Myself\" is used only when the subject is also \"I\"."
+      },
+      {
+        "id": "o4",
+        "text": "mine",
+        "why": "\"Mine\" shows ownership, which is not meant here."
+      }
+    ],
+    "answer": "o1",
+    "hint": "\"Between\" is a preposition.",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-12-02"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "eng-0148",
+    "subject": "english",
+    "topic": "E7",
+    "skill": "pronoun-case",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "Choose the option that best completes the sentence. ____ and I will clean the laboratory after the practical.",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Him",
+        "why": "\"Him\" is the object form. \"Him will clean\" is wrong.",
+        "cast": "almost"
+      },
+      {
+        "id": "o2",
+        "text": "He",
+        "why": "The pronoun is part of the subject, so it takes the subject form \"he\"."
+      },
+      {
+        "id": "o3",
+        "text": "His",
+        "why": "\"His\" shows ownership and cannot be the subject here."
+      },
+      {
+        "id": "o4",
+        "text": "Himself",
+        "why": "\"Himself\" cannot be the subject of a sentence."
+      }
+    ],
+    "answer": "o2",
+    "hint": "Remove \"and I\" and test the sentence.",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-12-02"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "eng-0149",
+    "subject": "english",
+    "topic": "E7",
+    "skill": "comparison",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "Choose the option that best completes the sentence. Of the two sisters, Funmi is the ____.",
+    "options": [
+      {
+        "id": "o1",
+        "text": "tallest",
+        "why": "The superlative is for three or more.",
+        "cast": "almost"
+      },
+      {
+        "id": "o2",
+        "text": "more taller",
+        "why": "\"More\" and \"-er\" together is a double comparative."
+      },
+      {
+        "id": "o3",
+        "text": "taller",
+        "why": "Between two people, use the comparative: the taller of the two."
+      },
+      {
+        "id": "o4",
+        "text": "most tall",
+        "why": "Short adjectives take -er and -est, not more and most."
+      }
+    ],
+    "answer": "o3",
+    "hint": "How many people are being compared?",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-12-02"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "eng-0150",
+    "subject": "english",
+    "topic": "E7",
+    "skill": "comparison",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "Choose the option that best completes the sentence. My handwriting is ____ than yours.",
+    "options": [
+      {
+        "id": "o1",
+        "text": "better",
+        "why": "The comparative of good is better."
+      },
+      {
+        "id": "o2",
+        "text": "more better",
+        "why": "\"Better\" is already comparative. Adding \"more\" doubles it.",
+        "cast": "almost"
+      },
+      {
+        "id": "o3",
+        "text": "best",
+        "why": "\"Best\" is the superlative and does not go with \"than\"."
+      },
+      {
+        "id": "o4",
+        "text": "gooder",
+        "why": "\"Good\" is irregular: good, better, best."
+      }
+    ],
+    "answer": "o1",
+    "hint": "\"Good\" has an irregular comparative.",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-12-02"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "eng-0151",
+    "subject": "english",
+    "topic": "E7",
+    "skill": "uncountable-nouns",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "Choose the option that best completes the sentence. How ____ furniture did you buy for the new flat?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "many",
+        "why": "\"Many\" goes with plural countable nouns, such as chairs.",
+        "cast": "almost"
+      },
+      {
+        "id": "o2",
+        "text": "few",
+        "why": "\"Few\" also goes with countable nouns, and \"how few\" asks the wrong question."
+      },
+      {
+        "id": "o3",
+        "text": "several",
+        "why": "\"How several\" is not English, and several needs a countable noun."
+      },
+      {
+        "id": "o4",
+        "text": "much",
+        "why": "Furniture is uncountable, so we ask \"how much\"."
+      }
+    ],
+    "answer": "o4",
+    "hint": "Can you count furniture with a number?",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-12-02"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "eng-0152",
+    "subject": "english",
+    "topic": "E7",
+    "skill": "uncountable-nouns",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "Choose the option that best completes the sentence. The counsellor gave me some useful ____ about my choice of course.",
+    "options": [
+      {
+        "id": "o1",
+        "text": "advices",
+        "why": "Advice is uncountable, so it never takes an s."
+      },
+      {
+        "id": "o2",
+        "text": "advice",
+        "why": "Advice is an uncountable noun, so it has no plural s."
+      },
+      {
+        "id": "o3",
+        "text": "advise",
+        "why": "\"Advise\" with an s is the verb. The sentence needs the noun.",
+        "cast": "almost"
+      },
+      {
+        "id": "o4",
+        "text": "an advice",
+        "why": "Uncountable nouns do not take \"an\", and \"some an\" is not English."
+      }
+    ],
+    "answer": "o2",
+    "hint": "Noun or verb? Countable or not?",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-12-02"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "eng-0153",
+    "subject": "english",
+    "topic": "E7",
+    "skill": "subjunctive",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "Choose the option that best completes the sentence. It is high time we ____ home.",
+    "options": [
+      {
+        "id": "o1",
+        "text": "go",
+        "why": "The plain present does not follow \"it is high time\".",
+        "cast": "almost"
+      },
+      {
+        "id": "o2",
+        "text": "went",
+        "why": "After \"it is high time\", English uses the past form to mean that it should happen now."
+      },
+      {
+        "id": "o3",
+        "text": "will go",
+        "why": "\"Will\" is not used after \"it is high time\"."
+      },
+      {
+        "id": "o4",
+        "text": "are going",
+        "why": "The continuous present does not follow \"it is high time\"."
+      }
+    ],
+    "answer": "o2",
+    "hint": "\"It is high time\" is followed by a past form.",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-12-02"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "eng-0154",
+    "subject": "english",
+    "topic": "E7",
+    "skill": "subjunctive",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "Choose the option that best completes the sentence. Long ____ the Federal Republic of Nigeria!",
+    "options": [
+      {
+        "id": "o1",
+        "text": "lives",
+        "why": "The s form makes it a statement of fact, not a wish.",
+        "cast": "almost"
+      },
+      {
+        "id": "o2",
+        "text": "lived",
+        "why": "The past tense does not express a wish for the future."
+      },
+      {
+        "id": "o3",
+        "text": "living",
+        "why": "An -ing form cannot be the main verb here."
+      },
+      {
+        "id": "o4",
+        "text": "live",
+        "why": "This fixed wish uses the base form, with no s, even with a singular subject."
+      }
+    ],
+    "answer": "o4",
+    "hint": "This is a fixed wish.",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-12-02"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "eng-0155",
+    "subject": "english",
+    "topic": "E7",
+    "skill": "spelling",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "Choose the correctly spelt word to complete the sentence. The school offers free ____ to first-year students.",
+    "options": [
+      {
+        "id": "o1",
+        "text": "accommodation",
+        "why": "It has double c and double m: ac-com-mo-da-tion."
+      },
+      {
+        "id": "o2",
+        "text": "accomodation",
+        "why": "This has only one m. The correct spelling has two.",
+        "cast": "almost"
+      },
+      {
+        "id": "o3",
+        "text": "acommodation",
+        "why": "This has only one c. The correct spelling has two."
+      },
+      {
+        "id": "o4",
+        "text": "accommadation",
+        "why": "The vowel after mm is o, not a."
+      }
+    ],
+    "answer": "o1",
+    "hint": "Count the c's and the m's.",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-12-02"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "eng-0156",
+    "subject": "english",
+    "topic": "E7",
+    "skill": "punctuation",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "Which sentence is correctly punctuated?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "The goat broke it's rope.",
+        "why": "\"It's\" means \"it is\". \"The goat broke it is rope\" makes no sense.",
+        "cast": "almost"
+      },
+      {
+        "id": "o2",
+        "text": "The goat broke its' rope.",
+        "why": "\"Its'\" is never correct in English."
+      },
+      {
+        "id": "o3",
+        "text": "The goat broke its rope.",
+        "why": "\"Its\" showing ownership has no apostrophe."
+      },
+      {
+        "id": "o4",
+        "text": "The goat's broke its rope.",
+        "why": "\"Goat's\" shows ownership. The subject needs no apostrophe."
+      }
+    ],
+    "answer": "o3",
+    "hint": "\"It's\" always means \"it is\" or \"it has\".",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-12-02"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "eng-0157",
+    "subject": "english",
+    "topic": "E7",
+    "skill": "reported-speech",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "Last week, Amaka said, \"I will visit my uncle tomorrow.\" Choose the correct reported form.",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Amaka said that she will visit her uncle tomorrow.",
+        "why": "The tense and the time word were not changed, though she spoke last week."
+      },
+      {
+        "id": "o2",
+        "text": "Amaka said that she would visit her uncle tomorrow.",
+        "why": "The tense moved back, but \"tomorrow\" should become \"the next day\".",
+        "cast": "almost"
+      },
+      {
+        "id": "o3",
+        "text": "Amaka said that I would visit my uncle the next day.",
+        "why": "The pronouns were not changed. Amaka is \"she\" now."
+      },
+      {
+        "id": "o4",
+        "text": "Amaka said that she would visit her uncle the next day.",
+        "why": "\"I\" becomes she, \"will\" becomes would, and \"tomorrow\" becomes the next day."
+      }
+    ],
+    "answer": "o4",
+    "hint": "Change the pronoun, the tense and the time word.",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-12-02"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "eng-0158",
+    "subject": "english",
+    "topic": "E7",
+    "skill": "reported-speech",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "The teacher asked me, \"Where do you live?\" Choose the correct reported form.",
+    "options": [
+      {
+        "id": "o1",
+        "text": "The teacher asked me where did I live.",
+        "why": "\"Did I live\" keeps question word order, which is wrong in reported speech.",
+        "cast": "almost"
+      },
+      {
+        "id": "o2",
+        "text": "The teacher asked me where do I live.",
+        "why": "This keeps question word order and does not move the tense back."
+      },
+      {
+        "id": "o3",
+        "text": "The teacher asked me where I lived.",
+        "why": "A reported question uses statement order (I lived), and the tense moves back."
+      },
+      {
+        "id": "o4",
+        "text": "The teacher asked me that where I lived.",
+        "why": "\"That\" is not used before a question word in reported speech."
+      }
+    ],
+    "answer": "o3",
+    "hint": "A reported question uses statement word order.",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-12-02"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "eng-0159",
+    "subject": "english",
+    "topic": "E7",
+    "skill": "nigerian-usage",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "Choose the option that best completes the sentence. The committee will ____ the new timetable on Monday.",
+    "options": [
+      {
+        "id": "o1",
+        "text": "discuss",
+        "why": "\"Discuss\" takes a direct object. No preposition is needed."
+      },
+      {
+        "id": "o2",
+        "text": "discuss about",
+        "why": "\"Discuss about\" is a common error. You discuss something, not about it."
+      },
+      {
+        "id": "o3",
+        "text": "discuss on",
+        "why": "\"Discuss on\" is also wrong. Discuss takes no preposition."
+      },
+      {
+        "id": "o4",
+        "text": "discuss over",
+        "why": "\"Discuss over\" is also wrong. Discuss takes no preposition."
+      }
+    ],
+    "answer": "o1",
+    "hint": "\"Discuss\" already includes the idea of \"about\".",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-12-02"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "eng-0160",
+    "subject": "english",
+    "topic": "E7",
+    "skill": "nigerian-usage",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "Choose the option that best completes the sentence. Please, can you ____ me your pen for a few minutes?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "borrow",
+        "why": "You borrow from someone: can I borrow your pen? \"Borrow me\" is wrong.",
+        "cast": "almost"
+      },
+      {
+        "id": "o2",
+        "text": "lend",
+        "why": "You lend something to another person. Here the other person gives the pen to me."
+      },
+      {
+        "id": "o3",
+        "text": "borrowed",
+        "why": "This is the wrong verb and the wrong form after \"can you\"."
+      },
+      {
+        "id": "o4",
+        "text": "lending",
+        "why": "An -ing form cannot follow \"can you\"."
+      }
+    ],
+    "answer": "o2",
+    "hint": "Who gives the pen, and who receives it?",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-12-02"
+    },
+    "status": "checked"
   }
 ]

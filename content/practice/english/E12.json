@@ -37,5 +37,239 @@
       "syllabus": "2026-12-02"
     },
     "status": "checked"
+  },
+  {
+    "id": "eng-0185",
+    "subject": "english",
+    "topic": "E12",
+    "skill": "emphatic-stress",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "The word in capitals is stressed. Which question does the sentence answer? TUNDE washed the car yesterday.",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Did Tunde sell the car yesterday?",
+        "why": "That would need the stress on \"washed\".",
+        "cast": "almost"
+      },
+      {
+        "id": "o2",
+        "text": "Did Tunde wash the bus yesterday?",
+        "why": "That would need the stress on \"car\"."
+      },
+      {
+        "id": "o3",
+        "text": "Did Musa wash the car yesterday?",
+        "why": "The stress on Tunde corrects the name of the person."
+      },
+      {
+        "id": "o4",
+        "text": "Did Tunde wash the car today?",
+        "why": "That would need the stress on \"yesterday\"."
+      }
+    ],
+    "answer": "o3",
+    "hint": "Which word is being corrected?",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-12-02"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "eng-0186",
+    "subject": "english",
+    "topic": "E12",
+    "skill": "emphatic-stress",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "The word in capitals is stressed. Which question does the sentence answer? My uncle lives in KANO.",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Does your uncle live in Kaduna?",
+        "why": "The stress on Kano corrects the place."
+      },
+      {
+        "id": "o2",
+        "text": "Does your aunt live in Kano?",
+        "why": "That would need the stress on \"uncle\".",
+        "cast": "almost"
+      },
+      {
+        "id": "o3",
+        "text": "Does your uncle work in Kano?",
+        "why": "That would need the stress on \"lives\"."
+      },
+      {
+        "id": "o4",
+        "text": "Does his uncle live in Kano?",
+        "why": "That would need the stress on \"my\"."
+      }
+    ],
+    "answer": "o1",
+    "hint": "The stressed word is the new information.",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-12-02"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "eng-0187",
+    "subject": "english",
+    "topic": "E12",
+    "skill": "emphatic-stress",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "The word in capitals is stressed. Which question does the sentence answer? She SOLD her old bicycle.",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Did her brother sell her old bicycle?",
+        "why": "That would need the stress on \"she\"."
+      },
+      {
+        "id": "o2",
+        "text": "Did she sell her new bicycle?",
+        "why": "That would need the stress on \"old\".",
+        "cast": "almost"
+      },
+      {
+        "id": "o3",
+        "text": "Did she sell her old radio?",
+        "why": "That would need the stress on \"bicycle\"."
+      },
+      {
+        "id": "o4",
+        "text": "Did she repair her old bicycle?",
+        "why": "The stress on \"sold\" corrects what she did with it."
+      }
+    ],
+    "answer": "o4",
+    "hint": "Which word is being corrected?",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-12-02"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "eng-0188",
+    "subject": "english",
+    "topic": "E12",
+    "skill": "emphatic-stress",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "The word in capitals is stressed. Which question does the sentence answer? The girls cooked the RICE.",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Did the boys in your class cook the rice?",
+        "why": "That would need the stress on \"girls\".",
+        "cast": "almost"
+      },
+      {
+        "id": "o2",
+        "text": "Did the girls cook the beans?",
+        "why": "The stress on \"rice\" corrects which food it was."
+      },
+      {
+        "id": "o3",
+        "text": "Did the girls buy the rice?",
+        "why": "That would need the stress on \"cooked\"."
+      },
+      {
+        "id": "o4",
+        "text": "Did the girls burn the rice?",
+        "why": "That would also need the stress on \"cooked\"."
+      }
+    ],
+    "answer": "o2",
+    "hint": "The stressed word is the new information.",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-12-02"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "eng-0189",
+    "subject": "english",
+    "topic": "E12",
+    "skill": "emphatic-stress",
+    "bank": "practice",
+    "difficulty": 3,
+    "stem": "The word in capitals is stressed. Which question does the sentence answer? We are travelling to Ibadan on SATURDAY.",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Are you travelling to Ilorin on Saturday?",
+        "why": "That would need the stress on \"Ibadan\".",
+        "cast": "almost"
+      },
+      {
+        "id": "o2",
+        "text": "Are you travelling to Ibadan on Friday?",
+        "why": "The stress on Saturday corrects the day."
+      },
+      {
+        "id": "o3",
+        "text": "Are they travelling to Ibadan on Saturday?",
+        "why": "That would need the stress on \"we\"."
+      },
+      {
+        "id": "o4",
+        "text": "Are you returning from Ibadan on Saturday?",
+        "why": "That would need the stress on \"travelling\"."
+      }
+    ],
+    "answer": "o2",
+    "hint": "Which word is being corrected?",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-12-02"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "eng-0190",
+    "subject": "english",
+    "topic": "E12",
+    "skill": "emphatic-stress",
+    "bank": "practice",
+    "difficulty": 3,
+    "stem": "Someone asks: Did the teacher punish the boys? Which reply puts the stress on the right word?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "No, the principal PUNISHED the boys.",
+        "why": "That stress would correct the action, but the action was right.",
+        "cast": "almost"
+      },
+      {
+        "id": "o2",
+        "text": "No, the principal punished the BOYS.",
+        "why": "That stress would correct who was punished, but the boys were right."
+      },
+      {
+        "id": "o3",
+        "text": "No, THE principal punished the boys.",
+        "why": "\"The\" carries no new information, so it is not stressed here."
+      },
+      {
+        "id": "o4",
+        "text": "No, the PRINCIPAL punished the boys.",
+        "why": "The question got the person wrong, so the stress goes on \"principal\"."
+      }
+    ],
+    "answer": "o4",
+    "hint": "Which word in the question was wrong?",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-12-02"
+    },
+    "status": "checked"
   }
 ]

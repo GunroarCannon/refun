@@ -1,0 +1,162 @@
+[
+  {
+    "id": "phy-0165",
+    "subject": "physics",
+    "topic": "P17",
+    "skill": "boiling",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "A liquid boils when",
+    "options": [
+      {
+        "id": "o1",
+        "text": "its temperature reaches 100 °C, whatever the pressure",
+        "why": "100 °C is the boiling point of water only at normal pressure."
+      },
+      {
+        "id": "o2",
+        "text": "its saturated vapour pressure equals the air pressure",
+        "why": "Then bubbles of vapour can form inside the liquid and grow."
+      },
+      {
+        "id": "o3",
+        "text": "evaporation from its surface stops completely",
+        "why": "Evaporation goes on. Boiling happens all through the liquid."
+      },
+      {
+        "id": "o4",
+        "text": "its vapour pressure falls below the pressure of the air around it",
+        "why": "The vapour pressure rises as it heats. It must reach the outside pressure.",
+        "cast": "skim"
+      }
+    ],
+    "answer": "o2",
+    "hint": "Compare two pressures.",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "phy-0166",
+    "subject": "physics",
+    "topic": "P17",
+    "skill": "boiling-at-altitude",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "Beans take longer to cook in an open pot on a high mountain. Why?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Air pressure is higher, so water boils above 100 °C",
+        "why": "Air pressure falls as you go up, not rises.",
+        "cast": "skim"
+      },
+      {
+        "id": "o2",
+        "text": "The cold air stops the water from boiling at all",
+        "why": "The water still boils, just at a lower temperature."
+      },
+      {
+        "id": "o3",
+        "text": "Water needs more heat to boil there, at 100 °C",
+        "why": "It boils below 100 °C up there. The trouble is the lower temperature."
+      },
+      {
+        "id": "o4",
+        "text": "Air pressure is lower, so water boils below 100 °C",
+        "why": "Lower pressure means the vapour pressure matches it sooner, so the water boils cooler and cooks slower."
+      }
+    ],
+    "answer": "o4",
+    "hint": "What happens to air pressure as you climb?",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "phy-0167",
+    "subject": "physics",
+    "topic": "P17",
+    "skill": "relative-humidity",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "The saturated vapour pressure at the dew point is 1.6 kPa. At the air temperature it is 3.2 kPa. What is the relative humidity?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "50%",
+        "why": "RH = s.v.p. at dew point/s.v.p. at air temperature x 100% = 1.6/3.2 x 100% = 50%."
+      },
+      {
+        "id": "o2",
+        "text": "200%",
+        "why": "The fraction is upside down. Relative humidity cannot be over 100%."
+      },
+      {
+        "id": "o3",
+        "text": "1.6%",
+        "why": "That is the difference in kPa, not a ratio."
+      },
+      {
+        "id": "o4",
+        "text": "0.5%",
+        "why": "The ratio 0.5 is right, but it must be multiplied by 100.",
+        "cast": "units"
+      }
+    ],
+    "answer": "o1",
+    "hint": "Dew point value on top.",
+    "calc": {
+      "expr": "1.6/3.2*100",
+      "value": 50,
+      "unit": "%"
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "phy-0168",
+    "subject": "physics",
+    "topic": "P17",
+    "skill": "saturated-vapour",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "What is true of a saturated vapour at a fixed temperature?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Its pressure doubles whenever its volume is halved, as Boyle's law says",
+        "why": "A saturated vapour does not obey Boyle's law."
+      },
+      {
+        "id": "o2",
+        "text": "Its pressure depends on how much liquid is present",
+        "why": "The s.v.p. depends only on temperature, not on the amount of liquid."
+      },
+      {
+        "id": "o3",
+        "text": "Its pressure does not change when its volume is reduced",
+        "why": "Squeezing it just turns some vapour to liquid. The pressure stays the same."
+      },
+      {
+        "id": "o4",
+        "text": "Its pressure is the same at every temperature",
+        "why": "The s.v.p. rises with temperature."
+      }
+    ],
+    "answer": "o3",
+    "hint": "What happens to the extra vapour when squeezed?",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  }
+]

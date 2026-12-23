@@ -36,5 +36,157 @@
       "syllabus": "2026-10-07"
     },
     "status": "checked"
+  },
+  {
+    "id": "bio-0130",
+    "subject": "biology",
+    "topic": "B8",
+    "skill": "nephron",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "In the nephron, ultrafiltration of blood takes place at the",
+    "options": [
+      {
+        "id": "o1",
+        "text": "loop of Henle",
+        "why": "The loop of Henle helps the kidney reabsorb water and make concentrated urine."
+      },
+      {
+        "id": "o2",
+        "text": "proximal convoluted tubule",
+        "why": "This tubule reabsorbs glucose, amino acids and much water. Filtering has already happened.",
+        "cast": "almost"
+      },
+      {
+        "id": "o3",
+        "text": "collecting duct",
+        "why": "The collecting duct takes back water under the control of ADH."
+      },
+      {
+        "id": "o4",
+        "text": "Bowman's capsule",
+        "why": "Blood under high pressure in the glomerulus is squeezed into Bowman's capsule. Small molecules pass; cells and proteins stay."
+      }
+    ],
+    "answer": "o4",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "bio-0131",
+    "subject": "biology",
+    "topic": "B8",
+    "skill": "urine-composition",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "Which substance is normally present in the glomerular filtrate but absent from the urine of a healthy person?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Glucose",
+        "why": "Glucose is filtered, then all of it is reabsorbed in the tubule. Glucose in urine is a sign of diabetes."
+      },
+      {
+        "id": "o2",
+        "text": "Urea",
+        "why": "Urea is filtered and stays in the urine. It is the main waste the kidney removes."
+      },
+      {
+        "id": "o3",
+        "text": "Mineral salts",
+        "why": "Extra salts are left in the urine to keep the blood balanced."
+      },
+      {
+        "id": "o4",
+        "text": "Red blood cells",
+        "why": "Red cells are too large to be filtered, so they are not in the filtrate either.",
+        "cast": "skim"
+      }
+    ],
+    "answer": "o1",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "bio-0132",
+    "subject": "biology",
+    "topic": "B8",
+    "skill": "excretion-vs-egestion",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "Which of these is **not** an example of excretion?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Breathing out carbon(IV) oxide",
+        "why": "Carbon(IV) oxide is a waste of respiration in cells, so breathing it out is excretion.",
+        "cast": "skim"
+      },
+      {
+        "id": "o2",
+        "text": "Losing urea and salts in sweat",
+        "why": "The skin removes some urea and salts in sweat. That is excretion."
+      },
+      {
+        "id": "o3",
+        "text": "Passing out faeces",
+        "why": "Faeces are mostly undigested food that never entered the cells. Removing them is egestion."
+      },
+      {
+        "id": "o4",
+        "text": "Passing urea out in urine",
+        "why": "Urea is made in the liver from amino acids. Removing it in urine is excretion."
+      }
+    ],
+    "answer": "o3",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "bio-0133",
+    "subject": "biology",
+    "topic": "B8",
+    "skill": "excretory-structures",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "Which organism is correctly matched with its excretory structure?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Insect and nephridia",
+        "why": "Nephridia belong to earthworms. Insects use Malpighian tubules.",
+        "cast": "almost"
+      },
+      {
+        "id": "o2",
+        "text": "Earthworm and contractile vacuole",
+        "why": "The contractile vacuole belongs to Amoeba and other protists."
+      },
+      {
+        "id": "o3",
+        "text": "Amoeba and Malpighian tubules",
+        "why": "Malpighian tubules belong to insects such as the cockroach."
+      },
+      {
+        "id": "o4",
+        "text": "Flatworm and flame cells",
+        "why": "Flatworms such as Planaria remove waste with flame cells."
+      }
+    ],
+    "answer": "o4",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
   }
 ]

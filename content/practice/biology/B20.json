@@ -1,0 +1,153 @@
+[
+  {
+    "id": "bio-0179",
+    "subject": "biology",
+    "topic": "B20",
+    "skill": "continuous-discontinuous",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "Which of these is an example of continuous variation in people?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Height",
+        "why": "Height has a full range of in-between values, so it is continuous."
+      },
+      {
+        "id": "o2",
+        "text": "ABO blood group",
+        "why": "Blood groups fall into four clear classes with no in-between, so they are discontinuous."
+      },
+      {
+        "id": "o3",
+        "text": "Tongue rolling",
+        "why": "A person can either roll the tongue or not. That is discontinuous."
+      },
+      {
+        "id": "o4",
+        "text": "Rhesus factor",
+        "why": "A person is either rhesus positive or negative. That is discontinuous."
+      }
+    ],
+    "answer": "o1",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "bio-0180",
+    "subject": "biology",
+    "topic": "B20",
+    "skill": "continuous-discontinuous",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "The heights of 200 SS3 students are plotted as the number of students in each height range. The graph is most likely",
+    "options": [
+      {
+        "id": "o1",
+        "text": "separate bars with gaps between them",
+        "why": "Separate bars suit discontinuous traits like blood group. Height is continuous.",
+        "cast": "almost"
+      },
+      {
+        "id": "o2",
+        "text": "a straight line rising steadily",
+        "why": "The number of students does not keep rising with height. It peaks near the average."
+      },
+      {
+        "id": "o3",
+        "text": "a bell-shaped curve",
+        "why": "Most students are near the average height, with fewer very short or very tall. That gives a bell shape."
+      },
+      {
+        "id": "o4",
+        "text": "two equal bars, tall and short",
+        "why": "Height is not just tall or short. It has many in-between values."
+      }
+    ],
+    "answer": "o3",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "bio-0181",
+    "subject": "biology",
+    "topic": "B20",
+    "skill": "uses-of-variation",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "Fingerprints are useful in crime detection because",
+    "options": [
+      {
+        "id": "o1",
+        "text": "the pattern changes as a person ages",
+        "why": "The pattern stays the same throughout life. That is why it is reliable."
+      },
+      {
+        "id": "o2",
+        "text": "no two people have the same pattern",
+        "why": "Each person's ridge pattern is different, so a print can point to one person."
+      },
+      {
+        "id": "o3",
+        "text": "they are inherited exactly from the father",
+        "why": "Fingerprints are not copied from a parent. Even identical twins have different prints.",
+        "cast": "almost"
+      },
+      {
+        "id": "o4",
+        "text": "they show the blood group of the person",
+        "why": "Fingerprints say nothing about blood group."
+      }
+    ],
+    "answer": "o2",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "bio-0182",
+    "subject": "biology",
+    "topic": "B20",
+    "skill": "genes-environment",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "Identical twins are raised in different homes, and one grows much taller than the other. The difference is best explained by",
+    "options": [
+      {
+        "id": "o1",
+        "text": "different inherited genes",
+        "why": "Identical twins come from one zygote, so they share the same genes.",
+        "cast": "almost"
+      },
+      {
+        "id": "o2",
+        "text": "their different blood groups",
+        "why": "Identical twins share a blood group, and blood group does not decide height."
+      },
+      {
+        "id": "o3",
+        "text": "one twin being a boy and the other a girl",
+        "why": "Identical twins are always the same sex."
+      },
+      {
+        "id": "o4",
+        "text": "their diet and surroundings",
+        "why": "Identical twins have the same genes, so a difference in height must come from the environment, such as food."
+      }
+    ],
+    "answer": "o4",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  }
+]

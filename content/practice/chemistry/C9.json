@@ -86,5 +86,205 @@
       "syllabus": "2026-10-07"
     },
     "status": "checked"
+  },
+  {
+    "id": "chm-0141",
+    "subject": "chemistry",
+    "topic": "C9",
+    "skill": "ph-of-bases",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "What is the pH of 0.001 mol/dm^3^ sodium hydroxide solution?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "3",
+        "why": "That is the pOH. Subtract it from 14 to get the pH.",
+        "cast": "almost"
+      },
+      {
+        "id": "o2",
+        "text": "11",
+        "why": "[OH^-^] = 10^-3^, so pOH = 3. pH = 14 - 3 = 11."
+      },
+      {
+        "id": "o3",
+        "text": "-3",
+        "why": "That is log[OH^-^] without the minus sign of the definition. pOH = -log[OH^-^] = 3."
+      },
+      {
+        "id": "o4",
+        "text": "0.001",
+        "why": "That is the concentration. pH is found from its logarithm."
+      }
+    ],
+    "answer": "o2",
+    "hint": "For a base, find the pOH first.",
+    "calc": {
+      "expr": "14+log10(0.001)",
+      "value": 11,
+      "unit": ""
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "chm-0142",
+    "subject": "chemistry",
+    "topic": "C9",
+    "skill": "strong-and-weak",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "Ethanoic acid is called a weak acid because",
+    "options": [
+      {
+        "id": "o1",
+        "text": "its solutions are always dilute",
+        "why": "Dilute means little acid per dm^3^. Weak means poor ionisation. A weak acid can be concentrated."
+      },
+      {
+        "id": "o2",
+        "text": "it does not react with metals",
+        "why": "Ethanoic acid does react with metals such as magnesium, only more slowly than a strong acid."
+      },
+      {
+        "id": "o3",
+        "text": "its pH is 7",
+        "why": "A pH of 7 is neutral. Ethanoic acid solutions have a pH below 7."
+      },
+      {
+        "id": "o4",
+        "text": "it only partly ionises in water",
+        "why": "Only a small fraction of its molecules release H^+^ ions. A strong acid ionises almost completely."
+      }
+    ],
+    "answer": "o4",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "chm-0143",
+    "subject": "chemistry",
+    "topic": "C9",
+    "skill": "salt-hydrolysis",
+    "bank": "practice",
+    "difficulty": 3,
+    "stem": "Which salt dissolves in water to give an alkaline solution?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Sodium trioxocarbonate(IV)",
+        "why": "It is the salt of a strong base and a weak acid. The trioxocarbonate(IV) ion reacts with water to form OH^-^ ions."
+      },
+      {
+        "id": "o2",
+        "text": "Sodium chloride",
+        "why": "It comes from a strong acid and a strong base, so its solution is neutral."
+      },
+      {
+        "id": "o3",
+        "text": "Ammonium chloride",
+        "why": "It comes from a weak base and a strong acid, so its solution is acidic."
+      },
+      {
+        "id": "o4",
+        "text": "Ammonium tetraoxosulphate(VI)",
+        "why": "The ammonium ion makes the solution slightly acidic, not alkaline."
+      }
+    ],
+    "answer": "o1",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "chm-0144",
+    "subject": "chemistry",
+    "topic": "C9",
+    "skill": "types-of-salts",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "Which of these is an acid salt?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Na~2~SO~4~",
+        "why": "All the replaceable hydrogen has gone, so this is a normal salt."
+      },
+      {
+        "id": "o2",
+        "text": "Zn(OH)Cl",
+        "why": "This still holds a hydroxide group from the base, which makes it a basic salt."
+      },
+      {
+        "id": "o3",
+        "text": "NaHSO~4~",
+        "why": "Sodium hydrogentetraoxosulphate(VI) still has a replaceable hydrogen from the acid, so it is an acid salt."
+      },
+      {
+        "id": "o4",
+        "text": "KAl(SO~4~)~2~.12H~2~O",
+        "why": "Alum has two different metal ions with one acid radical, so it is a double salt."
+      }
+    ],
+    "answer": "o3",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "chm-0145",
+    "subject": "chemistry",
+    "topic": "C9",
+    "skill": "titration-ratios",
+    "bank": "practice",
+    "difficulty": 3,
+    "stem": "What volume of 0.2 mol/dm^3^ hydrochloric acid exactly neutralises 25 cm^3^ of 0.1 mol/dm^3^ sodium trioxocarbonate(IV)? Na~2~CO~3~ + 2HCl → 2NaCl + H~2~O + CO~2~",
+    "options": [
+      {
+        "id": "o1",
+        "text": "12.5 cm^3^",
+        "why": "That assumes a 1 : 1 ratio. Each Na~2~CO~3~ needs two HCl.",
+        "cast": "almost"
+      },
+      {
+        "id": "o2",
+        "text": "50 cm^3^",
+        "why": "That doubles twice. Using C~A~V~A~/C~B~V~B~ = 2/1 gives 25 cm^3^."
+      },
+      {
+        "id": "o3",
+        "text": "25 cm^3^",
+        "why": "Moles of Na~2~CO~3~ = 0.0025. The ratio is 1 : 2, so HCl = 0.005 mol. Volume = 0.005/0.2 = 0.025 dm^3^ = 25 cm^3^."
+      },
+      {
+        "id": "o4",
+        "text": "0.025 cm^3^",
+        "why": "That is the volume in dm^3^. Multiply by 1000 to get cm^3^.",
+        "cast": "units"
+      }
+    ],
+    "answer": "o3",
+    "hint": "Look at the 2 in front of HCl.",
+    "calc": {
+      "expr": "2*0.1*25/0.2",
+      "value": 25,
+      "unit": "cm^3"
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
   }
 ]

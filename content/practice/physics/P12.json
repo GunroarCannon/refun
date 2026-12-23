@@ -1,0 +1,172 @@
+[
+  {
+    "id": "phy-0145",
+    "subject": "physics",
+    "topic": "P12",
+    "skill": "celsius-to-kelvin",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "What is 27 °C on the kelvin scale?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "246 K",
+        "why": "That subtracts 273. Kelvin temperatures are larger than Celsius ones."
+      },
+      {
+        "id": "o2",
+        "text": "27 K",
+        "why": "The two scales do not have the same zero."
+      },
+      {
+        "id": "o3",
+        "text": "300 K",
+        "why": "T = θ + 273 = 27 + 273 = 300 K."
+      },
+      {
+        "id": "o4",
+        "text": "80.6 K",
+        "why": "That is 27 °C changed to Fahrenheit, not kelvin."
+      }
+    ],
+    "answer": "o3",
+    "hint": "Add 273.",
+    "calc": {
+      "expr": "27+273",
+      "value": 300,
+      "unit": "K"
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "phy-0146",
+    "subject": "physics",
+    "topic": "P12",
+    "skill": "temperature-change",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "Water warms from 20 °C to 50 °C. What is the rise in temperature in kelvin?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "30 K",
+        "why": "A change of 1 °C equals a change of 1 K. 50 - 20 = 30 K."
+      },
+      {
+        "id": "o2",
+        "text": "303 K",
+        "why": "Never add 273 to a change. The two 273s cancel."
+      },
+      {
+        "id": "o3",
+        "text": "323 K",
+        "why": "That is the final temperature in kelvin, not the rise.",
+        "cast": "skim"
+      },
+      {
+        "id": "o4",
+        "text": "616 K",
+        "why": "That adds the two temperatures in kelvin. Subtract them."
+      }
+    ],
+    "answer": "o1",
+    "hint": "Is this a temperature or a change?",
+    "calc": {
+      "expr": "50-20",
+      "value": 30,
+      "unit": "K"
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "phy-0147",
+    "subject": "physics",
+    "topic": "P12",
+    "skill": "faulty-thermometer",
+    "bank": "practice",
+    "difficulty": 3,
+    "stem": "A faulty thermometer reads 5 °C in melting ice and 95 °C in steam at normal pressure. It reads 41 °C in a liquid. What is the true temperature of the liquid?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "36 °C",
+        "why": "That takes off the 5 but does not rescale. Its 90 divisions stand for 100 degrees.",
+        "cast": "almost"
+      },
+      {
+        "id": "o2",
+        "text": "45.6 °C",
+        "why": "That is 41/90 x 100. The 5 at the ice point must come off first."
+      },
+      {
+        "id": "o3",
+        "text": "41 °C",
+        "why": "That trusts the faulty reading."
+      },
+      {
+        "id": "o4",
+        "text": "40 °C",
+        "why": "True = (41 - 5)/(95 - 5) x 100 = 36/90 x 100 = 40 °C."
+      }
+    ],
+    "answer": "o4",
+    "hint": "Use the fraction of the way from ice point to steam point.",
+    "calc": {
+      "expr": "(41-5)/(95-5)*100",
+      "value": 40,
+      "unit": "°C"
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "phy-0148",
+    "subject": "physics",
+    "topic": "P12",
+    "skill": "thermometric-property",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "A constant-volume gas thermometer works because, as the temperature rises, the gas's",
+    "options": [
+      {
+        "id": "o1",
+        "text": "volume rises",
+        "why": "The volume is held constant. That is in its name.",
+        "cast": "skim"
+      },
+      {
+        "id": "o2",
+        "text": "pressure rises",
+        "why": "The volume is kept fixed, so it is the pressure that changes with temperature."
+      },
+      {
+        "id": "o3",
+        "text": "resistance rises",
+        "why": "That is how a platinum resistance thermometer works."
+      },
+      {
+        "id": "o4",
+        "text": "e.m.f. rises",
+        "why": "That is how a thermocouple works."
+      }
+    ],
+    "answer": "o2",
+    "hint": "Read its name again.",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  }
+]

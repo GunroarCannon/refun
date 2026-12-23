@@ -85,5 +85,173 @@
       "syllabus": "2026-10-07"
     },
     "status": "checked"
+  },
+  {
+    "id": "phy-0109",
+    "subject": "physics",
+    "topic": "P3",
+    "skill": "impulse-momentum",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "A 0.5 kg ball hits a wall at 10 m/s and bounces straight back at 6 m/s. What is the size of the change in its momentum?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "2 kg m/s",
+        "why": "That ignores the change of direction. Bouncing back makes the velocity negative."
+      },
+      {
+        "id": "o2",
+        "text": "8 kg m/s",
+        "why": "Take towards the wall as positive. Change = 0.5 x (-6) - 0.5 x 10 = -8, so its size is 8 kg m/s."
+      },
+      {
+        "id": "o3",
+        "text": "5 kg m/s",
+        "why": "That is only the momentum before it hit the wall."
+      },
+      {
+        "id": "o4",
+        "text": "3 kg m/s",
+        "why": "That is only the momentum after the bounce."
+      }
+    ],
+    "answer": "o2",
+    "hint": "Velocity has a direction. Give the bounce a minus sign.",
+    "calc": {
+      "expr": "0.5*(10-(-6))",
+      "value": 8,
+      "unit": "kg m/s"
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "phy-0110",
+    "subject": "physics",
+    "topic": "P3",
+    "skill": "circular-motion",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "A stone on a string moves in a circle of radius 0.5 m at a steady speed of 4 m/s. What is its centripetal acceleration?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "8 m/s^2^",
+        "why": "That is v/r. The speed must be squared."
+      },
+      {
+        "id": "o2",
+        "text": "16 m/s^2^",
+        "why": "That is v^2^ without dividing by the radius.",
+        "cast": "almost"
+      },
+      {
+        "id": "o3",
+        "text": "0 m/s^2^",
+        "why": "Steady speed is not steady velocity. The direction keeps changing, so it accelerates."
+      },
+      {
+        "id": "o4",
+        "text": "32 m/s^2^",
+        "why": "a = v^2^/r = 16/0.5 = 32 m/s^2^, towards the centre."
+      }
+    ],
+    "answer": "o4",
+    "hint": "a = v^2^/r",
+    "calc": {
+      "expr": "4**2/0.5",
+      "value": 32,
+      "unit": "m/s^2^"
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "phy-0111",
+    "subject": "physics",
+    "topic": "P3",
+    "skill": "graph-reading",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "On a velocity-time graph, what does the area between the line and the time axis give?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "The displacement",
+        "why": "Area = velocity x time, which is displacement (the distance moved, if it does not turn back)."
+      },
+      {
+        "id": "o2",
+        "text": "The acceleration",
+        "why": "Acceleration is the slope (gradient) of the line, not the area."
+      },
+      {
+        "id": "o3",
+        "text": "The final velocity",
+        "why": "That is read off the graph at the last moment, not from the area."
+      },
+      {
+        "id": "o4",
+        "text": "The change in momentum",
+        "why": "That would need the mass too. The graph has no mass on it."
+      }
+    ],
+    "answer": "o1",
+    "hint": "Multiply the units on the two axes.",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "phy-0112",
+    "subject": "physics",
+    "topic": "P3",
+    "skill": "projectile-range",
+    "bank": "practice",
+    "difficulty": 3,
+    "stem": "A ball is kicked from level ground at 20 m/s and 45° to the horizontal. How far from the kicker does it land? (g = 10 m/s^2^)",
+    "options": [
+      {
+        "id": "o1",
+        "text": "28.3 m",
+        "why": "That uses sin 45° in place of sin 2θ = sin 90°."
+      },
+      {
+        "id": "o2",
+        "text": "20 m",
+        "why": "That is only half the range, where it reaches its highest point."
+      },
+      {
+        "id": "o3",
+        "text": "40 m",
+        "why": "R = u^2^ sin 2θ/g = 400 x sin 90°/10 = 40 m."
+      },
+      {
+        "id": "o4",
+        "text": "10 m",
+        "why": "That is the greatest height, u^2^ sin^2^θ/2g, not the range."
+      }
+    ],
+    "answer": "o3",
+    "hint": "Range uses sin 2θ.",
+    "calc": {
+      "expr": "20**2*sin(radians(90))/10",
+      "value": 40,
+      "unit": "m"
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
   }
 ]

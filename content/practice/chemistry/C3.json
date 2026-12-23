@@ -42,5 +42,215 @@
       "syllabus": "2026-10-07"
     },
     "status": "checked"
+  },
+  {
+    "id": "chm-0111",
+    "subject": "chemistry",
+    "topic": "C3",
+    "skill": "boyles-law",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "A gas occupies 300 cm^3^ at 100 kPa. At constant temperature, what volume will it occupy at 150 kPa?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "200 cm^3^",
+        "why": "Boyle's law: P~1~V~1~ = P~2~V~2~. V~2~ = 100 x 300/150 = 200 cm^3^. More pressure, less volume."
+      },
+      {
+        "id": "o2",
+        "text": "450 cm^3^",
+        "why": "That treats volume as rising with pressure. At constant temperature they move in opposite directions."
+      },
+      {
+        "id": "o3",
+        "text": "300 cm^3^",
+        "why": "Constant temperature does not mean constant volume. The pressure changed, so the volume changes too."
+      },
+      {
+        "id": "o4",
+        "text": "30 000 cm^3^",
+        "why": "That is P~1~V~1~, the halfway step. Divide by the new pressure to finish.",
+        "cast": "almost"
+      }
+    ],
+    "answer": "o1",
+    "calc": {
+      "expr": "300*100/150",
+      "value": 200,
+      "unit": "cm^3"
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "chm-0112",
+    "subject": "chemistry",
+    "topic": "C3",
+    "skill": "charles-law",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "A gas has a volume of 200 cm^3^ at 27 °C. At constant pressure, what is its volume at 127 °C?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "940.7 cm^3^",
+        "why": "That uses Celsius temperatures. Gas laws need kelvin: add 273.",
+        "cast": "units"
+      },
+      {
+        "id": "o2",
+        "text": "150 cm^3^",
+        "why": "The temperature ratio is upside down. A hotter gas at the same pressure takes up more room."
+      },
+      {
+        "id": "o3",
+        "text": "266.7 cm^3^",
+        "why": "Change to kelvin: 300 K and 400 K. V~2~ = 200 x 400/300 = 266.7 cm^3^."
+      },
+      {
+        "id": "o4",
+        "text": "300 cm^3^",
+        "why": "That adds 100 cm^3^ for the 100 degree rise. Volume is proportional to kelvin temperature, not to the rise in Celsius."
+      }
+    ],
+    "answer": "o3",
+    "hint": "Change both temperatures to kelvin first.",
+    "calc": {
+      "expr": "200*(127+273)/(27+273)",
+      "value": 266.67,
+      "unit": "cm^3"
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "chm-0113",
+    "subject": "chemistry",
+    "topic": "C3",
+    "skill": "combined-gas-law",
+    "bank": "practice",
+    "difficulty": 3,
+    "stem": "A gas occupies 500 cm^3^ at 273 K and 760 mmHg. What volume will it occupy at 546 K and 380 mmHg?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "1000 cm^3^",
+        "why": "Only one of the two changes was applied. Both the drop in pressure and the rise in temperature make the gas expand.",
+        "cast": "almost"
+      },
+      {
+        "id": "o2",
+        "text": "500 cm^3^",
+        "why": "The two changes do not cancel. Both of them make the volume bigger."
+      },
+      {
+        "id": "o3",
+        "text": "2000 cm^3^",
+        "why": "Halving the pressure doubles the volume, and doubling the kelvin temperature doubles it again: 500 x 2 x 2 = 2000 cm^3^."
+      },
+      {
+        "id": "o4",
+        "text": "125 cm^3^",
+        "why": "Both ratios are upside down. Lower pressure and higher temperature each make a gas expand."
+      }
+    ],
+    "answer": "o3",
+    "calc": {
+      "expr": "500*(760/380)*(546/273)",
+      "value": 2000,
+      "unit": "cm^3"
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "chm-0114",
+    "subject": "chemistry",
+    "topic": "C3",
+    "skill": "vapour-density",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "The vapour density of a gas is 22. What is its relative molecular mass?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "44",
+        "why": "Relative molecular mass = 2 x vapour density = 2 x 22 = 44."
+      },
+      {
+        "id": "o2",
+        "text": "22",
+        "why": "That is the vapour density itself. Multiply by 2 to get the relative molecular mass.",
+        "cast": "almost"
+      },
+      {
+        "id": "o3",
+        "text": "11",
+        "why": "That divides by 2. Molar mass is twice the vapour density, not half."
+      },
+      {
+        "id": "o4",
+        "text": "492.8",
+        "why": "That multiplies by 22.4, the molar volume. Vapour density and molar volume are different ideas."
+      }
+    ],
+    "answer": "o1",
+    "calc": {
+      "expr": "2*22",
+      "value": 44,
+      "unit": ""
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "chm-0115",
+    "subject": "chemistry",
+    "topic": "C3",
+    "skill": "kinetic-theory",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "A gas is heated in a closed steel cylinder. Why does its pressure rise?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "The molecules swell and take up more space",
+        "why": "Molecules do not grow when heated. They only move faster."
+      },
+      {
+        "id": "o2",
+        "text": "More molecules are made inside the cylinder",
+        "why": "The cylinder is closed, so the number of molecules stays the same."
+      },
+      {
+        "id": "o3",
+        "text": "The molecules attract each other more",
+        "why": "Stronger attraction would pull molecules away from the walls and lower the pressure."
+      },
+      {
+        "id": "o4",
+        "text": "The molecules move faster and hit the walls harder and more often",
+        "why": "Higher temperature means more kinetic energy, so collisions with the walls are more frequent and more forceful."
+      }
+    ],
+    "answer": "o4",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
   }
 ]

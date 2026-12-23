@@ -1,0 +1,193 @@
+[
+  {
+    "id": "chm-0121",
+    "subject": "chemistry",
+    "topic": "C5",
+    "skill": "composition-of-air",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "Which gas makes up the largest part of dry air by volume?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Oxygen",
+        "why": "Oxygen is the gas we need, but it is only about 21% of air. Nitrogen is far more plentiful."
+      },
+      {
+        "id": "o2",
+        "text": "Carbon(IV) oxide",
+        "why": "Carbon(IV) oxide is only about 0.04% of air, even though it matters a lot for climate."
+      },
+      {
+        "id": "o3",
+        "text": "Nitrogen",
+        "why": "Nitrogen is about 78% of dry air by volume. Oxygen is about 21%."
+      },
+      {
+        "id": "o4",
+        "text": "Argon",
+        "why": "Argon is the most common noble gas in air, but it is less than 1%."
+      }
+    ],
+    "answer": "o3",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "chm-0122",
+    "subject": "chemistry",
+    "topic": "C5",
+    "skill": "air-is-a-mixture",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "Which observation shows that air is a mixture and not a compound?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Its composition varies slightly from place to place",
+        "why": "A compound has a fixed composition. Air in a city, a forest or a crowded room differs a little, so it is a mixture."
+      },
+      {
+        "id": "o2",
+        "text": "It is colourless",
+        "why": "Many compounds are colourless too, such as water vapour. Colour does not decide it."
+      },
+      {
+        "id": "o3",
+        "text": "It supports burning",
+        "why": "That is a property of its oxygen. It says nothing about whether air is a mixture."
+      },
+      {
+        "id": "o4",
+        "text": "It can be compressed",
+        "why": "All gases can be compressed, compounds and mixtures alike."
+      }
+    ],
+    "answer": "o1",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "chm-0123",
+    "subject": "chemistry",
+    "topic": "C5",
+    "skill": "noble-gases",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "Why is argon used to fill electric filament bulbs?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "It glows red when a current passes",
+        "why": "That describes neon in advertising signs, not argon in filament bulbs."
+      },
+      {
+        "id": "o2",
+        "text": "It is lighter than air",
+        "why": "Low density is why helium fills balloons. It does nothing for a bulb."
+      },
+      {
+        "id": "o3",
+        "text": "It helps the filament burn brightly",
+        "why": "Burning would destroy the filament. The gas is there to stop any burning."
+      },
+      {
+        "id": "o4",
+        "text": "It is unreactive",
+        "why": "A hot tungsten filament would burn away in oxygen. Unreactive argon protects it."
+      }
+    ],
+    "answer": "o4",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "chm-0124",
+    "subject": "chemistry",
+    "topic": "C5",
+    "skill": "oxygen-in-air",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "100 cm^3^ of air is passed back and forth over heated copper until the volume stops changing. About what volume of gas is left?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "21 cm^3^",
+        "why": "That is the volume removed, which is the oxygen. The question asks what is left.",
+        "cast": "skim"
+      },
+      {
+        "id": "o2",
+        "text": "79 cm^3^",
+        "why": "The hot copper takes out the oxygen, about 21% of air, forming black copper(II) oxide. About 100 - 21 = 79 cm^3^ is left."
+      },
+      {
+        "id": "o3",
+        "text": "0 cm^3^",
+        "why": "Copper removes only oxygen. Nitrogen and the noble gases are left behind."
+      },
+      {
+        "id": "o4",
+        "text": "100 cm^3^",
+        "why": "The copper turns black because it has reacted with oxygen, so the volume must fall."
+      }
+    ],
+    "answer": "o2",
+    "calc": {
+      "expr": "100-21",
+      "value": 79,
+      "unit": "cm^3"
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "chm-0125",
+    "subject": "chemistry",
+    "topic": "C5",
+    "skill": "carbon-dioxide-in-air",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "Air is bubbled through sodium hydroxide solution. Which gas in it is removed?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Oxygen",
+        "why": "Oxygen does not react with sodium hydroxide. Heated copper or alkaline pyrogallol removes it."
+      },
+      {
+        "id": "o2",
+        "text": "Carbon(IV) oxide",
+        "why": "Carbon(IV) oxide is acidic and reacts with the alkali to form sodium trioxocarbonate(IV)."
+      },
+      {
+        "id": "o3",
+        "text": "Nitrogen",
+        "why": "Nitrogen is very unreactive and passes straight through."
+      },
+      {
+        "id": "o4",
+        "text": "Argon",
+        "why": "Argon is a noble gas and does not react with alkalis."
+      }
+    ],
+    "answer": "o2",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  }
+]

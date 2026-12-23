@@ -43,5 +43,212 @@
       "syllabus": "2026-10-07"
     },
     "status": "checked"
+  },
+  {
+    "id": "chm-0151",
+    "subject": "chemistry",
+    "topic": "C11",
+    "skill": "charge-q-it",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "A current of 0.5 A flows for 32 minutes and 10 seconds. What quantity of electricity passes?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "965 C",
+        "why": "Time = 32 x 60 + 10 = 1930 s. Q = It = 0.5 x 1930 = 965 C."
+      },
+      {
+        "id": "o2",
+        "text": "16.1 C",
+        "why": "That uses the time in minutes. Q = It needs seconds.",
+        "cast": "units"
+      },
+      {
+        "id": "o3",
+        "text": "1930 C",
+        "why": "That is the time in seconds. Multiply it by the current.",
+        "cast": "almost"
+      },
+      {
+        "id": "o4",
+        "text": "3860 C",
+        "why": "That divides the time by the current. Q = It, so multiply."
+      }
+    ],
+    "answer": "o1",
+    "calc": {
+      "expr": "0.5*(32*60+10)",
+      "value": 965,
+      "unit": "C"
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "chm-0152",
+    "subject": "chemistry",
+    "topic": "C11",
+    "skill": "faraday-mass",
+    "bank": "practice",
+    "difficulty": 3,
+    "stem": "What mass of aluminium is deposited by 9650 C of electricity? (Al = 27, F = 96500 C/mol)",
+    "options": [
+      {
+        "id": "o1",
+        "text": "2.7 g",
+        "why": "That forgets to divide by 3, the charge on Al^3+^.",
+        "cast": "almost"
+      },
+      {
+        "id": "o2",
+        "text": "8.1 g",
+        "why": "That multiplies by 3 instead of dividing. Each aluminium atom needs three electrons, so fewer atoms form."
+      },
+      {
+        "id": "o3",
+        "text": "0.9 g",
+        "why": "Moles of electrons = 9650/96500 = 0.1. Al^3+^ needs 3 electrons per atom, so 0.1/3 mol of Al = 0.9 g."
+      },
+      {
+        "id": "o4",
+        "text": "0.1 g",
+        "why": "That is the moles of electrons, not the mass of aluminium.",
+        "cast": "almost"
+      }
+    ],
+    "answer": "o3",
+    "hint": "How many electrons does each Al^3+^ ion need?",
+    "calc": {
+      "expr": "9650*27/(3*96500)",
+      "value": 0.9,
+      "unit": "g"
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "chm-0153",
+    "subject": "chemistry",
+    "topic": "C11",
+    "skill": "electrolysis-products",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "Concentrated sodium chloride solution is electrolysed with carbon electrodes. Which gas forms at the anode?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Oxygen",
+        "why": "Oxygen forms at the anode from very dilute sodium chloride. Concentration changes the product."
+      },
+      {
+        "id": "o2",
+        "text": "Hydrogen",
+        "why": "Hydrogen forms at the cathode, the negative electrode.",
+        "cast": "skim"
+      },
+      {
+        "id": "o3",
+        "text": "Chlorine",
+        "why": "In concentrated solution there are so many Cl^-^ ions that they are discharged in preference to OH^-^."
+      },
+      {
+        "id": "o4",
+        "text": "Sodium",
+        "why": "Sodium is a metal, not a gas, and it is not discharged from a solution in water."
+      }
+    ],
+    "answer": "o3",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "chm-0154",
+    "subject": "chemistry",
+    "topic": "C11",
+    "skill": "electrolysis-of-acid",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "Dilute tetraoxosulphate(VI) acid is electrolysed with platinum electrodes. If 40 cm^3^ of hydrogen collects at the cathode, what volume of oxygen collects at the anode?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "20 cm^3^",
+        "why": "Water is split: 2H~2~O → 2H~2~ + O~2~. Hydrogen and oxygen come off in the ratio 2 : 1."
+      },
+      {
+        "id": "o2",
+        "text": "40 cm^3^",
+        "why": "That assumes equal volumes. Water has two hydrogen atoms for each oxygen atom."
+      },
+      {
+        "id": "o3",
+        "text": "80 cm^3^",
+        "why": "The ratio is upside down. There is more hydrogen than oxygen."
+      },
+      {
+        "id": "o4",
+        "text": "0 cm^3^",
+        "why": "The SO~4~^2-^ ions are not discharged. OH^-^ from water is, giving oxygen."
+      }
+    ],
+    "answer": "o1",
+    "calc": {
+      "expr": "40/2",
+      "value": 20,
+      "unit": "cm^3"
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "chm-0155",
+    "subject": "chemistry",
+    "topic": "C11",
+    "skill": "active-electrodes",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "Copper(II) tetraoxosulphate(VI) solution is electrolysed using copper electrodes. What happens at the anode?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Oxygen gas bubbles off",
+        "why": "Oxygen forms at the anode only with inert electrodes such as platinum or carbon."
+      },
+      {
+        "id": "o2",
+        "text": "Copper is deposited on it",
+        "why": "Copper is deposited on the cathode, the negative electrode.",
+        "cast": "skim"
+      },
+      {
+        "id": "o3",
+        "text": "Hydrogen gas bubbles off",
+        "why": "Hydrogen would form at the cathode, if anywhere. Here copper is deposited there instead."
+      },
+      {
+        "id": "o4",
+        "text": "The anode dissolves and gets thinner",
+        "why": "Copper atoms of the anode lose electrons and go into solution as Cu^2+^. This is how copper is purified."
+      }
+    ],
+    "answer": "o4",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
   }
 ]

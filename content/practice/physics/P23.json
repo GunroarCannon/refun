@@ -1,0 +1,160 @@
+[
+  {
+    "id": "phy-0189",
+    "subject": "physics",
+    "topic": "P23",
+    "skill": "eclipses",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "During an eclipse of the Sun, which body is in the middle?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "The Earth",
+        "why": "That is an eclipse of the Moon, when the Earth's shadow falls on the Moon."
+      },
+      {
+        "id": "o2",
+        "text": "The Moon",
+        "why": "The Moon passes between the Sun and the Earth and casts its shadow on the Earth."
+      },
+      {
+        "id": "o3",
+        "text": "The Sun",
+        "why": "The Sun is the source of light. It cannot be the body in the middle."
+      },
+      {
+        "id": "o4",
+        "text": "A planet such as Venus",
+        "why": "Planets are far too small in our sky to block the Sun."
+      }
+    ],
+    "answer": "o2",
+    "hint": "What blocks the sunlight from reaching us?",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "phy-0190",
+    "subject": "physics",
+    "topic": "P23",
+    "skill": "umbra-penumbra",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "A large lamp casts the shadow of a ball on a wall. What is the penumbra?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "A region that receives no light at all from the lamp",
+        "why": "That is the umbra, the full shadow."
+      },
+      {
+        "id": "o2",
+        "text": "A region lit by every part of the lamp",
+        "why": "That is the fully lit part of the wall, outside the shadow."
+      },
+      {
+        "id": "o3",
+        "text": "A bright ring made by light reflecting off the ball's edge",
+        "why": "The penumbra is a shadow, not reflected light."
+      },
+      {
+        "id": "o4",
+        "text": "A region that receives light from only part of the lamp",
+        "why": "The penumbra is the partial shadow, lit by some of the lamp but not all."
+      }
+    ],
+    "answer": "o4",
+    "hint": "Pen- means almost.",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "phy-0191",
+    "subject": "physics",
+    "topic": "P23",
+    "skill": "pinhole-camera",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "In a pinhole camera, a tree 2 m tall stands 10 m from the pinhole. The screen is 20 cm behind the pinhole. How tall is the image?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "4 cm",
+        "why": "Height of image/height of object = image distance/object distance = 0.2/10. Image = 2 x 0.02 = 0.04 m = 4 cm."
+      },
+      {
+        "id": "o2",
+        "text": "4 m",
+        "why": "The 20 cm was mixed with metres. In metres it is 0.04 m, which is 4 cm.",
+        "cast": "units"
+      },
+      {
+        "id": "o3",
+        "text": "100 m",
+        "why": "The ratio is upside down. The image is much smaller than the tree."
+      },
+      {
+        "id": "o4",
+        "text": "2 m",
+        "why": "The image is not the same size as the tree. It shrinks by the ratio of the distances."
+      }
+    ],
+    "answer": "o1",
+    "hint": "Use similar triangles.",
+    "calc": {
+      "expr": "2*0.2/10*100",
+      "value": 4,
+      "unit": "cm"
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "phy-0192",
+    "subject": "physics",
+    "topic": "P23",
+    "skill": "pinhole-size",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "What happens to the image in a pinhole camera when the pinhole is made much larger?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "It becomes brighter and sharper",
+        "why": "Brighter, yes, but the overlapping patches make it less sharp."
+      },
+      {
+        "id": "o2",
+        "text": "It becomes dimmer and sharper",
+        "why": "A bigger hole lets in more light, not less."
+      },
+      {
+        "id": "o3",
+        "text": "It becomes brighter but blurred",
+        "why": "More light gets in, but each point of the object now makes a patch, so the image blurs."
+      },
+      {
+        "id": "o4",
+        "text": "It turns the right way up",
+        "why": "The image stays upside down. Rays still cross at the hole."
+      }
+    ],
+    "answer": "o3",
+    "hint": "Each point of the object makes a patch the size of the hole.",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  }
+]

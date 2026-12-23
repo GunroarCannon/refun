@@ -1,0 +1,192 @@
+[
+  {
+    "id": "bio-0125",
+    "subject": "biology",
+    "topic": "B7",
+    "skill": "aerobic-anaerobic",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "Yeast is used to brew burukutu because, without oxygen, it breaks down sugar into",
+    "options": [
+      {
+        "id": "o1",
+        "text": "lactic acid and carbon(IV) oxide",
+        "why": "Lactic acid comes from anaerobic respiration in muscle, and that makes no carbon(IV) oxide.",
+        "cast": "almost"
+      },
+      {
+        "id": "o2",
+        "text": "ethanol and carbon(IV) oxide",
+        "why": "Anaerobic respiration in yeast is fermentation. It makes ethanol and carbon(IV) oxide, with a little energy."
+      },
+      {
+        "id": "o3",
+        "text": "water and carbon(IV) oxide",
+        "why": "Those are the products of aerobic respiration, which needs oxygen."
+      },
+      {
+        "id": "o4",
+        "text": "glucose and oxygen",
+        "why": "Glucose is the food being broken down, and oxygen is absent."
+      }
+    ],
+    "answer": "o2",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "bio-0126",
+    "subject": "biology",
+    "topic": "B7",
+    "skill": "breathing-vs-respiration",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "When do green plants respire?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Only at night, when photosynthesis stops",
+        "why": "Respiration does not stop in the day. Photosynthesis only masks it.",
+        "cast": "almost"
+      },
+      {
+        "id": "o2",
+        "text": "Only in the day, when light gives them energy",
+        "why": "Light drives photosynthesis. Respiration releases energy from food and needs no light."
+      },
+      {
+        "id": "o3",
+        "text": "Only in cells that have no chlorophyll",
+        "why": "Green cells respire too, as every living cell does."
+      },
+      {
+        "id": "o4",
+        "text": "All the time, day and night",
+        "why": "Every living cell respires all the time. In daylight photosynthesis hides it, because it uses more carbon(IV) oxide than respiration makes."
+      }
+    ],
+    "answer": "o4",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "bio-0127",
+    "subject": "biology",
+    "topic": "B7",
+    "skill": "breathing-vs-respiration",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "Tissue respiration differs from breathing because tissue respiration",
+    "options": [
+      {
+        "id": "o1",
+        "text": "moves air into and out of the lungs",
+        "why": "That describes breathing, which is a physical movement, not a chemical process.",
+        "cast": "almost"
+      },
+      {
+        "id": "o2",
+        "text": "happens only in the lungs and the air sacs",
+        "why": "The lungs exchange gases. Respiration happens in every living cell of the body."
+      },
+      {
+        "id": "o3",
+        "text": "releases energy from food inside cells",
+        "why": "Respiration is a chemical process in every living cell. Breathing only moves air in and out."
+      },
+      {
+        "id": "o4",
+        "text": "uses the diaphragm and intercostal muscles to work",
+        "why": "Those muscles power breathing, not the chemical reactions in cells."
+      }
+    ],
+    "answer": "o3",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "bio-0128",
+    "subject": "biology",
+    "topic": "B7",
+    "skill": "gas-exchange-surfaces",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "Gases pass in and out of the bark of a woody stem through the",
+    "options": [
+      {
+        "id": "o1",
+        "text": "lenticels",
+        "why": "Lenticels are loose patches of cells in bark that let air reach the living cells inside."
+      },
+      {
+        "id": "o2",
+        "text": "stomata",
+        "why": "Stomata are on leaves and young green stems. Bark has none.",
+        "cast": "almost"
+      },
+      {
+        "id": "o3",
+        "text": "root hairs",
+        "why": "Root hairs are on young roots and mainly take in water."
+      },
+      {
+        "id": "o4",
+        "text": "tracheae",
+        "why": "Tracheae are the air tubes of insects, not plants."
+      }
+    ],
+    "answer": "o1",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "bio-0129",
+    "subject": "biology",
+    "topic": "B7",
+    "skill": "breathing-mechanism",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "When a person breathes in, the diaphragm",
+    "options": [
+      {
+        "id": "o1",
+        "text": "relaxes and becomes dome-shaped",
+        "why": "That happens when breathing out."
+      },
+      {
+        "id": "o2",
+        "text": "contracts and flattens",
+        "why": "A flatter diaphragm makes the chest bigger, so pressure falls and air rushes in."
+      },
+      {
+        "id": "o3",
+        "text": "contracts and becomes more dome-shaped",
+        "why": "A contracting diaphragm pulls down and flattens. It domes up when it relaxes.",
+        "cast": "almost"
+      },
+      {
+        "id": "o4",
+        "text": "stays still while only the ribs move",
+        "why": "The diaphragm and rib muscles work together when breathing in."
+      }
+    ],
+    "answer": "o2",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  }
+]

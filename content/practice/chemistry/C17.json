@@ -36,5 +36,339 @@
       "syllabus": "2026-10-07"
     },
     "status": "checked"
+  },
+  {
+    "id": "chm-0181",
+    "subject": "chemistry",
+    "topic": "C17",
+    "skill": "homologous-series",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "Which molecular formula belongs to an alkane?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "C~5~H~10~",
+        "why": "That fits C~n~H~2n~, the alkenes."
+      },
+      {
+        "id": "o2",
+        "text": "C~5~H~12~",
+        "why": "Alkanes follow C~n~H~2n+2~. For n = 5 that is C~5~H~12~."
+      },
+      {
+        "id": "o3",
+        "text": "C~5~H~8~",
+        "why": "That fits C~n~H~2n-2~, the alkynes."
+      },
+      {
+        "id": "o4",
+        "text": "C~6~H~6~",
+        "why": "That is benzene, an aromatic compound."
+      }
+    ],
+    "answer": "o2",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "chm-0182",
+    "subject": "chemistry",
+    "topic": "C17",
+    "skill": "iupac-naming",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "What is the IUPAC name of CH~3~CH(CH~3~)CH~2~CH~3~?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "3-methylbutane",
+        "why": "The chain was numbered from the wrong end. Pick the end that gives the branch the lowest number."
+      },
+      {
+        "id": "o2",
+        "text": "Pentane",
+        "why": "It does have five carbons, but pentane is the straight chain. This molecule has a branch."
+      },
+      {
+        "id": "o3",
+        "text": "1,1-dimethylpropane",
+        "why": "That chain is not the longest one. A methyl on carbon 1 is really part of a longer chain."
+      },
+      {
+        "id": "o4",
+        "text": "2-methylbutane",
+        "why": "The longest chain has four carbons. Number from the end nearer the branch, so the methyl group is on carbon 2."
+      }
+    ],
+    "answer": "o4",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "chm-0183",
+    "subject": "chemistry",
+    "topic": "C17",
+    "skill": "alkene-tests",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "Which test tells ethene apart from ethane?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Ethene decolourises bromine water quickly",
+        "why": "The C=C double bond in ethene adds bromine, so the orange colour disappears. Ethane has no double bond."
+      },
+      {
+        "id": "o2",
+        "text": "Ethane decolourises bromine water quickly",
+        "why": "This is the wrong way round. Ethane is saturated and leaves bromine water orange.",
+        "cast": "skim"
+      },
+      {
+        "id": "o3",
+        "text": "Ethene turns lime water milky",
+        "why": "Lime water tests for carbon(IV) oxide, not for double bonds."
+      },
+      {
+        "id": "o4",
+        "text": "Only ethene burns in air",
+        "why": "Both burn in air to give carbon(IV) oxide and water."
+      }
+    ],
+    "answer": "o1",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "chm-0184",
+    "subject": "chemistry",
+    "topic": "C17",
+    "skill": "alkyne-preparation",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "How is ethyne prepared in the laboratory?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "By heating ethanol with excess concentrated tetraoxosulphate(VI) acid",
+        "why": "That removes water from ethanol to make ethene, not ethyne."
+      },
+      {
+        "id": "o2",
+        "text": "By heating sodium ethanoate with soda lime",
+        "why": "That method makes methane."
+      },
+      {
+        "id": "o3",
+        "text": "By adding water to calcium carbide",
+        "why": "CaC~2~ + 2H~2~O → C~2~H~2~ + Ca(OH)~2~. The gas is collected over water."
+      },
+      {
+        "id": "o4",
+        "text": "By adding dilute acid to marble chips",
+        "why": "That makes carbon(IV) oxide."
+      }
+    ],
+    "answer": "o3",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "chm-0185",
+    "subject": "chemistry",
+    "topic": "C17",
+    "skill": "benzene",
+    "bank": "practice",
+    "difficulty": 3,
+    "stem": "Benzene usually takes part in substitution rather than addition reactions. Why?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "It has only single bonds, like an alkane",
+        "why": "Benzene is unsaturated. Its electrons are shared around the ring, not held in single bonds only."
+      },
+      {
+        "id": "o2",
+        "text": "It has three separate double bonds that react fast",
+        "why": "Separate double bonds would make it add bromine quickly, like an alkene. It does not."
+      },
+      {
+        "id": "o3",
+        "text": "Its ring of delocalised electrons is very stable",
+        "why": "Addition would break up the delocalised ring. Substitution keeps the ring whole, so benzene prefers it."
+      },
+      {
+        "id": "o4",
+        "text": "It is a gas at room temperature",
+        "why": "Benzene is a liquid, and its state has nothing to do with the type of reaction."
+      }
+    ],
+    "answer": "o3",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "chm-0186",
+    "subject": "chemistry",
+    "topic": "C17",
+    "skill": "alkanal-tests",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "Which compound gives a silver mirror when warmed with Tollens' reagent?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Ethanal",
+        "why": "Alkanals are reducing agents. Ethanal reduces the silver ions in Tollens' reagent to silver metal."
+      },
+      {
+        "id": "o2",
+        "text": "Propanone",
+        "why": "Propanone is an alkanone. Alkanones do not reduce Tollens' or Fehling's reagents."
+      },
+      {
+        "id": "o3",
+        "text": "Ethanol",
+        "why": "Ethanol does not reduce Tollens' reagent. It must first be oxidised to ethanal."
+      },
+      {
+        "id": "o4",
+        "text": "Ethanoic acid",
+        "why": "Ethanoic acid is already oxidised as far as it goes and does not give a mirror."
+      }
+    ],
+    "answer": "o1",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "chm-0187",
+    "subject": "chemistry",
+    "topic": "C17",
+    "skill": "naming-alkanoates",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "Methanol reacts with propanoic acid in the presence of concentrated tetraoxosulphate(VI) acid. What is the alkanoate formed?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Propyl methanoate",
+        "why": "The two parts are swapped. The alkyl part comes from the alkanol, which here is methanol."
+      },
+      {
+        "id": "o2",
+        "text": "Methyl methanoate",
+        "why": "The acid has three carbons, so the second part is propanoate."
+      },
+      {
+        "id": "o3",
+        "text": "Propyl propanoate",
+        "why": "The alkanol has only one carbon, so the first part is methyl."
+      },
+      {
+        "id": "o4",
+        "text": "Methyl propanoate",
+        "why": "The alkanol gives the first part of the name, methyl, and the acid gives the second, propanoate."
+      }
+    ],
+    "answer": "o4",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "chm-0188",
+    "subject": "chemistry",
+    "topic": "C17",
+    "skill": "polymerisation-types",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "Nylon is made by condensation polymerisation. What marks this type of polymerisation?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "The monomers must contain a C=C double bond",
+        "why": "That describes addition polymerisation, as in polythene."
+      },
+      {
+        "id": "o2",
+        "text": "A small molecule, such as water, is given off as each link forms",
+        "why": "In condensation polymerisation two different groups join and release a small molecule each time."
+      },
+      {
+        "id": "o3",
+        "text": "The polymer has the same empirical formula as the monomer",
+        "why": "That is true of addition polymers, because nothing is lost."
+      },
+      {
+        "id": "o4",
+        "text": "Only one kind of monomer can be used",
+        "why": "Many condensation polymers, such as the common nylon, are made from two different monomers."
+      }
+    ],
+    "answer": "o2",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "chm-0189",
+    "subject": "chemistry",
+    "topic": "C17",
+    "skill": "protein-tests",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "A food sample turns purple when sodium hydroxide solution and a few drops of dilute copper(II) tetraoxosulphate(VI) are added. What does the sample contain?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "A reducing sugar",
+        "why": "Reducing sugars give a brick-red precipitate when heated with Fehling's solution, which also contains copper."
+      },
+      {
+        "id": "o2",
+        "text": "Protein",
+        "why": "This is the Biuret test. Peptide bonds give a purple colour with copper(II) ions in alkali."
+      },
+      {
+        "id": "o3",
+        "text": "Starch",
+        "why": "Starch turns blue-black with iodine solution."
+      },
+      {
+        "id": "o4",
+        "text": "Fat",
+        "why": "Fat leaves a translucent spot on paper."
+      }
+    ],
+    "answer": "o2",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
   }
 ]

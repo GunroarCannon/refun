@@ -42,5 +42,223 @@
       "syllabus": "2026-10-07"
     },
     "status": "checked"
+  },
+  {
+    "id": "chm-0106",
+    "subject": "chemistry",
+    "topic": "C2",
+    "skill": "empirical-formula",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "A compound contains 40.0% carbon, 6.67% hydrogen and 53.3% oxygen by mass. What is its empirical formula? (C = 12, H = 1, O = 16)",
+    "options": [
+      {
+        "id": "o1",
+        "text": "CH~2~O",
+        "why": "Moles: C 40/12 = 3.33, H 6.67/1 = 6.67, O 53.3/16 = 3.33. Divide by 3.33 to get 1 : 2 : 1."
+      },
+      {
+        "id": "o2",
+        "text": "C~2~H~4~O~2~",
+        "why": "That has the right ratio but is not the simplest one. An empirical formula is always reduced to the smallest whole numbers.",
+        "cast": "almost"
+      },
+      {
+        "id": "o3",
+        "text": "C~6~HO~8~",
+        "why": "That uses the percentages as if they were moles. Divide each by its relative atomic mass first."
+      },
+      {
+        "id": "o4",
+        "text": "CHO",
+        "why": "Hydrogen has twice as many moles as carbon here. Check the division for hydrogen again."
+      }
+    ],
+    "answer": "o1",
+    "hint": "Divide each percentage by its relative atomic mass.",
+    "calc": {
+      "expr": "(6.67/1)/(40/12)",
+      "value": 2.001,
+      "unit": "ratio of H to C"
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "chm-0107",
+    "subject": "chemistry",
+    "topic": "C2",
+    "skill": "combining-volumes",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "Methane burns in oxygen: CH~4~(g) + 2O~2~(g) → CO~2~(g) + 2H~2~O(l). What volume of oxygen is needed to burn 20 cm^3^ of methane completely? (Volumes measured under the same conditions.)",
+    "options": [
+      {
+        "id": "o1",
+        "text": "20 cm^3^",
+        "why": "That treats the reaction as 1 : 1. The 2 in front of O~2~ doubles the volume needed.",
+        "cast": "almost"
+      },
+      {
+        "id": "o2",
+        "text": "10 cm^3^",
+        "why": "The ratio is upside down. Each volume of methane needs two volumes of oxygen, not half."
+      },
+      {
+        "id": "o3",
+        "text": "60 cm^3^",
+        "why": "That adds the methane to the oxygen. Only the oxygen volume is asked for."
+      },
+      {
+        "id": "o4",
+        "text": "40 cm^3^",
+        "why": "By Gay-Lussac's law, gas volumes react in the ratio of the coefficients: 1 : 2. So 20 cm^3^ of methane needs 40 cm^3^ of oxygen."
+      }
+    ],
+    "answer": "o4",
+    "calc": {
+      "expr": "20*2",
+      "value": 40,
+      "unit": "cm^3"
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "chm-0108",
+    "subject": "chemistry",
+    "topic": "C2",
+    "skill": "moles-from-volume",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "What mass of oxygen gas, O~2~, occupies 5.6 dm^3^ at s.t.p.? (O = 16, molar volume = 22.4 dm^3^ at s.t.p.)",
+    "options": [
+      {
+        "id": "o1",
+        "text": "4 g",
+        "why": "That uses 16, the mass of one oxygen atom. Oxygen gas is O~2~, so its molar mass is 32 g/mol."
+      },
+      {
+        "id": "o2",
+        "text": "8 g",
+        "why": "Moles = 5.6/22.4 = 0.25 mol. Mass = 0.25 x 32 = 8 g."
+      },
+      {
+        "id": "o3",
+        "text": "0.25 g",
+        "why": "That is the number of moles. Multiply by the molar mass to get grams.",
+        "cast": "almost"
+      },
+      {
+        "id": "o4",
+        "text": "128 g",
+        "why": "The division is upside down. Moles = volume/molar volume, not molar volume/volume."
+      }
+    ],
+    "answer": "o2",
+    "hint": "First turn the volume into moles.",
+    "calc": {
+      "expr": "5.6/22.4*32",
+      "value": 8,
+      "unit": "g"
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "chm-0109",
+    "subject": "chemistry",
+    "topic": "C2",
+    "skill": "avogadro-number",
+    "bank": "practice",
+    "difficulty": 3,
+    "stem": "How many atoms are in 9 g of water? (H = 1, O = 16, Avogadro's number = 6.02 x 10^23^)",
+    "options": [
+      {
+        "id": "o1",
+        "text": "3.01 x 10^23^",
+        "why": "That is the number of molecules. Each water molecule holds three atoms.",
+        "cast": "almost"
+      },
+      {
+        "id": "o2",
+        "text": "9.03 x 10^23^",
+        "why": "Moles of water = 9/18 = 0.5. Each molecule has 3 atoms, so atoms = 0.5 x 3 x 6.02 x 10^23^."
+      },
+      {
+        "id": "o3",
+        "text": "5.42 x 10^24^",
+        "why": "That multiplies the mass by Avogadro's number. Turn grams into moles first."
+      },
+      {
+        "id": "o4",
+        "text": "6.02 x 10^23^",
+        "why": "That assumes 9 g is one mole. One mole of water is 18 g."
+      }
+    ],
+    "answer": "o2",
+    "calc": {
+      "expr": "9/18*3*6.02*10**23",
+      "value": 9.03e+23,
+      "unit": "atoms"
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "chm-0110",
+    "subject": "chemistry",
+    "topic": "C2",
+    "skill": "balancing",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "When the equation Al + O~2~ → Al~2~O~3~ is balanced with the smallest whole numbers, what number goes in front of O~2~?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "1.5",
+        "why": "Al + 1.5O~2~ balances the oxygen with one Al~2~O~3~, but the question asks for whole numbers. Double everything.",
+        "cast": "almost"
+      },
+      {
+        "id": "o2",
+        "text": "4",
+        "why": "Four is the number in front of Al, not O~2~.",
+        "cast": "skim"
+      },
+      {
+        "id": "o3",
+        "text": "6",
+        "why": "There are six oxygen atoms, but each O~2~ molecule carries two of them."
+      },
+      {
+        "id": "o4",
+        "text": "3",
+        "why": "The balanced equation is 4Al + 3O~2~ → 2Al~2~O~3~. Six oxygen atoms on each side."
+      }
+    ],
+    "answer": "o4",
+    "calc": {
+      "expr": "6/2",
+      "value": 3,
+      "unit": "molecules of O2"
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
   }
 ]

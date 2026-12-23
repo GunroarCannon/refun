@@ -37,5 +37,397 @@
       "syllabus": "2026-12-02"
     },
     "status": "checked"
+  },
+  {
+    "id": "eng-0111",
+    "subject": "english",
+    "topic": "E5",
+    "skill": "antonyms",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "Choose the option opposite in meaning to the word in bold. The meaning of the poem remained **obscure** to the class.",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Clear",
+        "why": "Obscure means unclear or hard to understand, so its opposite is clear."
+      },
+      {
+        "id": "o2",
+        "text": "Vague",
+        "why": "Vague means unclear. That is a synonym, not the opposite.",
+        "cast": "skim"
+      },
+      {
+        "id": "o3",
+        "text": "Ancient",
+        "why": "Ancient is about age, not about how easy the poem is to understand."
+      },
+      {
+        "id": "o4",
+        "text": "Boring",
+        "why": "A poem can be clear and still boring. This is not the opposite."
+      }
+    ],
+    "answer": "o1",
+    "hint": "Obscure here means hard to understand.",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-12-02"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "eng-0112",
+    "subject": "english",
+    "topic": "E5",
+    "skill": "antonyms",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "Choose the option opposite in meaning to the word in bold. The villagers gave the strangers a **hostile** reception.",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Unfriendly",
+        "why": "That means the same as hostile.",
+        "cast": "skim"
+      },
+      {
+        "id": "o2",
+        "text": "Friendly",
+        "why": "Hostile means unfriendly and aggressive, so the opposite is friendly."
+      },
+      {
+        "id": "o3",
+        "text": "Noisy",
+        "why": "A reception can be noisy and friendly. Noise is not the opposite."
+      },
+      {
+        "id": "o4",
+        "text": "Brief",
+        "why": "Brief is about length of time, not about attitude."
+      }
+    ],
+    "answer": "o2",
+    "hint": "Hostile means unfriendly.",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-12-02"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "eng-0113",
+    "subject": "english",
+    "topic": "E5",
+    "skill": "antonyms",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "Choose the option opposite in meaning to the word in bold. Clean water became **scarce** in the village during the harmattan.",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Rare",
+        "why": "Rare means hard to find, which is close to scarce.",
+        "cast": "skim"
+      },
+      {
+        "id": "o2",
+        "text": "Expensive",
+        "why": "Scarce things often become expensive, but that is a result, not an opposite.",
+        "cast": "almost"
+      },
+      {
+        "id": "o3",
+        "text": "Abundant",
+        "why": "Scarce means in short supply. Abundant means plentiful, the opposite."
+      },
+      {
+        "id": "o4",
+        "text": "Dirty",
+        "why": "Dirty describes the quality of the water, not how much there is."
+      }
+    ],
+    "answer": "o3",
+    "hint": "Scarce means there is too little of it.",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-12-02"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "eng-0114",
+    "subject": "english",
+    "topic": "E5",
+    "skill": "antonyms",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "Choose the option opposite in meaning to the word in bold. Despite her great wealth, Mrs Okafor is a **humble** woman.",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Arrogant",
+        "why": "Humble here means modest about oneself. Arrogant means proud and boastful, the opposite."
+      },
+      {
+        "id": "o2",
+        "text": "Modest",
+        "why": "Modest means the same as humble here.",
+        "cast": "skim"
+      },
+      {
+        "id": "o3",
+        "text": "Rich",
+        "why": "Humble can mean poor, as in a humble background, but the sentence is about her manner.",
+        "cast": "almost"
+      },
+      {
+        "id": "o4",
+        "text": "Generous",
+        "why": "Generous is about giving, not about pride."
+      }
+    ],
+    "answer": "o1",
+    "hint": "\"Despite her great wealth\" tells you which meaning of humble is used.",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-12-02"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "eng-0115",
+    "subject": "english",
+    "topic": "E5",
+    "skill": "antonyms",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "Choose the option opposite in meaning to the word in bold. During the strike, Chinedu took a **temporary** job at a filling station.",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Short-term",
+        "why": "Short-term means the same as temporary.",
+        "cast": "skim"
+      },
+      {
+        "id": "o2",
+        "text": "Part-time",
+        "why": "Part-time is about hours a day, not about how long the job lasts."
+      },
+      {
+        "id": "o3",
+        "text": "Well-paid",
+        "why": "Pay has nothing to do with how long the job lasts."
+      },
+      {
+        "id": "o4",
+        "text": "Permanent",
+        "why": "Temporary means lasting for a limited time. Permanent means lasting for good."
+      }
+    ],
+    "answer": "o4",
+    "hint": "Temporary means lasting only a short time.",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-12-02"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "eng-0116",
+    "subject": "english",
+    "topic": "E5",
+    "skill": "antonyms",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "Choose the option opposite in meaning to the word in bold. The boy was **reluctant** to apologise to his sister.",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Unwilling",
+        "why": "Unwilling means the same as reluctant.",
+        "cast": "skim"
+      },
+      {
+        "id": "o2",
+        "text": "Eager",
+        "why": "Reluctant means unwilling. Eager means keen and willing, the opposite."
+      },
+      {
+        "id": "o3",
+        "text": "Ashamed",
+        "why": "He may have felt ashamed, but that is not the opposite of reluctant."
+      },
+      {
+        "id": "o4",
+        "text": "Afraid",
+        "why": "Fear may cause reluctance, but afraid is not the opposite."
+      }
+    ],
+    "answer": "o2",
+    "hint": "Reluctant means unwilling.",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-12-02"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "eng-0117",
+    "subject": "english",
+    "topic": "E5",
+    "skill": "antonyms",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "Choose the option opposite in meaning to the word in bold. The prefect gave a **candid** account of how the fight started.",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Frank",
+        "why": "Frank means the same as candid.",
+        "cast": "skim"
+      },
+      {
+        "id": "o2",
+        "text": "Evasive",
+        "why": "Candid means honest and direct. Evasive means avoiding the truth or a direct answer."
+      },
+      {
+        "id": "o3",
+        "text": "Detailed",
+        "why": "An account can be candid and detailed at once. These are not opposites."
+      },
+      {
+        "id": "o4",
+        "text": "Brief",
+        "why": "Length has nothing to do with honesty."
+      }
+    ],
+    "answer": "o2",
+    "hint": "Candid means open and frank.",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-12-02"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "eng-0118",
+    "subject": "english",
+    "topic": "E5",
+    "skill": "antonyms",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "Choose the option opposite in meaning to the word in bold. The new teacher was **lenient** with latecomers.",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Tolerant",
+        "why": "Tolerant means close to the same as lenient.",
+        "cast": "skim"
+      },
+      {
+        "id": "o2",
+        "text": "Punctual",
+        "why": "Punctual describes students who are on time, not how the teacher treats them."
+      },
+      {
+        "id": "o3",
+        "text": "Polite",
+        "why": "A teacher can be lenient and polite, or strict and polite."
+      },
+      {
+        "id": "o4",
+        "text": "Strict",
+        "why": "Lenient means gentle and forgiving about rules. Strict means firm about rules."
+      }
+    ],
+    "answer": "o4",
+    "hint": "Lenient means not strict.",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-12-02"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "eng-0119",
+    "subject": "english",
+    "topic": "E5",
+    "skill": "antonyms",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "Choose the option opposite in meaning to the word in bold. The **benevolent** chief paid the school fees of ten orphans.",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Malevolent",
+        "why": "Benevolent means wishing good to others. Malevolent, with mal- for bad, means wishing harm."
+      },
+      {
+        "id": "o2",
+        "text": "Generous",
+        "why": "Generous is close in meaning to benevolent here.",
+        "cast": "skim"
+      },
+      {
+        "id": "o3",
+        "text": "Wealthy",
+        "why": "He paid the fees, so he may be wealthy, but that is not the opposite."
+      },
+      {
+        "id": "o4",
+        "text": "Powerful",
+        "why": "Power is not the opposite of kindness."
+      }
+    ],
+    "answer": "o1",
+    "hint": "bene- means good.",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-12-02"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "eng-0120",
+    "subject": "english",
+    "topic": "E5",
+    "skill": "antonyms",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "Choose the option opposite in meaning to the word in bold. The athletes looked **lethargic** after the long journey from Maiduguri.",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Sluggish",
+        "why": "Sluggish means slow and tired, the same as lethargic.",
+        "cast": "skim"
+      },
+      {
+        "id": "o2",
+        "text": "Hungry",
+        "why": "They may have been hungry, but hunger is not the opposite of tiredness."
+      },
+      {
+        "id": "o3",
+        "text": "Energetic",
+        "why": "Lethargic means lacking energy. Energetic is the opposite."
+      },
+      {
+        "id": "o4",
+        "text": "Nervous",
+        "why": "Nervous is about worry, not about energy."
+      }
+    ],
+    "answer": "o3",
+    "hint": "Lethargic means tired and slow.",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-12-02"
+    },
+    "status": "checked"
   }
 ]

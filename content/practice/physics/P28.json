@@ -1,0 +1,172 @@
+[
+  {
+    "id": "phy-0209",
+    "subject": "physics",
+    "topic": "P28",
+    "skill": "coulombs-law-scaling",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "Two point charges repel each other with a force of 12 N. What is the force if the distance between them is halved?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "24 N",
+        "why": "That doubles the force. The distance is squared, so it is four times."
+      },
+      {
+        "id": "o2",
+        "text": "6 N",
+        "why": "Moving charges closer makes the force bigger, not smaller."
+      },
+      {
+        "id": "o3",
+        "text": "48 N",
+        "why": "F depends on 1/r^2^. Halving r multiplies F by 2^2^ = 4. 12 x 4 = 48 N."
+      },
+      {
+        "id": "o4",
+        "text": "3 N",
+        "why": "That divides by 4. A smaller distance gives a larger force."
+      }
+    ],
+    "answer": "o3",
+    "hint": "F = kq~1~q~2~/r^2^",
+    "calc": {
+      "expr": "12*2**2",
+      "value": 48,
+      "unit": "N"
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "phy-0210",
+    "subject": "physics",
+    "topic": "P28",
+    "skill": "coulombs-law",
+    "bank": "practice",
+    "difficulty": 3,
+    "stem": "Two charges of 2 μC each are 0.3 m apart in air. What force acts between them? (k = 9 x 10^9^ N m^2^/C^2^)",
+    "options": [
+      {
+        "id": "o1",
+        "text": "0.4 N",
+        "why": "F = kq~1~q~2~/r^2^ = 9 x 10^9^ x (2 x 10^-6^)^2^/0.09 = 0.036/0.09 = 0.4 N."
+      },
+      {
+        "id": "o2",
+        "text": "0.12 N",
+        "why": "The distance was not squared."
+      },
+      {
+        "id": "o3",
+        "text": "3.6 x 10^-2^ N",
+        "why": "That forgot to divide by r^2^."
+      },
+      {
+        "id": "o4",
+        "text": "4 x 10^11^ N",
+        "why": "μC was used as C. 2 μC = 2 x 10^-6^ C.",
+        "cast": "units"
+      }
+    ],
+    "answer": "o1",
+    "hint": "Change μC to C.",
+    "calc": {
+      "expr": "9e9*2e-6*2e-6/0.3**2",
+      "value": 0.4,
+      "unit": "N"
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "phy-0211",
+    "subject": "physics",
+    "topic": "P28",
+    "skill": "charging-by-induction",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "A negatively charged rod is held near a neutral metal sphere. The sphere is earthed for a moment, the earth wire is removed, and then the rod is taken away. What charge is left on the sphere?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Negative",
+        "why": "Induction gives the opposite charge to the rod."
+      },
+      {
+        "id": "o2",
+        "text": "None, it stays neutral",
+        "why": "Electrons left through the earth wire, so it is no longer neutral."
+      },
+      {
+        "id": "o3",
+        "text": "Positive on one side and negative on the other",
+        "why": "That is how it looks before earthing. After earthing, only positive is left.",
+        "cast": "almost"
+      },
+      {
+        "id": "o4",
+        "text": "Positive",
+        "why": "The rod pushes electrons away to earth. With the earth removed, the sphere is left short of electrons."
+      }
+    ],
+    "answer": "o4",
+    "hint": "Which way did electrons move through the earth wire?",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "phy-0212",
+    "subject": "physics",
+    "topic": "P28",
+    "skill": "field-strength",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "A charge of 4 x 10^-6^ C at a point feels a force of 0.02 N. What is the electric field strength there?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "8 x 10^-8^ N/C",
+        "why": "That multiplies F by q. E = F/q."
+      },
+      {
+        "id": "o2",
+        "text": "5 x 10^3^ N/C",
+        "why": "E = F/q = 0.02/(4 x 10^-6^) = 5000 N/C."
+      },
+      {
+        "id": "o3",
+        "text": "2 x 10^-4^ N/C",
+        "why": "That is q/F, upside down."
+      },
+      {
+        "id": "o4",
+        "text": "5 N/C",
+        "why": "The charge was used as 4 x 10^-3^ C. Check the power of ten.",
+        "cast": "units"
+      }
+    ],
+    "answer": "o2",
+    "hint": "E = F/q",
+    "calc": {
+      "expr": "0.02/4e-6",
+      "value": 5000,
+      "unit": "N/C"
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  }
+]

@@ -1,0 +1,153 @@
+[
+  {
+    "id": "bio-0175",
+    "subject": "biology",
+    "topic": "B19",
+    "skill": "disease-cause-vector",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "Malaria is caused by",
+    "options": [
+      {
+        "id": "o1",
+        "text": "the female Anopheles mosquito",
+        "why": "The mosquito is the vector that carries Plasmodium. It is not the cause.",
+        "cast": "almost"
+      },
+      {
+        "id": "o2",
+        "text": "a virus in dirty water",
+        "why": "Malaria is not a virus and does not spread in water."
+      },
+      {
+        "id": "o3",
+        "text": "a bacterium in stale food",
+        "why": "Malaria is not caused by bacteria or spread by food."
+      },
+      {
+        "id": "o4",
+        "text": "Plasmodium, a protozoan",
+        "why": "Plasmodium lives in the red blood cells and liver. The mosquito only carries it."
+      }
+    ],
+    "answer": "o4",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "bio-0176",
+    "subject": "biology",
+    "topic": "B19",
+    "skill": "disease-spread",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "Cholera spreads mainly through",
+    "options": [
+      {
+        "id": "o1",
+        "text": "the bite of an infected mosquito",
+        "why": "Mosquitoes spread malaria, not cholera."
+      },
+      {
+        "id": "o2",
+        "text": "food and water contaminated with faeces",
+        "why": "The cholera bacterium leaves the body in faeces and reaches others in dirty water or food."
+      },
+      {
+        "id": "o3",
+        "text": "droplets in the air when people cough",
+        "why": "That is how tuberculosis spreads."
+      },
+      {
+        "id": "o4",
+        "text": "sexual contact with an infected person",
+        "why": "That is how gonorrhoea and syphilis spread."
+      }
+    ],
+    "answer": "o2",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "bio-0177",
+    "subject": "biology",
+    "topic": "B19",
+    "skill": "pollution",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "Which gas from car exhausts and generators is dangerous because it joins with haemoglobin more readily than oxygen does?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Carbon(IV) oxide",
+        "why": "Carbon(IV) oxide is a greenhouse gas, but it does not block haemoglobin in this way.",
+        "cast": "almost"
+      },
+      {
+        "id": "o2",
+        "text": "Sulphur(IV) oxide",
+        "why": "Sulphur(IV) oxide irritates the lungs and causes acid rain. It does not bind to haemoglobin."
+      },
+      {
+        "id": "o3",
+        "text": "Carbon(II) oxide",
+        "why": "Carbon(II) oxide holds on to haemoglobin, so less oxygen reaches the tissues. Never run a generator indoors."
+      },
+      {
+        "id": "o4",
+        "text": "Nitrogen",
+        "why": "Nitrogen is unreactive and makes up most of the air."
+      }
+    ],
+    "answer": "o3",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "bio-0178",
+    "subject": "biology",
+    "topic": "B19",
+    "skill": "disease-cause-vector",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "Which disease is caused by a bacterium and spreads mainly in droplets when an infected person coughs?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Tuberculosis",
+        "why": "Tuberculosis is caused by a bacterium and spreads through the air. The BCG vaccine protects against it."
+      },
+      {
+        "id": "o2",
+        "text": "Malaria",
+        "why": "Malaria is caused by a protozoan and spread by mosquitoes."
+      },
+      {
+        "id": "o3",
+        "text": "Poliomyelitis",
+        "why": "Polio is caused by a virus and spreads mainly through faeces in food and water.",
+        "cast": "almost"
+      },
+      {
+        "id": "o4",
+        "text": "AIDS",
+        "why": "AIDS is caused by a virus, HIV, spread through blood and sexual contact."
+      }
+    ],
+    "answer": "o1",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  }
+]

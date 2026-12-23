@@ -37,5 +37,239 @@
       "syllabus": "2026-12-02"
     },
     "status": "checked"
+  },
+  {
+    "id": "eng-0173",
+    "subject": "english",
+    "topic": "E10",
+    "skill": "rhymes",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "Which word rhymes with \"late\"?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "laid",
+        "why": "Laid has the same vowel but ends in /d/, not /t/.",
+        "cast": "almost"
+      },
+      {
+        "id": "o2",
+        "text": "let",
+        "why": "Let has /e/, not /eɪ/."
+      },
+      {
+        "id": "o3",
+        "text": "eight",
+        "why": "Late and eight both end in /eɪt/."
+      },
+      {
+        "id": "o4",
+        "text": "light",
+        "why": "Light has /aɪ/, not /eɪ/."
+      }
+    ],
+    "answer": "o3",
+    "hint": "A rhyme needs the same vowel and the same final sound.",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-12-02"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "eng-0174",
+    "subject": "english",
+    "topic": "E10",
+    "skill": "rhymes",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "Which word rhymes with \"cough\"?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "off",
+        "why": "Cough and off both end in /ɒf/."
+      },
+      {
+        "id": "o2",
+        "text": "rough",
+        "why": "Rough ends in /ʌf/. The vowel is different.",
+        "cast": "almost"
+      },
+      {
+        "id": "o3",
+        "text": "through",
+        "why": "Through is /θruː/. It has no /f/ at all."
+      },
+      {
+        "id": "o4",
+        "text": "though",
+        "why": "Though ends in /əʊ/."
+      }
+    ],
+    "answer": "o1",
+    "hint": "Cough is /kɒf/.",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-12-02"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "eng-0175",
+    "subject": "english",
+    "topic": "E10",
+    "skill": "rhymes",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "Which word rhymes with \"bird\"?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "beard",
+        "why": "Beard is /bɪəd/, with /ɪə/, though it is spelt like heard.",
+        "cast": "almost"
+      },
+      {
+        "id": "o2",
+        "text": "bed",
+        "why": "Bed has the short vowel /e/."
+      },
+      {
+        "id": "o3",
+        "text": "board",
+        "why": "Board has /ɔː/."
+      },
+      {
+        "id": "o4",
+        "text": "heard",
+        "why": "Bird and heard both end in /ɜːd/."
+      }
+    ],
+    "answer": "o4",
+    "hint": "Do not trust the letters ear.",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-12-02"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "eng-0176",
+    "subject": "english",
+    "topic": "E10",
+    "skill": "rhymes",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "Which word rhymes with \"dear\"?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "bear",
+        "why": "Bear is /beə/, with /eə/, though it is spelt like dear.",
+        "cast": "almost"
+      },
+      {
+        "id": "o2",
+        "text": "here",
+        "why": "Dear and here both end in /ɪə/."
+      },
+      {
+        "id": "o3",
+        "text": "dare",
+        "why": "Dare has /eə/, not /ɪə/."
+      },
+      {
+        "id": "o4",
+        "text": "door",
+        "why": "Door has /ɔː/."
+      }
+    ],
+    "answer": "o2",
+    "hint": "Dear is /dɪə/.",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-12-02"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "eng-0177",
+    "subject": "english",
+    "topic": "E10",
+    "skill": "rhymes",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "Which pair of words rhyme?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "great / meat",
+        "why": "Great has /eɪ/ and meat has /iː/, despite the same spelling.",
+        "cast": "almost"
+      },
+      {
+        "id": "o2",
+        "text": "said / bed",
+        "why": "Said is /sed/, so it rhymes with bed."
+      },
+      {
+        "id": "o3",
+        "text": "come / home",
+        "why": "Come has /ʌ/ and home has /əʊ/."
+      },
+      {
+        "id": "o4",
+        "text": "good / food",
+        "why": "Good has /ʊ/ and food has /uː/."
+      }
+    ],
+    "answer": "o2",
+    "hint": "Say both words in each pair aloud.",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-12-02"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "eng-0178",
+    "subject": "english",
+    "topic": "E10",
+    "skill": "rhymes",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "Which word does **NOT** rhyme with \"know\"?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "toe",
+        "why": "Toe is /təʊ/ and rhymes with know. The question wants the one that does not.",
+        "cast": "skim"
+      },
+      {
+        "id": "o2",
+        "text": "sew",
+        "why": "Sew is /səʊ/ and rhymes with know."
+      },
+      {
+        "id": "o3",
+        "text": "dough",
+        "why": "Dough is /dəʊ/ and rhymes with know."
+      },
+      {
+        "id": "o4",
+        "text": "now",
+        "why": "Now is /naʊ/, with /aʊ/, so it does not rhyme with know."
+      }
+    ],
+    "answer": "o4",
+    "hint": "Know is /nəʊ/.",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-12-02"
+    },
+    "status": "checked"
   }
 ]

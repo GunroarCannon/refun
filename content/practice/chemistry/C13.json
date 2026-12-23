@@ -37,5 +37,197 @@
       "syllabus": "2026-10-07"
     },
     "status": "checked"
+  },
+  {
+    "id": "chm-0161",
+    "subject": "chemistry",
+    "topic": "C13",
+    "skill": "surface-area",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "Marble chips react with dilute hydrochloric acid. Which change makes the reaction faster?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Using larger marble chips of the same total mass",
+        "why": "Larger chips have less surface for the same mass, so the reaction slows down.",
+        "cast": "skim"
+      },
+      {
+        "id": "o2",
+        "text": "Using a bigger flask",
+        "why": "The size of the flask does not change how often acid and marble particles meet."
+      },
+      {
+        "id": "o3",
+        "text": "Using the same mass of marble as powder",
+        "why": "Powder has a much larger surface area, so acid particles collide with the marble more often."
+      },
+      {
+        "id": "o4",
+        "text": "Cooling the acid",
+        "why": "Lower temperature means fewer and weaker collisions, which slows the reaction."
+      }
+    ],
+    "answer": "o3",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "chm-0162",
+    "subject": "chemistry",
+    "topic": "C13",
+    "skill": "temperature-and-rate",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "Raising the temperature speeds up a reaction mainly because",
+    "options": [
+      {
+        "id": "o1",
+        "text": "more particles have at least the activation energy",
+        "why": "Faster particles collide more often, and far more of those collisions have enough energy to react."
+      },
+      {
+        "id": "o2",
+        "text": "the activation energy is lowered",
+        "why": "That is what a catalyst does. Heating leaves the activation energy unchanged."
+      },
+      {
+        "id": "o3",
+        "text": "the particles become larger",
+        "why": "Particles do not grow when heated. They only move faster."
+      },
+      {
+        "id": "o4",
+        "text": "more product is made in the end",
+        "why": "Temperature changes how fast the product forms, not how much can form from the reactants."
+      }
+    ],
+    "answer": "o1",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "chm-0163",
+    "subject": "chemistry",
+    "topic": "C13",
+    "skill": "concentration-and-rate",
+    "bank": "practice",
+    "difficulty": 3,
+    "stem": "Excess magnesium ribbon is added to 50 cm^3^ of 1.0 mol/dm^3^ hydrochloric acid. The experiment is repeated with 50 cm^3^ of 0.5 mol/dm^3^ acid. Compared with the first, the second reaction",
+    "options": [
+      {
+        "id": "o1",
+        "text": "is slower but gives the same volume of hydrogen",
+        "why": "The acid runs out first, since the magnesium is in excess. Half the acid means half the hydrogen."
+      },
+      {
+        "id": "o2",
+        "text": "is faster and gives half the volume of hydrogen",
+        "why": "A lower concentration means fewer collisions per second, so it is slower, not faster."
+      },
+      {
+        "id": "o3",
+        "text": "goes at the same rate and gives the same volume",
+        "why": "Concentration affects both how fast and, here, how much."
+      },
+      {
+        "id": "o4",
+        "text": "is slower and gives half the volume of hydrogen",
+        "why": "Fewer acid particles per cm^3^ means fewer collisions. The acid is used up first, and there is half as much of it."
+      }
+    ],
+    "answer": "o4",
+    "hint": "Which reactant runs out first?",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "chm-0164",
+    "subject": "chemistry",
+    "topic": "C13",
+    "skill": "measuring-rate",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "60 cm^3^ of gas is collected in the first 40 s of a reaction. What is the average rate of gas production over that time?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "0.67 cm^3^/s",
+        "why": "That divides the time by the volume. Rate is the amount of gas per unit time."
+      },
+      {
+        "id": "o2",
+        "text": "1.5 cm^3^/s",
+        "why": "Average rate = volume/time = 60/40 = 1.5 cm^3^ per second."
+      },
+      {
+        "id": "o3",
+        "text": "2400 cm^3^/s",
+        "why": "That multiplies volume and time. Divide instead."
+      },
+      {
+        "id": "o4",
+        "text": "60 cm^3^/s",
+        "why": "That is the total volume. It came over 40 seconds, not one."
+      }
+    ],
+    "answer": "o2",
+    "calc": {
+      "expr": "60/40",
+      "value": 1.5,
+      "unit": "cm^3/s"
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "chm-0165",
+    "subject": "chemistry",
+    "topic": "C13",
+    "skill": "pressure-and-rate",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "Increasing the pressure on a reaction between gases speeds it up because the gas particles",
+    "options": [
+      {
+        "id": "o1",
+        "text": "each collide with more energy",
+        "why": "Collision energy depends on temperature. Pressure mainly changes how often they collide."
+      },
+      {
+        "id": "o2",
+        "text": "are packed closer, so collide more often",
+        "why": "Higher pressure packs more particles into each cm^3^, which is like raising the concentration."
+      },
+      {
+        "id": "o3",
+        "text": "need less activation energy to react with each other",
+        "why": "Only a catalyst lowers the activation energy."
+      },
+      {
+        "id": "o4",
+        "text": "split into smaller particles",
+        "why": "Pressure does not break molecules apart."
+      }
+    ],
+    "answer": "o2",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
   }
 ]

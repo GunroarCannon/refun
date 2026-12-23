@@ -1,0 +1,154 @@
+[
+  {
+    "id": "bio-0159",
+    "subject": "biology",
+    "topic": "B15",
+    "skill": "aquatic-adaptations",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "A tilapia can stay under water all its life without coming up for air because it",
+    "options": [
+      {
+        "id": "o1",
+        "text": "takes in dissolved oxygen through its gills",
+        "why": "Water flows over the thin, folded gills, and oxygen dissolved in it passes into the blood."
+      },
+      {
+        "id": "o2",
+        "text": "stores air in its swim bladder and breathes it slowly",
+        "why": "The swim bladder controls buoyancy. It is not used for breathing.",
+        "cast": "almost"
+      },
+      {
+        "id": "o3",
+        "text": "absorbs oxygen through its scales and fins",
+        "why": "Scales protect the body. Gas exchange happens at the gills."
+      },
+      {
+        "id": "o4",
+        "text": "needs no oxygen while it stays under water",
+        "why": "Fish respire aerobically and need oxygen all the time."
+      }
+    ],
+    "answer": "o1",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "bio-0160",
+    "subject": "biology",
+    "topic": "B15",
+    "skill": "swamp-adaptations",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "Mangrove trees in the swamps of the Niger Delta have breathing roots that stick up out of the mud. These roots help the tree to",
+    "options": [
+      {
+        "id": "o1",
+        "text": "absorb more salt from the tide",
+        "why": "Salt is a problem for mangroves, not a need. These roots are for air."
+      },
+      {
+        "id": "o2",
+        "text": "store food for the dry season",
+        "why": "Breathing roots are thin and full of air spaces, not food stores."
+      },
+      {
+        "id": "o3",
+        "text": "get air for its roots",
+        "why": "Waterlogged mud has very little oxygen. The breathing roots take in air for the root cells to respire."
+      },
+      {
+        "id": "o4",
+        "text": "carry out most of its photosynthesis",
+        "why": "The leaves do most of the photosynthesis. These roots are for air.",
+        "cast": "almost"
+      }
+    ],
+    "answer": "o3",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "bio-0161",
+    "subject": "biology",
+    "topic": "B15",
+    "skill": "arid-adaptations",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "Which feature helps a camel in a dry region survive with little water?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Its hump stores water for long journeys",
+        "why": "The hump stores fat, not water.",
+        "cast": "almost"
+      },
+      {
+        "id": "o2",
+        "text": "It sweats a lot to keep cool",
+        "why": "Heavy sweating would waste water. A camel sweats very little."
+      },
+      {
+        "id": "o3",
+        "text": "It keeps its body temperature fixed all day",
+        "why": "A camel lets its body warm up by day, so it needs to sweat less."
+      },
+      {
+        "id": "o4",
+        "text": "It makes very concentrated urine",
+        "why": "Its kidneys take back most of the water, so little is lost in urine."
+      }
+    ],
+    "answer": "o4",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "bio-0162",
+    "subject": "biology",
+    "topic": "B15",
+    "skill": "aquatic-communities",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "Small organisms in a pond that drift with the water and cannot swim against currents are called",
+    "options": [
+      {
+        "id": "o1",
+        "text": "nekton",
+        "why": "Nekton, such as fish, swim strongly and can move against currents.",
+        "cast": "almost"
+      },
+      {
+        "id": "o2",
+        "text": "plankton",
+        "why": "Plankton drift with the water. Many are tiny algae and animals near the surface."
+      },
+      {
+        "id": "o3",
+        "text": "benthos",
+        "why": "Benthos live on or in the bottom of the pond."
+      },
+      {
+        "id": "o4",
+        "text": "decomposers",
+        "why": "Decomposers break down dead matter, mostly in the bottom mud. The name describes their job, not drifting."
+      }
+    ],
+    "answer": "o2",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  }
+]

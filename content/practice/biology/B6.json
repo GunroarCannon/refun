@@ -37,5 +37,157 @@
       "syllabus": "2026-10-07"
     },
     "status": "checked"
+  },
+  {
+    "id": "bio-0121",
+    "subject": "biology",
+    "topic": "B6",
+    "skill": "blood-components",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "Which part of the blood carries most of the oxygen?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Plasma",
+        "why": "Plasma carries dissolved food, hormones, urea and most carbon(IV) oxide, but little oxygen.",
+        "cast": "almost"
+      },
+      {
+        "id": "o2",
+        "text": "White blood cells",
+        "why": "White cells fight germs. They have no haemoglobin."
+      },
+      {
+        "id": "o3",
+        "text": "Red blood cells",
+        "why": "Red cells contain haemoglobin, which joins with oxygen in the lungs and releases it in the tissues."
+      },
+      {
+        "id": "o4",
+        "text": "Platelets",
+        "why": "Platelets help blood to clot at a wound."
+      }
+    ],
+    "answer": "o3",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "bio-0122",
+    "subject": "biology",
+    "topic": "B6",
+    "skill": "xylem-phloem",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "Sugar made in the leaves of a cassava plant is carried down to the swollen roots by the",
+    "options": [
+      {
+        "id": "o1",
+        "text": "phloem sieve tubes",
+        "why": "Phloem carries food made in the leaves to other parts, including storage roots."
+      },
+      {
+        "id": "o2",
+        "text": "xylem vessels",
+        "why": "Xylem carries water and mineral salts up from the roots, not food down.",
+        "cast": "almost"
+      },
+      {
+        "id": "o3",
+        "text": "transpiration stream",
+        "why": "The transpiration stream is water moving up through the xylem."
+      },
+      {
+        "id": "o4",
+        "text": "root hair cells",
+        "why": "Root hairs take in water from the soil. They do not carry sugar."
+      }
+    ],
+    "answer": "o1",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "bio-0123",
+    "subject": "biology",
+    "topic": "B6",
+    "skill": "transpiration",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "Under which conditions will a plant lose water fastest by transpiration?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "A hot, dry, windy afternoon",
+        "why": "Heat, dry air and wind all keep the water vapour gradient steep, so water leaves the leaves fastest."
+      },
+      {
+        "id": "o2",
+        "text": "A cool, humid, still evening",
+        "why": "Each of these slows transpiration."
+      },
+      {
+        "id": "o3",
+        "text": "A hot, humid afternoon with no wind",
+        "why": "Heat speeds it up, but humid, still air reduces the gradient, so loss is slower.",
+        "cast": "almost"
+      },
+      {
+        "id": "o4",
+        "text": "A warm night in complete darkness",
+        "why": "Most stomata close in the dark, so little water is lost."
+      }
+    ],
+    "answer": "o1",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "bio-0124",
+    "subject": "biology",
+    "topic": "B6",
+    "skill": "blood-vessels",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "Veins differ from arteries because veins",
+    "options": [
+      {
+        "id": "o1",
+        "text": "have thicker muscular walls",
+        "why": "Arteries have the thicker walls, to take the high pressure from the heart."
+      },
+      {
+        "id": "o2",
+        "text": "always carry blood low in oxygen",
+        "why": "The pulmonary vein carries blood rich in oxygen, so this is not always true.",
+        "cast": "almost"
+      },
+      {
+        "id": "o3",
+        "text": "have valves along their length",
+        "why": "Blood in veins is under low pressure, so valves stop it flowing backwards."
+      },
+      {
+        "id": "o4",
+        "text": "carry blood away from the heart",
+        "why": "That is what arteries do. Veins carry blood back to the heart."
+      }
+    ],
+    "answer": "o3",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
   }
 ]

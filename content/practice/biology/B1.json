@@ -1,0 +1,156 @@
+[
+  {
+    "id": "bio-0101",
+    "subject": "biology",
+    "topic": "B1",
+    "skill": "cell-organelles",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "Which part of a cell is the main site of aerobic respiration?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Endoplasmic reticulum",
+        "why": "It is a network of channels that carries materials through the cell. It does not release energy from food."
+      },
+      {
+        "id": "o2",
+        "text": "Mitochondrion",
+        "why": "Mitochondria release energy from food by aerobic respiration. Plant and animal cells have them."
+      },
+      {
+        "id": "o3",
+        "text": "Chloroplast",
+        "why": "Chloroplasts trap light to make food by photosynthesis. Releasing the energy in that food happens in mitochondria.",
+        "cast": "almost"
+      },
+      {
+        "id": "o4",
+        "text": "Nucleus",
+        "why": "The nucleus holds the chromosomes and controls the cell. It is not where food is broken down."
+      }
+    ],
+    "answer": "o2",
+    "hint": "Which part is often called the powerhouse of the cell?",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "bio-0102",
+    "subject": "biology",
+    "topic": "B1",
+    "skill": "plant-animal-cells",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "Which structure is found in a typical plant cell but **not** in an animal cell?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Mitochondrion",
+        "why": "Plant cells have mitochondria too. They respire day and night, just like animal cells.",
+        "cast": "almost"
+      },
+      {
+        "id": "o2",
+        "text": "Cell membrane",
+        "why": "Every cell has a membrane. In a plant cell it lies just inside the wall.",
+        "cast": "skim"
+      },
+      {
+        "id": "o3",
+        "text": "Endoplasmic reticulum",
+        "why": "Plant cells and animal cells have endoplasmic reticulum for moving materials around."
+      },
+      {
+        "id": "o4",
+        "text": "Cellulose cell wall",
+        "why": "A cellulose wall surrounds plant cells and keeps their shape. Animal cells have only a membrane."
+      }
+    ],
+    "answer": "o4",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "bio-0103",
+    "subject": "biology",
+    "topic": "B1",
+    "skill": "levels-of-organisation",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "Which list runs from the simplest level of organisation to the most complex?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Cell, tissue, organ, system",
+        "why": "Similar cells form a tissue, tissues form an organ, and organs working together form a system."
+      },
+      {
+        "id": "o2",
+        "text": "Tissue, cell, organ, system",
+        "why": "A tissue is a group of similar cells, so the cell must come before it."
+      },
+      {
+        "id": "o3",
+        "text": "Cell, organ, tissue, system",
+        "why": "An organ is made of several tissues, so tissue comes before organ.",
+        "cast": "almost"
+      },
+      {
+        "id": "o4",
+        "text": "Cell, tissue, system, organ",
+        "why": "A system is several organs working together, so it is more complex than an organ."
+      }
+    ],
+    "answer": "o1",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "bio-0104",
+    "subject": "biology",
+    "topic": "B1",
+    "skill": "cell-organelles",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "Which part of a cell controls which substances enter and leave it?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Cellulose cell wall",
+        "why": "The cell wall is fully permeable. It gives strength and shape but does not choose what passes.",
+        "cast": "almost"
+      },
+      {
+        "id": "o2",
+        "text": "Nucleus",
+        "why": "The nucleus controls the cell through its genes, but it does not guard the edge of the cell."
+      },
+      {
+        "id": "o3",
+        "text": "Cell membrane",
+        "why": "The membrane is partially permeable. It lets some substances through and keeps others out."
+      },
+      {
+        "id": "o4",
+        "text": "Vacuole",
+        "why": "The vacuole stores cell sap. It sits inside the cell, away from its edge."
+      }
+    ],
+    "answer": "o3",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  }
+]

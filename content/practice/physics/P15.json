@@ -42,5 +42,174 @@
       "syllabus": "2026-10-07"
     },
     "status": "checked"
+  },
+  {
+    "id": "phy-0157",
+    "subject": "physics",
+    "topic": "P15",
+    "skill": "method-of-mixtures",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "200 g of water at 80 °C is mixed with 300 g of water at 20 °C. Assuming no heat is lost, what is the final temperature?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "50 °C",
+        "why": "That is the plain average. It ignores the larger mass of cold water."
+      },
+      {
+        "id": "o2",
+        "text": "44 °C",
+        "why": "Heat lost = heat gained: 200(80 - θ) = 300(θ - 20), so 500θ = 22 000 and θ = 44 °C."
+      },
+      {
+        "id": "o3",
+        "text": "56 °C",
+        "why": "The masses were swapped. More cold water pulls the result towards 20 °C."
+      },
+      {
+        "id": "o4",
+        "text": "60 °C",
+        "why": "That is the difference between the temperatures, not the final one."
+      }
+    ],
+    "answer": "o2",
+    "hint": "Heat lost = heat gained.",
+    "calc": {
+      "expr": "(200*80+300*20)/(200+300)",
+      "value": 44,
+      "unit": "°C"
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "phy-0158",
+    "subject": "physics",
+    "topic": "P15",
+    "skill": "electrical-heating",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "An immersion heater works at 24 V and 2.5 A for 7 minutes in 0.5 kg of water. What is the rise in temperature? (c = 4200 J/kg K, no heat lost)",
+    "options": [
+      {
+        "id": "o1",
+        "text": "0.2 °C",
+        "why": "The time was left in minutes. 7 min = 420 s.",
+        "cast": "units"
+      },
+      {
+        "id": "o2",
+        "text": "6 °C",
+        "why": "That treats the water as 1 kg. It is 0.5 kg."
+      },
+      {
+        "id": "o3",
+        "text": "2.52 x 10^4^ °C",
+        "why": "That is the heat in joules. Divide it by mc for the rise.",
+        "cast": "almost"
+      },
+      {
+        "id": "o4",
+        "text": "12 °C",
+        "why": "Q = IVt = 2.5 x 24 x 420 = 25 200 J. Δθ = Q/mc = 25 200/(0.5 x 4200) = 12 °C."
+      }
+    ],
+    "answer": "o4",
+    "hint": "Change minutes to seconds.",
+    "calc": {
+      "expr": "24*2.5*7*60/(0.5*4200)",
+      "value": 12,
+      "unit": "°C"
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "phy-0159",
+    "subject": "physics",
+    "topic": "P15",
+    "skill": "heat-capacity",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "The heat capacity of a body is the heat needed to",
+    "options": [
+      {
+        "id": "o1",
+        "text": "raise the temperature of the whole body by 1 K",
+        "why": "Heat capacity is for the whole object, in J/K."
+      },
+      {
+        "id": "o2",
+        "text": "raise the temperature of 1 kg of it by 1 K",
+        "why": "That is specific heat capacity, in J/kg K."
+      },
+      {
+        "id": "o3",
+        "text": "change 1 kg of it from solid to liquid at the same temperature",
+        "why": "That is the specific latent heat of fusion."
+      },
+      {
+        "id": "o4",
+        "text": "raise its temperature to the boiling point",
+        "why": "Heat capacity is per kelvin, not to a fixed point."
+      }
+    ],
+    "answer": "o1",
+    "hint": "Compare \"heat capacity\" with \"specific heat capacity\".",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "phy-0160",
+    "subject": "physics",
+    "topic": "P15",
+    "skill": "newtons-law-of-cooling",
+    "bank": "practice",
+    "difficulty": 3,
+    "stem": "A cup of tea at 80 °C cools at 2 K per minute in a room at 30 °C. By Newton's law of cooling, how fast does it cool when it reaches 55 °C?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "1.4 K per minute",
+        "why": "That scales by 55/80. Use the excess over the room, 25/50."
+      },
+      {
+        "id": "o2",
+        "text": "4 K per minute",
+        "why": "A smaller excess makes it cool more slowly, not faster."
+      },
+      {
+        "id": "o3",
+        "text": "1 K per minute",
+        "why": "Rate depends on the excess over the room. Excess falls from 50 K to 25 K, so the rate halves: 1 K per minute."
+      },
+      {
+        "id": "o4",
+        "text": "2 K per minute",
+        "why": "The rate is not fixed. It falls as the tea gets nearer room temperature."
+      }
+    ],
+    "answer": "o3",
+    "hint": "Use how far it is above the room.",
+    "calc": {
+      "expr": "2*(55-30)/(80-30)",
+      "value": 1,
+      "unit": "K per minute"
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
   }
 ]

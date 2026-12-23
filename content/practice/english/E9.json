@@ -37,5 +37,238 @@
       "syllabus": "2026-12-02"
     },
     "status": "checked"
+  },
+  {
+    "id": "eng-0167",
+    "subject": "english",
+    "topic": "E9",
+    "skill": "consonants",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "Which word contains the same consonant sound as the letters in bold? ma**ch**ine",
+    "options": [
+      {
+        "id": "o1",
+        "text": "sure",
+        "why": "Machine has /ʃ/ for ch. Sure begins with the same /ʃ/."
+      },
+      {
+        "id": "o2",
+        "text": "chair",
+        "why": "Chair begins with /tʃ/, not /ʃ/.",
+        "cast": "almost"
+      },
+      {
+        "id": "o3",
+        "text": "character",
+        "why": "Character begins with /k/."
+      },
+      {
+        "id": "o4",
+        "text": "cinema",
+        "why": "The c in cinema is /s/."
+      }
+    ],
+    "answer": "o1",
+    "hint": "In machine, ch is not the sound in chair.",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-12-02"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "eng-0168",
+    "subject": "english",
+    "topic": "E9",
+    "skill": "consonants",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "Which word begins with the same consonant sound as **th**is?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "think",
+        "why": "Think begins with the voiceless /θ/.",
+        "cast": "almost"
+      },
+      {
+        "id": "o2",
+        "text": "Thomas",
+        "why": "In Thomas, th is pronounced /t/."
+      },
+      {
+        "id": "o3",
+        "text": "those",
+        "why": "This and those both begin with the voiced /ð/."
+      },
+      {
+        "id": "o4",
+        "text": "dare",
+        "why": "Dare begins with /d/. Saying /d/ for /ð/ is a common habit to drop."
+      }
+    ],
+    "answer": "o3",
+    "hint": "Is the th voiced or voiceless?",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-12-02"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "eng-0169",
+    "subject": "english",
+    "topic": "E9",
+    "skill": "consonants",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "Choose the word with the same consonant sound as the letter in bold. mea**s**ure",
+    "options": [
+      {
+        "id": "o1",
+        "text": "mission",
+        "why": "Mission has /ʃ/, the voiceless partner of /ʒ/.",
+        "cast": "almost"
+      },
+      {
+        "id": "o2",
+        "text": "pleasant",
+        "why": "The s in pleasant is /z/."
+      },
+      {
+        "id": "o3",
+        "text": "judge",
+        "why": "Judge has /dʒ/, not /ʒ/."
+      },
+      {
+        "id": "o4",
+        "text": "vision",
+        "why": "Measure and vision both have /ʒ/."
+      }
+    ],
+    "answer": "o4",
+    "hint": "The s in measure is voiced.",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-12-02"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "eng-0170",
+    "subject": "english",
+    "topic": "E9",
+    "skill": "silent-letters",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "In which word is the letter **b** silent?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "number",
+        "why": "The b in number is pronounced."
+      },
+      {
+        "id": "o2",
+        "text": "rubber",
+        "why": "The b in rubber is pronounced."
+      },
+      {
+        "id": "o3",
+        "text": "doubt",
+        "why": "Doubt is /daʊt/. The b is not pronounced."
+      },
+      {
+        "id": "o4",
+        "text": "table",
+        "why": "The b in table is pronounced."
+      }
+    ],
+    "answer": "o3",
+    "hint": "Say each word slowly.",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-12-02"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "eng-0171",
+    "subject": "english",
+    "topic": "E9",
+    "skill": "consonants",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "Which word **ends** with the consonant sound /ŋ/?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "tongue",
+        "why": "Tongue is /tʌŋ/. It ends in /ŋ/, and the final ue is silent."
+      },
+      {
+        "id": "o2",
+        "text": "bank",
+        "why": "Bank has /ŋ/, but its last sound is /k/.",
+        "cast": "skim"
+      },
+      {
+        "id": "o3",
+        "text": "sign",
+        "why": "The g in sign is silent, and the word ends in /n/."
+      },
+      {
+        "id": "o4",
+        "text": "range",
+        "why": "Range ends in /dʒ/."
+      }
+    ],
+    "answer": "o1",
+    "hint": "Listen to the very last sound.",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-12-02"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "eng-0172",
+    "subject": "english",
+    "topic": "E9",
+    "skill": "consonants",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "Which word contains the same consonant sound as the letter in bold? na**t**ure",
+    "options": [
+      {
+        "id": "o1",
+        "text": "nation",
+        "why": "The t in nation is /ʃ/, not /tʃ/.",
+        "cast": "almost"
+      },
+      {
+        "id": "o2",
+        "text": "watch",
+        "why": "Nature is /ˈneɪtʃə/. Watch ends in the same /tʃ/."
+      },
+      {
+        "id": "o3",
+        "text": "stomach",
+        "why": "The ch in stomach is /k/."
+      },
+      {
+        "id": "o4",
+        "text": "gem",
+        "why": "Gem begins with /dʒ/, the voiced partner of /tʃ/."
+      }
+    ],
+    "answer": "o2",
+    "hint": "The t in nature is not /t/.",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-12-02"
+    },
+    "status": "checked"
   }
 ]

@@ -1,0 +1,161 @@
+[
+  {
+    "id": "phy-0101",
+    "subject": "physics",
+    "topic": "P1",
+    "skill": "base-quantities",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "Which of these is a base quantity in the SI system?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Weight",
+        "why": "Weight is a force, mass x g, so it is derived. Mass is the base quantity."
+      },
+      {
+        "id": "o2",
+        "text": "Electric current",
+        "why": "The ampere is one of the seven SI base units, so current is a base quantity."
+      },
+      {
+        "id": "o3",
+        "text": "Velocity",
+        "why": "Velocity is displacement divided by time, so it is derived."
+      },
+      {
+        "id": "o4",
+        "text": "Area",
+        "why": "Area is length x length, so it is derived."
+      }
+    ],
+    "answer": "o2",
+    "hint": "Base quantities cannot be written in terms of others.",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "phy-0102",
+    "subject": "physics",
+    "topic": "P1",
+    "skill": "dimensions",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "What are the dimensions of force?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "MLT^-1^",
+        "why": "That is momentum, mass x velocity. Acceleration has T^-2^, not T^-1^."
+      },
+      {
+        "id": "o2",
+        "text": "ML^2^T^-2^",
+        "why": "That is work or energy, force x distance. Force has only one L."
+      },
+      {
+        "id": "o3",
+        "text": "MLT^2^",
+        "why": "The time power has the wrong sign. Dividing by time squared gives T^-2^."
+      },
+      {
+        "id": "o4",
+        "text": "MLT^-2^",
+        "why": "Force = mass x acceleration, and acceleration is LT^-2^. So force is MLT^-2^."
+      }
+    ],
+    "answer": "o4",
+    "hint": "Start from F = ma.",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "phy-0103",
+    "subject": "physics",
+    "topic": "P1",
+    "skill": "micrometer-reading",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "A micrometer screw gauge shows 4.5 mm on its sleeve, and the 23rd thimble division lines up with the reference line. Each thimble division is 0.01 mm. What is the reading?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "4.73 mm",
+        "why": "4.5 mm + 23 x 0.01 mm = 4.5 + 0.23 = 4.73 mm."
+      },
+      {
+        "id": "o2",
+        "text": "4.523 mm",
+        "why": "That counts each division as 0.001 mm. A micrometer reads to 0.01 mm."
+      },
+      {
+        "id": "o3",
+        "text": "6.8 mm",
+        "why": "That counts each thimble division as 0.1 mm instead of 0.01 mm.",
+        "cast": "units"
+      },
+      {
+        "id": "o4",
+        "text": "4.73 cm",
+        "why": "The working is right but the unit is wrong. The sleeve is marked in millimetres.",
+        "cast": "units"
+      }
+    ],
+    "answer": "o1",
+    "hint": "Add the sleeve reading to the thimble reading.",
+    "calc": {
+      "expr": "4.5+23*0.01",
+      "value": 4.73,
+      "unit": "mm"
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "phy-0104",
+    "subject": "physics",
+    "topic": "P1",
+    "skill": "significant-figures",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "A length is written as 0.04050 m. How many significant figures does it have?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "6",
+        "why": "The leading zeros are not significant. They only show where the decimal point is."
+      },
+      {
+        "id": "o2",
+        "text": "3",
+        "why": "The final zero after the 5 is significant. It was written to show the precision."
+      },
+      {
+        "id": "o3",
+        "text": "4",
+        "why": "The zeros before the 4 only place the decimal point. 4, 0, 5 and the final 0 all count."
+      },
+      {
+        "id": "o4",
+        "text": "2",
+        "why": "The zero between 4 and 5 counts, and so does the final zero."
+      }
+    ],
+    "answer": "o3",
+    "hint": "Leading zeros never count.",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  }
+]

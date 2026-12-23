@@ -1,0 +1,154 @@
+[
+  {
+    "id": "bio-0134",
+    "subject": "biology",
+    "topic": "B9",
+    "skill": "tropism-taxis-nastic",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "A shoot tip grows towards light that comes from one side. This response is",
+    "options": [
+      {
+        "id": "o1",
+        "text": "negative phototropism",
+        "why": "Negative would mean growing away from the light."
+      },
+      {
+        "id": "o2",
+        "text": "positive phototropism",
+        "why": "It is a growth movement towards light, so it is positive phototropism."
+      },
+      {
+        "id": "o3",
+        "text": "phototaxis",
+        "why": "Taxis is when a whole organism moves, as Euglena swims towards light. The shoot only grows.",
+        "cast": "almost"
+      },
+      {
+        "id": "o4",
+        "text": "geotropism",
+        "why": "Geotropism is a growth response to gravity, not light."
+      }
+    ],
+    "answer": "o2",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "bio-0135",
+    "subject": "biology",
+    "topic": "B9",
+    "skill": "tropism-taxis-nastic",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "The leaflets of the touch-me-not plant (Mimosa pudica) fold up when touched, whatever side the touch comes from. This is",
+    "options": [
+      {
+        "id": "o1",
+        "text": "a tropism",
+        "why": "A tropism is a growth response towards or away from the stimulus. This folding is fast and not growth.",
+        "cast": "almost"
+      },
+      {
+        "id": "o2",
+        "text": "a tactic movement",
+        "why": "Taxis is the movement of a whole organism from place to place. The plant stays where it is."
+      },
+      {
+        "id": "o3",
+        "text": "a nastic movement",
+        "why": "A nastic movement is a response whose direction does not depend on where the stimulus comes from."
+      },
+      {
+        "id": "o4",
+        "text": "a reflex action",
+        "why": "Reflex actions use a nervous system. Plants do not have one."
+      }
+    ],
+    "answer": "o3",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "bio-0136",
+    "subject": "biology",
+    "topic": "B9",
+    "skill": "joints",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "The shoulder joint, which lets the arm swing in many directions, is a",
+    "options": [
+      {
+        "id": "o1",
+        "text": "ball and socket joint",
+        "why": "The rounded head of the humerus turns in a socket, allowing movement in all planes."
+      },
+      {
+        "id": "o2",
+        "text": "hinge joint",
+        "why": "A hinge joint, like the elbow or knee, moves in one plane only.",
+        "cast": "almost"
+      },
+      {
+        "id": "o3",
+        "text": "pivot joint",
+        "why": "A pivot joint, like the one at the top of the neck, allows turning only."
+      },
+      {
+        "id": "o4",
+        "text": "fixed joint",
+        "why": "Fixed joints, like those between skull bones, do not move."
+      }
+    ],
+    "answer": "o1",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "bio-0137",
+    "subject": "biology",
+    "topic": "B9",
+    "skill": "antagonistic-muscles",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "When the arm bends at the elbow, the",
+    "options": [
+      {
+        "id": "o1",
+        "text": "biceps contracts and the triceps relaxes",
+        "why": "Muscles only pull. The biceps pulls the forearm up while its partner, the triceps, relaxes."
+      },
+      {
+        "id": "o2",
+        "text": "triceps contracts and the biceps relaxes",
+        "why": "That straightens the arm.",
+        "cast": "almost"
+      },
+      {
+        "id": "o3",
+        "text": "biceps and triceps contract together",
+        "why": "If the pair pulled together, the arm would be held stiff, not bent."
+      },
+      {
+        "id": "o4",
+        "text": "biceps relaxes and pushes the bone up",
+        "why": "A muscle cannot push. It can only contract and pull."
+      }
+    ],
+    "answer": "o1",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  }
+]

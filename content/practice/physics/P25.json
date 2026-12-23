@@ -1,0 +1,171 @@
+[
+  {
+    "id": "phy-0197",
+    "subject": "physics",
+    "topic": "P25",
+    "skill": "snells-law",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "Light passes from air into glass. The angle of incidence is 60° and the angle of refraction is 30°. What is the refractive index of the glass?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "2.0",
+        "why": "That divides the angles, 60/30. Snell's law uses their sines."
+      },
+      {
+        "id": "o2",
+        "text": "1.73",
+        "why": "n = sin i/sin r = sin 60°/sin 30° = 0.866/0.5 = 1.73."
+      },
+      {
+        "id": "o3",
+        "text": "0.58",
+        "why": "That is sin r/sin i, upside down. Glass has n above 1."
+      },
+      {
+        "id": "o4",
+        "text": "0.87",
+        "why": "That is sin 60° alone. Divide by sin 30°."
+      }
+    ],
+    "answer": "o2",
+    "hint": "n = sin i/sin r",
+    "calc": {
+      "expr": "sin(radians(60))/sin(radians(30))",
+      "value": 1.732,
+      "unit": ""
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "phy-0198",
+    "subject": "physics",
+    "topic": "P25",
+    "skill": "real-and-apparent-depth",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "A swimming pool looks 1.5 m deep when seen from above. The refractive index of water is 4/3. What is its real depth?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "1.13 m",
+        "why": "That divides by n. The real depth is more than it looks."
+      },
+      {
+        "id": "o2",
+        "text": "1.5 m",
+        "why": "That is how deep it looks. Pools are deeper than they seem."
+      },
+      {
+        "id": "o3",
+        "text": "0.5 m",
+        "why": "That is how far the bottom appears raised, not the real depth."
+      },
+      {
+        "id": "o4",
+        "text": "2.0 m",
+        "why": "n = real depth/apparent depth, so real = 4/3 x 1.5 = 2.0 m."
+      }
+    ],
+    "answer": "o4",
+    "hint": "Pools look shallower than they are.",
+    "calc": {
+      "expr": "1.5*4/3",
+      "value": 2,
+      "unit": "m"
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "phy-0199",
+    "subject": "physics",
+    "topic": "P25",
+    "skill": "critical-angle",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "The critical angle for a type of glass is 30°. What is its refractive index?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "2.0",
+        "why": "n = 1/sin c = 1/sin 30° = 1/0.5 = 2.0."
+      },
+      {
+        "id": "o2",
+        "text": "0.5",
+        "why": "That is sin c. The index is 1/sin c.",
+        "cast": "almost"
+      },
+      {
+        "id": "o3",
+        "text": "1.15",
+        "why": "That uses cos 30°. The rule uses sin c."
+      },
+      {
+        "id": "o4",
+        "text": "1.73",
+        "why": "That uses tan 30°. The rule is n = 1/sin c."
+      }
+    ],
+    "answer": "o1",
+    "hint": "n = 1/sin c",
+    "calc": {
+      "expr": "1/sin(radians(30))",
+      "value": 2,
+      "unit": ""
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "phy-0200",
+    "subject": "physics",
+    "topic": "P25",
+    "skill": "total-internal-reflection",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "Total internal reflection can happen when light travels from",
+    "options": [
+      {
+        "id": "o1",
+        "text": "air into glass, at more than the critical angle",
+        "why": "Light going into a denser medium always refracts in. It cannot be totally reflected.",
+        "cast": "skim"
+      },
+      {
+        "id": "o2",
+        "text": "glass into air, at less than the critical angle",
+        "why": "Below the critical angle, the light refracts out."
+      },
+      {
+        "id": "o3",
+        "text": "glass into air, at more than the critical angle",
+        "why": "It needs light going from a denser to a less dense medium, at an angle above the critical angle."
+      },
+      {
+        "id": "o4",
+        "text": "air into water, at any angle of incidence",
+        "why": "Air to water is less dense to more dense, so it cannot happen."
+      }
+    ],
+    "answer": "o3",
+    "hint": "Dense to less dense, and a big angle.",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  }
+]

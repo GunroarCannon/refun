@@ -1,0 +1,192 @@
+[
+  {
+    "id": "bio-0146",
+    "subject": "biology",
+    "topic": "B12",
+    "skill": "brain-parts",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "Which part of the brain keeps the body balanced and coordinates muscle movement?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Cerebrum",
+        "why": "The cerebrum handles thinking, memory and voluntary actions.",
+        "cast": "almost"
+      },
+      {
+        "id": "o2",
+        "text": "Medulla oblongata",
+        "why": "The medulla controls breathing, heartbeat and other automatic actions."
+      },
+      {
+        "id": "o3",
+        "text": "Cerebellum",
+        "why": "The cerebellum controls balance, posture and the smooth timing of movements."
+      },
+      {
+        "id": "o4",
+        "text": "Hypothalamus",
+        "why": "The hypothalamus controls body temperature, thirst and the pituitary gland."
+      }
+    ],
+    "answer": "o3",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "bio-0147",
+    "subject": "biology",
+    "topic": "B12",
+    "skill": "hormones",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "After a heavy meal of eba, blood glucose rises. Which hormone is released to bring it down?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Glucagon",
+        "why": "Glucagon raises blood glucose by changing glycogen back to glucose.",
+        "cast": "almost"
+      },
+      {
+        "id": "o2",
+        "text": "Adrenaline",
+        "why": "Adrenaline raises blood glucose to prepare the body for action."
+      },
+      {
+        "id": "o3",
+        "text": "Thyroxine",
+        "why": "Thyroxine controls the rate of metabolism, not blood glucose directly."
+      },
+      {
+        "id": "o4",
+        "text": "Insulin",
+        "why": "Insulin from the pancreas makes the liver and muscles take in glucose and store it as glycogen."
+      }
+    ],
+    "answer": "o4",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "bio-0148",
+    "subject": "biology",
+    "topic": "B12",
+    "skill": "reflex-arc",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "A hand is pulled off a hot pot before the person feels pain. Which order does the impulse follow?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Receptor, motor neurone, relay neurone, sensory neurone, effector",
+        "why": "The sensory neurone carries impulses towards the spinal cord, so it comes first."
+      },
+      {
+        "id": "o2",
+        "text": "Receptor, sensory neurone, relay neurone, motor neurone, effector",
+        "why": "The receptor starts the impulse, the sensory neurone takes it to the spinal cord, the relay neurone passes it on and the motor neurone takes it to the muscle."
+      },
+      {
+        "id": "o3",
+        "text": "Effector, sensory neurone, relay neurone, motor neurone, receptor",
+        "why": "The arc starts at the receptor that detects the heat and ends at the muscle."
+      },
+      {
+        "id": "o4",
+        "text": "Receptor, sensory neurone, motor neurone, relay neurone, effector",
+        "why": "The relay neurone sits in the spinal cord, between the sensory and motor neurones.",
+        "cast": "almost"
+      }
+    ],
+    "answer": "o2",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "bio-0149",
+    "subject": "biology",
+    "topic": "B12",
+    "skill": "eye",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "Which part of the eye changes its shape to focus light from near and distant objects?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Cornea",
+        "why": "The cornea bends much of the light, but its shape is fixed.",
+        "cast": "almost"
+      },
+      {
+        "id": "o2",
+        "text": "Iris",
+        "why": "The iris controls the size of the pupil and so the amount of light entering."
+      },
+      {
+        "id": "o3",
+        "text": "Lens",
+        "why": "Ciliary muscles change the thickness of the lens, so it can focus near or far."
+      },
+      {
+        "id": "o4",
+        "text": "Retina",
+        "why": "The retina holds the light-sensitive cells where the image forms."
+      }
+    ],
+    "answer": "o3",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "bio-0150",
+    "subject": "biology",
+    "topic": "B12",
+    "skill": "plant-hormones",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "Which plant hormone makes a shoot bend towards light by building up on the shaded side and making those cells grow longer?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Auxin",
+        "why": "Auxin collects on the shaded side, so those cells lengthen more and the shoot bends towards the light."
+      },
+      {
+        "id": "o2",
+        "text": "Gibberellin",
+        "why": "Gibberellins make stems grow taller and help seeds germinate, but they do not cause bending towards light.",
+        "cast": "almost"
+      },
+      {
+        "id": "o3",
+        "text": "Abscisic acid",
+        "why": "Abscisic acid causes dormancy, stomata closing and leaf fall."
+      },
+      {
+        "id": "o4",
+        "text": "Ethylene",
+        "why": "Ethylene is a gas that ripens fruits."
+      }
+    ],
+    "answer": "o1",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  }
+]

@@ -1,0 +1,173 @@
+[
+  {
+    "id": "phy-0225",
+    "subject": "physics",
+    "topic": "P32",
+    "skill": "electricity-bill",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "A 2000 W pressing iron is used for 3 hours a day for 30 days. Electricity costs ₦80 per kWh. What is the cost?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "₦14,400,000",
+        "why": "The watts were not changed to kilowatts. 2000 W = 2 kW.",
+        "cast": "units"
+      },
+      {
+        "id": "o2",
+        "text": "₦480",
+        "why": "That is one day only. Multiply by 30 days.",
+        "cast": "almost"
+      },
+      {
+        "id": "o3",
+        "text": "₦14,400",
+        "why": "Energy = 2 kW x 3 h x 30 = 180 kWh. Cost = 180 x ₦80 = ₦14,400."
+      },
+      {
+        "id": "o4",
+        "text": "₦4,800",
+        "why": "The 3 hours a day was left out."
+      }
+    ],
+    "answer": "o3",
+    "hint": "Change W to kW.",
+    "calc": {
+      "expr": "2000/1000*3*30*80",
+      "value": 14400,
+      "unit": "naira"
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "phy-0226",
+    "subject": "physics",
+    "topic": "P32",
+    "skill": "power-and-resistance",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "A bulb is rated 60 W, 240 V. What is its resistance when lit normally?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "960 Ω",
+        "why": "P = V^2^/R, so R = V^2^/P = 240^2^/60 = 960 Ω."
+      },
+      {
+        "id": "o2",
+        "text": "4 Ω",
+        "why": "That is V/P. Use R = V^2^/P."
+      },
+      {
+        "id": "o3",
+        "text": "0.25 Ω",
+        "why": "0.25 is the current in amperes, I = P/V, not the resistance.",
+        "cast": "almost"
+      },
+      {
+        "id": "o4",
+        "text": "14 400 Ω",
+        "why": "That multiplies P and V."
+      }
+    ],
+    "answer": "o1",
+    "hint": "Pick the power formula with V and R.",
+    "calc": {
+      "expr": "240**2/60",
+      "value": 960,
+      "unit": "Ω"
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "phy-0227",
+    "subject": "physics",
+    "topic": "P32",
+    "skill": "fuse-in-live-wire",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "Why is the fuse in a plug placed in the live wire?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "So that it can blow whenever the earth wire becomes loose",
+        "why": "A fuse blows when too much current flows, not when the earth is loose."
+      },
+      {
+        "id": "o2",
+        "text": "So that the neutral wire never carries any current at all",
+        "why": "The neutral wire carries the current back. The fuse does not change that."
+      },
+      {
+        "id": "o3",
+        "text": "So the appliance uses less energy each month",
+        "why": "A fuse does not cut energy use."
+      },
+      {
+        "id": "o4",
+        "text": "So a blown fuse leaves no live voltage on the appliance",
+        "why": "When it blows, the appliance is cut off from the high voltage, so it is safe to touch."
+      }
+    ],
+    "answer": "o4",
+    "hint": "What should be cut off when the fuse blows?",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "phy-0228",
+    "subject": "physics",
+    "topic": "P32",
+    "skill": "transmission-loss",
+    "bank": "practice",
+    "difficulty": 3,
+    "stem": "100 kW of power is sent along cables of total resistance 5 Ω at 10 kV. How much power is lost as heat in the cables?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "2 x 10^7^ W",
+        "why": "That uses V^2^/R with the 10 kV supply. That voltage is not across the cables."
+      },
+      {
+        "id": "o2",
+        "text": "500 W",
+        "why": "I = P/V = 100 000/10 000 = 10 A. Loss = I^2^R = 10^2^ x 5 = 500 W."
+      },
+      {
+        "id": "o3",
+        "text": "50 W",
+        "why": "That is IR = 50 V, the voltage drop on the cables, not the power lost."
+      },
+      {
+        "id": "o4",
+        "text": "5 x 10^4^ W",
+        "why": "That uses 100 A, as if the voltage were 1 kV. 10 kV gives 10 A.",
+        "cast": "units"
+      }
+    ],
+    "answer": "o2",
+    "hint": "Find the current first.",
+    "calc": {
+      "expr": "(100000/10000)**2*5",
+      "value": 500,
+      "unit": "W"
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  }
+]

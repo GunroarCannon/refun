@@ -42,5 +42,174 @@
       "syllabus": "2026-10-07"
     },
     "status": "checked"
+  },
+  {
+    "id": "phy-0141",
+    "subject": "physics",
+    "topic": "P11",
+    "skill": "upthrust",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "A metal block of volume 0.002 m^3^ is completely under water. What is the upthrust on it? (Density of water 1000 kg/m^3^, g = 10 m/s^2^)",
+    "options": [
+      {
+        "id": "o1",
+        "text": "2 N",
+        "why": "That is the mass in kg of the water displaced. Multiply by g for its weight.",
+        "cast": "almost"
+      },
+      {
+        "id": "o2",
+        "text": "20 N",
+        "why": "Upthrust = weight of water displaced = 0.002 x 1000 x 10 = 20 N."
+      },
+      {
+        "id": "o3",
+        "text": "0.2 N",
+        "why": "That divides by g. Weight = mass x g."
+      },
+      {
+        "id": "o4",
+        "text": "It depends on how deep the block is",
+        "why": "Once fully under, it displaces the same water at any depth, so upthrust is the same."
+      }
+    ],
+    "answer": "o2",
+    "hint": "Find the weight of water pushed aside.",
+    "calc": {
+      "expr": "0.002*1000*10",
+      "value": 20,
+      "unit": "N"
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "phy-0142",
+    "subject": "physics",
+    "topic": "P11",
+    "skill": "floating",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "A block of wood floats at rest in water. What is true of the upthrust on it?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "It is less than the weight of the block",
+        "why": "Then the block would sink."
+      },
+      {
+        "id": "o2",
+        "text": "It is greater than the weight of the block",
+        "why": "Then it would rise further out of the water until they balance."
+      },
+      {
+        "id": "o3",
+        "text": "It equals the weight of water the whole block would displace",
+        "why": "Only part of the block is under water, so it displaces less than that."
+      },
+      {
+        "id": "o4",
+        "text": "It equals the weight of the block",
+        "why": "It floats at rest, so the upward and downward forces balance."
+      }
+    ],
+    "answer": "o4",
+    "hint": "It is not moving.",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "phy-0143",
+    "subject": "physics",
+    "topic": "P11",
+    "skill": "relative-density-liquid",
+    "bank": "practice",
+    "difficulty": 3,
+    "stem": "A stone weighs 6.0 N in air, 4.0 N in water and 4.4 N in kerosene. What is the relative density of kerosene?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "0.8",
+        "why": "Loss in kerosene = 1.6 N. Loss in water = 2.0 N. RD = 1.6/2.0 = 0.8."
+      },
+      {
+        "id": "o2",
+        "text": "1.25",
+        "why": "That is upside down. Kerosene's loss goes on top."
+      },
+      {
+        "id": "o3",
+        "text": "1.1",
+        "why": "That divides weights, 4.4/4.0. Use the losses of weight."
+      },
+      {
+        "id": "o4",
+        "text": "0.73",
+        "why": "That is 4.4/6.0, weight in kerosene over weight in air. Use the losses."
+      }
+    ],
+    "answer": "o1",
+    "hint": "Find the loss of weight in each liquid.",
+    "calc": {
+      "expr": "(6-4.4)/(6-4)",
+      "value": 0.8,
+      "unit": ""
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "phy-0144",
+    "subject": "physics",
+    "topic": "P11",
+    "skill": "floating-fraction",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "A block floats in water with three quarters of its volume below the surface. What is the density of the block? (Density of water 1000 kg/m^3^)",
+    "options": [
+      {
+        "id": "o1",
+        "text": "250 kg/m^3^",
+        "why": "That uses the part above the water.",
+        "cast": "skim"
+      },
+      {
+        "id": "o2",
+        "text": "1333 kg/m^3^",
+        "why": "That divides by 3/4. A floating block must be less dense than water."
+      },
+      {
+        "id": "o3",
+        "text": "750 kg/m^3^",
+        "why": "Weight of block = weight of water displaced, so density = 3/4 x 1000 = 750 kg/m^3^."
+      },
+      {
+        "id": "o4",
+        "text": "1000 kg/m^3^",
+        "why": "Only a block that floats fully under the surface has the same density as water."
+      }
+    ],
+    "answer": "o3",
+    "hint": "Fraction under water = block density/water density.",
+    "calc": {
+      "expr": "0.75*1000",
+      "value": 750,
+      "unit": "kg/m^3^"
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
   }
 ]

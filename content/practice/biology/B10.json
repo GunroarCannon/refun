@@ -37,5 +37,157 @@
       "syllabus": "2026-10-07"
     },
     "status": "checked"
+  },
+  {
+    "id": "bio-0138",
+    "subject": "biology",
+    "topic": "B10",
+    "skill": "asexual-reproduction",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "Yeast cells usually reproduce asexually by",
+    "options": [
+      {
+        "id": "o1",
+        "text": "binary fission",
+        "why": "Binary fission, splitting into two equal halves, is how Amoeba and bacteria reproduce.",
+        "cast": "almost"
+      },
+      {
+        "id": "o2",
+        "text": "fragmentation",
+        "why": "Fragmentation, breaking into pieces that each grow, is seen in Spirogyra."
+      },
+      {
+        "id": "o3",
+        "text": "budding",
+        "why": "A small outgrowth forms on the parent cell, grows and breaks off as a new cell."
+      },
+      {
+        "id": "o4",
+        "text": "vegetative propagation",
+        "why": "Vegetative propagation uses plant parts such as stems, tubers and suckers."
+      }
+    ],
+    "answer": "o3",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "bio-0139",
+    "subject": "biology",
+    "topic": "B10",
+    "skill": "flower-parts",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "In a flower, pollen grains are made in the",
+    "options": [
+      {
+        "id": "o1",
+        "text": "stigma",
+        "why": "The stigma receives pollen during pollination. It does not make it.",
+        "cast": "almost"
+      },
+      {
+        "id": "o2",
+        "text": "anther",
+        "why": "The anther is the top of the stamen. Its pollen sacs make pollen grains."
+      },
+      {
+        "id": "o3",
+        "text": "ovary",
+        "why": "The ovary holds the ovules, which contain the egg cells."
+      },
+      {
+        "id": "o4",
+        "text": "filament",
+        "why": "The filament is the stalk that holds up the anther."
+      }
+    ],
+    "answer": "o2",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "bio-0140",
+    "subject": "biology",
+    "topic": "B10",
+    "skill": "double-fertilisation",
+    "bank": "practice",
+    "difficulty": 3,
+    "stem": "In double fertilisation in a flowering plant, one male nucleus fuses with the egg cell. The other fuses with the",
+    "options": [
+      {
+        "id": "o1",
+        "text": "antipodal cells, forming the embryo",
+        "why": "The embryo comes from the fertilised egg. The antipodal cells usually break down."
+      },
+      {
+        "id": "o2",
+        "text": "integuments, forming the testa",
+        "why": "The integuments become the testa without any fertilisation.",
+        "cast": "almost"
+      },
+      {
+        "id": "o3",
+        "text": "synergids, forming the fruit wall",
+        "why": "The fruit wall comes from the ovary wall. The synergids break down."
+      },
+      {
+        "id": "o4",
+        "text": "polar nuclei, forming the endosperm",
+        "why": "The second male nucleus joins the two polar nuclei. That cell grows into the food-storing endosperm."
+      }
+    ],
+    "answer": "o4",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "bio-0141",
+    "subject": "biology",
+    "topic": "B10",
+    "skill": "menstrual-cycle",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "In a regular 28-day menstrual cycle, counting the first day of bleeding as day 1, ovulation usually happens around",
+    "options": [
+      {
+        "id": "o1",
+        "text": "day 1",
+        "why": "Day 1 is the start of menstruation, when the uterus lining is shed."
+      },
+      {
+        "id": "o2",
+        "text": "day 28",
+        "why": "Day 28 is the end of the cycle, just before the next period."
+      },
+      {
+        "id": "o3",
+        "text": "day 14",
+        "why": "The egg is usually released about halfway through a 28-day cycle."
+      },
+      {
+        "id": "o4",
+        "text": "day 5",
+        "why": "Bleeding usually ends around day 5. The egg is released later.",
+        "cast": "almost"
+      }
+    ],
+    "answer": "o3",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
   }
 ]

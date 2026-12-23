@@ -37,5 +37,398 @@
       "syllabus": "2026-12-02"
     },
     "status": "checked"
+  },
+  {
+    "id": "eng-0121",
+    "subject": "english",
+    "topic": "E6",
+    "skill": "synonyms",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "Choose the option nearest in meaning to the word in bold. The principal **commended** the students for their honesty.",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Punished",
+        "why": "That is the opposite of commended.",
+        "cast": "skim"
+      },
+      {
+        "id": "o2",
+        "text": "Recommended",
+        "why": "It looks similar, but to recommend is to suggest someone for something."
+      },
+      {
+        "id": "o3",
+        "text": "Commanded",
+        "why": "It looks similar, but to command is to give an order."
+      },
+      {
+        "id": "o4",
+        "text": "Praised",
+        "why": "To commend is to praise someone formally."
+      }
+    ],
+    "answer": "o4",
+    "hint": "What do you do to someone who was honest?",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-12-02"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "eng-0122",
+    "subject": "english",
+    "topic": "E6",
+    "skill": "synonyms",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "Choose the option nearest in meaning to the word in bold. Tolu gave a **lucid** explanation of the experiment.",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Confusing",
+        "why": "That is the opposite of lucid.",
+        "cast": "skim"
+      },
+      {
+        "id": "o2",
+        "text": "Brief",
+        "why": "An explanation can be lucid and long. Lucid is about clarity, not length."
+      },
+      {
+        "id": "o3",
+        "text": "Clear",
+        "why": "Lucid means clear and easy to understand."
+      },
+      {
+        "id": "o4",
+        "text": "Lucky",
+        "why": "It starts with the same letters, but the meaning is unrelated."
+      }
+    ],
+    "answer": "o3",
+    "hint": "Could the class follow it easily?",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-12-02"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "eng-0123",
+    "subject": "english",
+    "topic": "E6",
+    "skill": "synonyms",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "Choose the option nearest in meaning to the word in bold. The flood caused **extensive** damage to farms in the area.",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Widespread",
+        "why": "Extensive means covering a large area, so widespread fits."
+      },
+      {
+        "id": "o2",
+        "text": "Expensive",
+        "why": "It sounds similar, but expensive is about cost."
+      },
+      {
+        "id": "o3",
+        "text": "Slight",
+        "why": "Slight means small, the opposite of extensive.",
+        "cast": "skim"
+      },
+      {
+        "id": "o4",
+        "text": "Sudden",
+        "why": "Floods can be sudden, but extensive is about size, not speed."
+      }
+    ],
+    "answer": "o1",
+    "hint": "How much of the area was hit?",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-12-02"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "eng-0124",
+    "subject": "english",
+    "topic": "E6",
+    "skill": "synonyms",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "Choose the option nearest in meaning to the word in bold. The noise from the neighbour's generator was **incessant**.",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Loud",
+        "why": "Loud fits the sentence, but incessant is about time, not volume.",
+        "cast": "almost"
+      },
+      {
+        "id": "o2",
+        "text": "Continuous",
+        "why": "Incessant means never stopping, so continuous is the closest."
+      },
+      {
+        "id": "o3",
+        "text": "Occasional",
+        "why": "Occasional means now and then, the opposite of incessant.",
+        "cast": "skim"
+      },
+      {
+        "id": "o4",
+        "text": "Annoying",
+        "why": "Annoying fits the sentence, but it does not mean the same as incessant."
+      }
+    ],
+    "answer": "o2",
+    "hint": "Did it ever stop?",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-12-02"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "eng-0125",
+    "subject": "english",
+    "topic": "E6",
+    "skill": "synonyms",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "Choose the option nearest in meaning to the word in bold. Everyone agreed that the judge was **impartial** throughout the case.",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Biased",
+        "why": "Biased means favouring one side, the opposite.",
+        "cast": "skim"
+      },
+      {
+        "id": "o2",
+        "text": "Incomplete",
+        "why": "That reads \"partial\" as \"part\". Here partial means taking sides.",
+        "cast": "almost"
+      },
+      {
+        "id": "o3",
+        "text": "Unbiased",
+        "why": "Impartial means not favouring either side, which is unbiased."
+      },
+      {
+        "id": "o4",
+        "text": "Strict",
+        "why": "A judge can be strict and still take sides. Strict is not the same."
+      }
+    ],
+    "answer": "o3",
+    "hint": "im- means not. Not partial means not taking sides.",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-12-02"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "eng-0126",
+    "subject": "english",
+    "topic": "E6",
+    "skill": "synonyms",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "Choose the option nearest in meaning to the word in bold. Emeka tried to **conceal** his disappointment from his parents.",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Hide",
+        "why": "To conceal is to hide or keep something from being seen."
+      },
+      {
+        "id": "o2",
+        "text": "Show",
+        "why": "That is the opposite of conceal.",
+        "cast": "skim"
+      },
+      {
+        "id": "o3",
+        "text": "Reduce",
+        "why": "Hiding a feeling does not make it smaller."
+      },
+      {
+        "id": "o4",
+        "text": "Explain",
+        "why": "Explaining it would reveal it, not conceal it."
+      }
+    ],
+    "answer": "o1",
+    "hint": "Did he want them to see it?",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-12-02"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "eng-0127",
+    "subject": "english",
+    "topic": "E6",
+    "skill": "synonyms",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "Choose the option nearest in meaning to the word in bold. The minister's reply was so **ambiguous** that reporters could not tell what he meant.",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Ambitious",
+        "why": "It looks similar, but ambitious means wanting success."
+      },
+      {
+        "id": "o2",
+        "text": "Plain",
+        "why": "Plain means easy to understand, the opposite here.",
+        "cast": "skim"
+      },
+      {
+        "id": "o3",
+        "text": "Lengthy",
+        "why": "A short reply can be ambiguous too. Length is not the point."
+      },
+      {
+        "id": "o4",
+        "text": "Unclear",
+        "why": "Ambiguous means open to more than one meaning, so the meaning is unclear."
+      }
+    ],
+    "answer": "o4",
+    "hint": "The reporters could not tell what he meant.",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-12-02"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "eng-0128",
+    "subject": "english",
+    "topic": "E6",
+    "skill": "synonyms",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "Choose the option nearest in meaning to the word in bold. The farmer's **diligent** work paid off at harvest time.",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Lazy",
+        "why": "Lazy is the opposite of diligent.",
+        "cast": "skim"
+      },
+      {
+        "id": "o2",
+        "text": "Hard-working",
+        "why": "Diligent means careful and hard-working."
+      },
+      {
+        "id": "o3",
+        "text": "Difficult",
+        "why": "Difficult describes the task, not the person doing it."
+      },
+      {
+        "id": "o4",
+        "text": "Lucky",
+        "why": "Luck is not effort. Diligent is about effort."
+      }
+    ],
+    "answer": "o2",
+    "hint": "Work that pays off at harvest.",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-12-02"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "eng-0129",
+    "subject": "english",
+    "topic": "E6",
+    "skill": "synonyms",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "Choose the option nearest in meaning to the word in bold. Prices of foodstuffs **soared** after the rise in fuel prices.",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Fell steadily",
+        "why": "That is the opposite of soared.",
+        "cast": "skim"
+      },
+      {
+        "id": "o2",
+        "text": "Rose sharply",
+        "why": "To soar is to rise quickly to a high level."
+      },
+      {
+        "id": "o3",
+        "text": "Changed slightly",
+        "why": "Soared means a big rise, not a small change.",
+        "cast": "almost"
+      },
+      {
+        "id": "o4",
+        "text": "Stayed the same",
+        "why": "Soared means prices moved, and upward."
+      }
+    ],
+    "answer": "o2",
+    "hint": "Think of a bird soaring into the sky.",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-12-02"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "eng-0130",
+    "subject": "english",
+    "topic": "E6",
+    "skill": "synonyms",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "Choose the option nearest in meaning to the word in bold. The meeting was **adjourned** until Friday because the chairman was ill.",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Cancelled",
+        "why": "Cancelled means it will not happen at all. \"Until Friday\" shows it will continue.",
+        "cast": "almost"
+      },
+      {
+        "id": "o2",
+        "text": "Held",
+        "why": "Held means it took place, which is not what adjourned means."
+      },
+      {
+        "id": "o3",
+        "text": "Announced",
+        "why": "Announcing a meeting is not the same as putting it off."
+      },
+      {
+        "id": "o4",
+        "text": "Postponed",
+        "why": "To adjourn is to stop a meeting and continue it at a later time, so postponed fits."
+      }
+    ],
+    "answer": "o4",
+    "hint": "\"Until Friday\" means it will continue later.",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-12-02"
+    },
+    "status": "checked"
   }
 ]

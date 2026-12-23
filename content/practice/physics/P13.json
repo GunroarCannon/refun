@@ -1,0 +1,171 @@
+[
+  {
+    "id": "phy-0149",
+    "subject": "physics",
+    "topic": "P13",
+    "skill": "linear-expansion",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "A steel rail 20 m long is warmed from 25 °C to 45 °C. Its linear expansivity is 1.2 x 10^-5^ K^-1^. By how much does it lengthen?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "10.8 mm",
+        "why": "That uses 45 °C, not the change of 20 °C."
+      },
+      {
+        "id": "o2",
+        "text": "4.8 mm",
+        "why": "ΔL = αLΔθ = 1.2 x 10^-5^ x 20 x 20 = 4.8 x 10^-3^ m = 4.8 mm."
+      },
+      {
+        "id": "o3",
+        "text": "4.8 m",
+        "why": "The answer is 4.8 x 10^-3^ m, which is 4.8 mm. A rail does not grow by metres.",
+        "cast": "units"
+      },
+      {
+        "id": "o4",
+        "text": "14.4 mm",
+        "why": "That uses 3α, which is for volume. A length uses α."
+      }
+    ],
+    "answer": "o2",
+    "hint": "Use the temperature change.",
+    "calc": {
+      "expr": "1.2e-5*20*(45-25)*1000",
+      "value": 4.8,
+      "unit": "mm"
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "phy-0150",
+    "subject": "physics",
+    "topic": "P13",
+    "skill": "expansivity-relations",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "A metal has a linear expansivity of 2 x 10^-5^ K^-1^. What is its cubic expansivity?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "2 x 10^-5^ K^-1^",
+        "why": "That is the linear expansivity. Volume grows in three directions."
+      },
+      {
+        "id": "o2",
+        "text": "4 x 10^-5^ K^-1^",
+        "why": "That is the area expansivity, β = 2α."
+      },
+      {
+        "id": "o3",
+        "text": "8 x 10^-15^ K^-1^",
+        "why": "That cubes α. The rule is γ = 3α, not α^3^."
+      },
+      {
+        "id": "o4",
+        "text": "6 x 10^-5^ K^-1^",
+        "why": "γ = 3α = 3 x 2 x 10^-5^ = 6 x 10^-5^ K^-1^."
+      }
+    ],
+    "answer": "o4",
+    "hint": "γ = 3α",
+    "calc": {
+      "expr": "3*2e-5",
+      "value": 6e-05,
+      "unit": "K^-1^"
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "phy-0151",
+    "subject": "physics",
+    "topic": "P13",
+    "skill": "water-density",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "At what temperature is water densest?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "4 °C",
+        "why": "Water contracts as it cools to 4 °C, then expands below that. So it is densest at 4 °C."
+      },
+      {
+        "id": "o2",
+        "text": "0 °C",
+        "why": "Water expands as it cools from 4 °C to 0 °C, so it is less dense at 0 °C."
+      },
+      {
+        "id": "o3",
+        "text": "100 °C",
+        "why": "Hot water is less dense, which is why it rises."
+      },
+      {
+        "id": "o4",
+        "text": "4 K",
+        "why": "The temperature is 4 degrees Celsius, not 4 kelvin.",
+        "cast": "units"
+      }
+    ],
+    "answer": "o1",
+    "hint": "Why does ice form on top of a pond?",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "phy-0152",
+    "subject": "physics",
+    "topic": "P13",
+    "skill": "real-and-apparent",
+    "bank": "practice",
+    "difficulty": 3,
+    "stem": "A liquid in a glass flask has an apparent cubic expansivity of 1.8 x 10^-4^ K^-1^. The linear expansivity of the glass is 1 x 10^-5^ K^-1^. What is the real cubic expansivity of the liquid?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "1.9 x 10^-4^ K^-1^",
+        "why": "That adds α. The flask grows in volume, so add 3α."
+      },
+      {
+        "id": "o2",
+        "text": "1.5 x 10^-4^ K^-1^",
+        "why": "That subtracts. The flask expands too, so the real value is larger."
+      },
+      {
+        "id": "o3",
+        "text": "2.1 x 10^-4^ K^-1^",
+        "why": "Real = apparent + cubic expansivity of glass = 1.8 x 10^-4^ + 3 x 10^-5^ = 2.1 x 10^-4^ K^-1^."
+      },
+      {
+        "id": "o4",
+        "text": "2.0 x 10^-4^ K^-1^",
+        "why": "That adds 2α, the area value. Volume needs 3α."
+      }
+    ],
+    "answer": "o3",
+    "hint": "Real = apparent + container.",
+    "calc": {
+      "expr": "1.8e-4+3*1e-5",
+      "value": 0.00021,
+      "unit": "K^-1^"
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  }
+]

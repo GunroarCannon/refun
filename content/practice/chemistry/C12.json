@@ -1,0 +1,196 @@
+[
+  {
+    "id": "chm-0156",
+    "subject": "chemistry",
+    "topic": "C12",
+    "skill": "exothermic-sign",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "A reaction gives out heat to its surroundings. Which is true?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "ΔH is positive",
+        "why": "A positive ΔH means heat is taken in. That is endothermic."
+      },
+      {
+        "id": "o2",
+        "text": "ΔH is negative",
+        "why": "Heat leaves the system, so the products have less energy than the reactants and ΔH is negative."
+      },
+      {
+        "id": "o3",
+        "text": "The products have more energy than the reactants",
+        "why": "If heat is given out, the products must hold less energy, not more."
+      },
+      {
+        "id": "o4",
+        "text": "The surroundings get colder",
+        "why": "The surroundings take in the heat, so they get warmer."
+      }
+    ],
+    "answer": "o2",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "chm-0157",
+    "subject": "chemistry",
+    "topic": "C12",
+    "skill": "gibbs-free-energy",
+    "bank": "practice",
+    "difficulty": 3,
+    "stem": "For a reaction, ΔH = -40 kJ/mol and ΔS = -100 J/(mol K). What is ΔG at 300 K?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "29 960 kJ/mol",
+        "why": "ΔS was left in joules while ΔH is in kilojoules. Convert ΔS to kJ first.",
+        "cast": "units"
+      },
+      {
+        "id": "o2",
+        "text": "-10 kJ/mol",
+        "why": "Change ΔS to -0.1 kJ/(mol K). ΔG = ΔH - TΔS = -40 - 300(-0.1) = -40 + 30 = -10 kJ/mol."
+      },
+      {
+        "id": "o3",
+        "text": "-70 kJ/mol",
+        "why": "The sign slipped. Minus a negative TΔS adds 30, it does not subtract it."
+      },
+      {
+        "id": "o4",
+        "text": "-40 kJ/mol",
+        "why": "That is ΔH alone. The TΔS term still has to be subtracted.",
+        "cast": "almost"
+      }
+    ],
+    "answer": "o2",
+    "hint": "Make the units of ΔH and ΔS match first.",
+    "calc": {
+      "expr": "-40 - 300*(-100/1000)",
+      "value": -10,
+      "unit": "kJ/mol"
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "chm-0158",
+    "subject": "chemistry",
+    "topic": "C12",
+    "skill": "spontaneity",
+    "bank": "practice",
+    "difficulty": 3,
+    "stem": "A reaction has a positive ΔH and a positive ΔS. When will it happen on its own?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "At all temperatures",
+        "why": "At low temperature TΔS is small, so ΔG stays positive and the reaction does not go."
+      },
+      {
+        "id": "o2",
+        "text": "Never",
+        "why": "A large enough temperature makes TΔS beat ΔH, so it can happen."
+      },
+      {
+        "id": "o3",
+        "text": "Only at low temperatures",
+        "why": "This has it backwards. Low temperature makes TΔS too small to win.",
+        "cast": "skim"
+      },
+      {
+        "id": "o4",
+        "text": "At high temperatures",
+        "why": "ΔG = ΔH - TΔS becomes negative once TΔS is larger than ΔH, which needs a high enough T."
+      }
+    ],
+    "answer": "o4",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "chm-0159",
+    "subject": "chemistry",
+    "topic": "C12",
+    "skill": "entropy",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "Which change gives the largest increase in entropy?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Solid iodine turning into iodine vapour",
+        "why": "Going from an ordered solid straight to a gas spreads the particles out greatly, so disorder rises most."
+      },
+      {
+        "id": "o2",
+        "text": "Water freezing into ice",
+        "why": "Freezing puts molecules into an ordered pattern, so entropy falls."
+      },
+      {
+        "id": "o3",
+        "text": "Steam condensing into water",
+        "why": "Gas to liquid reduces disorder, so entropy falls."
+      },
+      {
+        "id": "o4",
+        "text": "Ammonia gas dissolving in water",
+        "why": "A gas being taken into solution loses freedom of movement, so entropy falls."
+      }
+    ],
+    "answer": "o1",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "chm-0160",
+    "subject": "chemistry",
+    "topic": "C12",
+    "skill": "bond-energy",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "Which statement about bond energies is correct?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Breaking bonds gives out energy",
+        "why": "Breaking any bond needs energy. Fuels release energy because the new bonds formed are stronger."
+      },
+      {
+        "id": "o2",
+        "text": "Breaking and making bonds each take in energy",
+        "why": "If both took in energy, no reaction could ever be exothermic."
+      },
+      {
+        "id": "o3",
+        "text": "Breaking bonds takes in energy; making bonds gives it out",
+        "why": "Energy is needed to pull atoms apart. The same energy is released when they bond. ΔH is the balance of the two."
+      },
+      {
+        "id": "o4",
+        "text": "Breaking and making bonds each give out energy",
+        "why": "Breaking a bond always needs energy put in."
+      }
+    ],
+    "answer": "o3",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  }
+]

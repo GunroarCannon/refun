@@ -1,0 +1,161 @@
+[
+  {
+    "id": "phy-0253",
+    "subject": "physics",
+    "topic": "P39",
+    "skill": "energy-bands",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "How does a semiconductor differ from an insulator?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Its forbidden gap is very large",
+        "why": "That describes an insulator.",
+        "cast": "skim"
+      },
+      {
+        "id": "o2",
+        "text": "Its forbidden gap is small",
+        "why": "A small gap lets some electrons jump to the conduction band at room temperature."
+      },
+      {
+        "id": "o3",
+        "text": "It has no forbidden gap at all",
+        "why": "That describes a metal, where the bands overlap."
+      },
+      {
+        "id": "o4",
+        "text": "Its valence band is completely empty",
+        "why": "The valence band holds the bound electrons. It is not empty in any of these."
+      }
+    ],
+    "answer": "o2",
+    "hint": "Think about the gap between the bands.",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "phy-0254",
+    "subject": "physics",
+    "topic": "P39",
+    "skill": "n-type",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "Pure silicon is doped with phosphorus, which has five outer electrons, to make n-type material. What is true of the n-type material?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "It carries an overall negative charge",
+        "why": "The n means the carriers are negative electrons. The material itself stays neutral."
+      },
+      {
+        "id": "o2",
+        "text": "Holes are its majority carriers",
+        "why": "That is p-type material."
+      },
+      {
+        "id": "o3",
+        "text": "It has fewer free electrons than pure silicon",
+        "why": "It has more free electrons, from the phosphorus."
+      },
+      {
+        "id": "o4",
+        "text": "It is neutral overall",
+        "why": "Each phosphorus atom brings an extra electron and an extra proton, so the charges balance."
+      }
+    ],
+    "answer": "o4",
+    "hint": "Count the protons too.",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "phy-0255",
+    "subject": "physics",
+    "topic": "P39",
+    "skill": "diode-use",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "What is a p-n junction diode mainly used for in a power supply?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Changing a.c. into d.c.",
+        "why": "A diode lets current through one way only, so it rectifies a.c."
+      },
+      {
+        "id": "o2",
+        "text": "Amplifying a weak signal",
+        "why": "That is what a transistor does."
+      },
+      {
+        "id": "o3",
+        "text": "Stepping the voltage up",
+        "why": "That is what a transformer does."
+      },
+      {
+        "id": "o4",
+        "text": "Storing electric charge",
+        "why": "That is what a capacitor does."
+      }
+    ],
+    "answer": "o1",
+    "hint": "Current flows one way only.",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "phy-0256",
+    "subject": "physics",
+    "topic": "P39",
+    "skill": "transistor-gain",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "A transistor has a current gain of 100. The base current is 50 μA. What is the collector current?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "0.5 μA",
+        "why": "That divides by the gain. The collector current is larger."
+      },
+      {
+        "id": "o2",
+        "text": "150 μA",
+        "why": "That adds the gain. Multiply."
+      },
+      {
+        "id": "o3",
+        "text": "5 mA",
+        "why": "I~c~ = gain x I~b~ = 100 x 50 μA = 5000 μA = 5 mA."
+      },
+      {
+        "id": "o4",
+        "text": "5 A",
+        "why": "5000 μA is 5 mA, not 5 A.",
+        "cast": "units"
+      }
+    ],
+    "answer": "o3",
+    "hint": "I~c~ = gain x I~b~",
+    "calc": {
+      "expr": "50e-6*100*1000",
+      "value": 5,
+      "unit": "mA"
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  }
+]

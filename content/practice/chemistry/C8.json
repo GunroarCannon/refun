@@ -1,0 +1,187 @@
+[
+  {
+    "id": "chm-0136",
+    "subject": "chemistry",
+    "topic": "C8",
+    "skill": "ozone-depletion",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "Damage to the ozone layer is mainly caused by",
+    "options": [
+      {
+        "id": "o1",
+        "text": "carbon(IV) oxide",
+        "why": "Carbon(IV) oxide is the main cause of global warming. That is a different problem from the ozone layer."
+      },
+      {
+        "id": "o2",
+        "text": "sulphur(IV) oxide",
+        "why": "Sulphur(IV) oxide causes acid rain."
+      },
+      {
+        "id": "o3",
+        "text": "chlorofluorocarbons (CFCs)",
+        "why": "Chlorine from CFCs in the upper atmosphere breaks down ozone, letting more ultraviolet light reach the ground."
+      },
+      {
+        "id": "o4",
+        "text": "carbon(II) oxide",
+        "why": "Carbon(II) oxide is poisonous to breathe but does not attack the ozone layer."
+      }
+    ],
+    "answer": "o3",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "chm-0137",
+    "subject": "chemistry",
+    "topic": "C8",
+    "skill": "carbon-monoxide",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "Running a petrol generator inside a closed room during a power cut is dangerous mainly because its carbon(II) oxide",
+    "options": [
+      {
+        "id": "o1",
+        "text": "causes acid rain inside the room",
+        "why": "Carbon(II) oxide is a neutral oxide. Acid rain comes from oxides of sulphur and nitrogen."
+      },
+      {
+        "id": "o2",
+        "text": "destroys the ozone in the room",
+        "why": "Ozone damage is caused by CFCs high in the atmosphere. It is not the danger here."
+      },
+      {
+        "id": "o3",
+        "text": "binds to haemoglobin and stops the blood carrying oxygen",
+        "why": "Carbon(II) oxide is colourless and odourless. It binds to haemoglobin far more strongly than oxygen does."
+      },
+      {
+        "id": "o4",
+        "text": "makes the room too hot",
+        "why": "The generator gives out heat, but the deadly part is the poison in its fumes."
+      }
+    ],
+    "answer": "o3",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "chm-0138",
+    "subject": "chemistry",
+    "topic": "C8",
+    "skill": "acid-rain",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "Burning fuels that contain sulphur gives a gas that causes acid rain. Which gas is it?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Sulphur(IV) oxide",
+        "why": "Sulphur burns to SO~2~, which dissolves in rainwater and is oxidised to form acids."
+      },
+      {
+        "id": "o2",
+        "text": "Carbon(II) oxide",
+        "why": "Carbon(II) oxide is a neutral oxide and does not make rain acidic."
+      },
+      {
+        "id": "o3",
+        "text": "Methane",
+        "why": "Methane adds to global warming but does not form acid rain."
+      },
+      {
+        "id": "o4",
+        "text": "Chlorofluorocarbons",
+        "why": "CFCs damage the ozone layer. They are not formed by burning fuels."
+      }
+    ],
+    "answer": "o1",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "chm-0139",
+    "subject": "chemistry",
+    "topic": "C8",
+    "skill": "biodegradable",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "Which waste from a market stall is biodegradable?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "A polythene bag",
+        "why": "Polythene is a plastic that microorganisms cannot break down. It stays for many years."
+      },
+      {
+        "id": "o2",
+        "text": "A glass bottle",
+        "why": "Glass does not rot. It can be recycled but it is not biodegradable."
+      },
+      {
+        "id": "o3",
+        "text": "An empty plastic water sachet",
+        "why": "Sachets are made of plastic, which microorganisms do not break down."
+      },
+      {
+        "id": "o4",
+        "text": "Yam peels",
+        "why": "Plant material is broken down by bacteria and fungi, so it rots away naturally."
+      }
+    ],
+    "answer": "o4",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "chm-0140",
+    "subject": "chemistry",
+    "topic": "C8",
+    "skill": "water-pollution",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "Untreated sewage poured into a stream lowers the oxygen dissolved in the water. Why?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Plants on the sewage take in oxygen to photosynthesise",
+        "why": "Photosynthesis gives out oxygen in light. It does not use it up."
+      },
+      {
+        "id": "o2",
+        "text": "Microorganisms feeding on the sewage use up the oxygen",
+        "why": "Bacteria that break down sewage respire, using dissolved oxygen faster than it can be replaced."
+      },
+      {
+        "id": "o3",
+        "text": "Sewage is heavier than water and pushes the oxygen out",
+        "why": "Dissolved oxygen is not pushed out by weight. Its loss comes from respiration."
+      },
+      {
+        "id": "o4",
+        "text": "Sewage turns the dissolved oxygen into ozone",
+        "why": "Ozone is not formed this way in streams. The oxygen is used in respiration."
+      }
+    ],
+    "answer": "o2",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  }
+]

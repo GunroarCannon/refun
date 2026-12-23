@@ -37,5 +37,190 @@
       "syllabus": "2026-10-07"
     },
     "status": "checked"
+  },
+  {
+    "id": "chm-0126",
+    "subject": "chemistry",
+    "topic": "C6",
+    "skill": "temporary-hardness",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "Boiling removes temporary hardness from water because it",
+    "options": [
+      {
+        "id": "o1",
+        "text": "kills the germs in the water",
+        "why": "Boiling does kill germs, but germs do not cause hardness."
+      },
+      {
+        "id": "o2",
+        "text": "decomposes calcium tetraoxosulphate(VI)",
+        "why": "Calcium tetraoxosulphate(VI) causes permanent hardness, which boiling cannot remove."
+      },
+      {
+        "id": "o3",
+        "text": "evaporates the calcium ions",
+        "why": "Ions do not boil off. They stay behind when water evaporates."
+      },
+      {
+        "id": "o4",
+        "text": "turns calcium hydrogentrioxocarbonate(IV) into insoluble calcium trioxocarbonate(IV)",
+        "why": "Ca(HCO~3~)~2~ → CaCO~3~ + H~2~O + CO~2~. The calcium leaves as a solid, which is the fur in kettles."
+      }
+    ],
+    "answer": "o4",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "chm-0127",
+    "subject": "chemistry",
+    "topic": "C6",
+    "skill": "deliquescence",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "Pellets of sodium hydroxide left open in a humid room take in water from the air and become a solution. The pellets are",
+    "options": [
+      {
+        "id": "o1",
+        "text": "deliquescent",
+        "why": "A deliquescent substance takes in so much water from the air that it dissolves in it."
+      },
+      {
+        "id": "o2",
+        "text": "hygroscopic",
+        "why": "A hygroscopic substance takes in water but does not dissolve to form a solution."
+      },
+      {
+        "id": "o3",
+        "text": "efflorescent",
+        "why": "Efflorescent crystals lose water to the air. These pellets gained water."
+      },
+      {
+        "id": "o4",
+        "text": "anhydrous",
+        "why": "Anhydrous only means without water. It does not describe taking in water and dissolving."
+      }
+    ],
+    "answer": "o1",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "chm-0128",
+    "subject": "chemistry",
+    "topic": "C6",
+    "skill": "efflorescence",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "Washing soda crystals, Na~2~CO~3~.10H~2~O, left in the open slowly lose water and turn into a white powder. This is called",
+    "options": [
+      {
+        "id": "o1",
+        "text": "deliquescence",
+        "why": "Deliquescent substances gain water from the air until they dissolve. These crystals lost water."
+      },
+      {
+        "id": "o2",
+        "text": "sublimation",
+        "why": "Sublimation is a solid turning straight into a gas. Here only water leaves the crystals."
+      },
+      {
+        "id": "o3",
+        "text": "efflorescence",
+        "why": "Efflorescent crystals give up some of their water of crystallisation to the air."
+      },
+      {
+        "id": "o4",
+        "text": "hydrolysis",
+        "why": "Hydrolysis is a reaction with water. Here water is simply lost to the air."
+      }
+    ],
+    "answer": "o3",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "chm-0129",
+    "subject": "chemistry",
+    "topic": "C6",
+    "skill": "water-treatment",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "Why is chlorine added at the end of town water treatment?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "To make fine mud particles clump and settle",
+        "why": "That is the job of alum, added earlier in the process."
+      },
+      {
+        "id": "o2",
+        "text": "To remove hardness",
+        "why": "Chlorine does not remove calcium or magnesium ions."
+      },
+      {
+        "id": "o3",
+        "text": "To kill germs",
+        "why": "Chlorine kills the bacteria that cause water-borne diseases like cholera and typhoid."
+      },
+      {
+        "id": "o4",
+        "text": "To remove all dissolved salts",
+        "why": "Town water still contains dissolved salts. Chlorine is there to disinfect it."
+      }
+    ],
+    "answer": "o3",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "chm-0130",
+    "subject": "chemistry",
+    "topic": "C6",
+    "skill": "removing-hardness",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "Which treatment removes **both** temporary and permanent hardness?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Adding washing soda, sodium trioxocarbonate(IV)",
+        "why": "It turns the calcium and magnesium ions into insoluble trioxocarbonates(IV), whichever salt they came from."
+      },
+      {
+        "id": "o2",
+        "text": "Boiling",
+        "why": "Boiling removes only temporary hardness. Tetraoxosulphates(VI) are not affected."
+      },
+      {
+        "id": "o3",
+        "text": "Adding slaked lime",
+        "why": "Slaked lime, in Clark's method, removes only temporary hardness."
+      },
+      {
+        "id": "o4",
+        "text": "Filtering",
+        "why": "The ions that cause hardness are dissolved, so they pass through any filter."
+      }
+    ],
+    "answer": "o1",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
   }
 ]

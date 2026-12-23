@@ -1,0 +1,156 @@
+[
+  {
+    "id": "phy-0169",
+    "subject": "physics",
+    "topic": "P18",
+    "skill": "cohesion-adhesion",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "Water rises up a narrow glass tube. Why?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Water's cohesion is stronger than its adhesion to glass",
+        "why": "That is the case for mercury, which is pushed down.",
+        "cast": "skim"
+      },
+      {
+        "id": "o2",
+        "text": "Water is less dense than mercury, so it floats up",
+        "why": "Density does not make liquid climb a tube."
+      },
+      {
+        "id": "o3",
+        "text": "Water's adhesion to glass is stronger than its cohesion",
+        "why": "Water is pulled to the glass more than to itself, so it climbs the walls."
+      },
+      {
+        "id": "o4",
+        "text": "Air pressure is lower inside the narrow tube than outside",
+        "why": "The air pressure is the same inside and out."
+      }
+    ],
+    "answer": "o3",
+    "hint": "Adhesion: different molecules. Cohesion: same molecules.",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "phy-0170",
+    "subject": "physics",
+    "topic": "P18",
+    "skill": "brownian-motion",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "Under a microscope, pollen grains in water move in jerky, random paths. This shows that",
+    "options": [
+      {
+        "id": "o1",
+        "text": "the water molecules are moving and hitting the grains",
+        "why": "Uneven hits from moving water molecules push the grains about."
+      },
+      {
+        "id": "o2",
+        "text": "the pollen grains are alive and swimming",
+        "why": "Dead grains and dust show the same motion."
+      },
+      {
+        "id": "o3",
+        "text": "convection currents in the water carry the grains along",
+        "why": "Currents would carry grains together in one direction, not randomly."
+      },
+      {
+        "id": "o4",
+        "text": "the grains are attracting one another",
+        "why": "Attraction would pull grains into clumps, not jiggle them."
+      }
+    ],
+    "answer": "o1",
+    "hint": "What is too small to see but still moving?",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "phy-0171",
+    "subject": "physics",
+    "topic": "P18",
+    "skill": "kinetic-theory",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "By the kinetic theory, why does a gas in a sealed container exert more pressure when heated?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "The molecules expand and press against the walls more",
+        "why": "The molecules do not get bigger. They get faster."
+      },
+      {
+        "id": "o2",
+        "text": "Heat makes more molecules, so more of them hit the walls",
+        "why": "The container is sealed, so the number of molecules is fixed."
+      },
+      {
+        "id": "o3",
+        "text": "The molecules attract the walls more strongly",
+        "why": "Pressure comes from collisions, not attraction."
+      },
+      {
+        "id": "o4",
+        "text": "Faster molecules hit the walls harder and more often",
+        "why": "Heating raises the speed of the molecules, so they strike the walls with more force, more often."
+      }
+    ],
+    "answer": "o4",
+    "hint": "What does temperature do to molecular speed?",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "phy-0172",
+    "subject": "physics",
+    "topic": "P18",
+    "skill": "surface-tension",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "A steel needle floats on clean water but sinks when soap is added. Why?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Soap raises the surface tension of the water",
+        "why": "Raising it would hold the needle up more strongly.",
+        "cast": "skim"
+      },
+      {
+        "id": "o2",
+        "text": "Soap lowers the surface tension of the water",
+        "why": "The surface skin held the needle up. Soap weakens it, so the needle sinks."
+      },
+      {
+        "id": "o3",
+        "text": "Soap makes the water less dense, so upthrust falls",
+        "why": "The needle was held up by surface tension, not upthrust."
+      },
+      {
+        "id": "o4",
+        "text": "Soap makes the needle heavier",
+        "why": "The needle's weight does not change."
+      }
+    ],
+    "answer": "o2",
+    "hint": "What held the needle up?",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  }
+]

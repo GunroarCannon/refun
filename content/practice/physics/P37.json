@@ -1,0 +1,167 @@
+[
+  {
+    "id": "phy-0245",
+    "subject": "physics",
+    "topic": "P37",
+    "skill": "faradays-first-law",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "A current of 2 A flows for 10 minutes through copper(II) tetraoxosulphate(VI) solution. The electrochemical equivalent of copper is 3.3 x 10^-7^ kg/C. What mass of copper is deposited?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "6.6 x 10^-6^ kg",
+        "why": "The time was left in minutes. 10 min = 600 s.",
+        "cast": "units"
+      },
+      {
+        "id": "o2",
+        "text": "3.96 x 10^-4^ kg",
+        "why": "m = ZIt = 3.3 x 10^-7^ x 2 x 600 = 3.96 x 10^-4^ kg."
+      },
+      {
+        "id": "o3",
+        "text": "1.98 x 10^-4^ kg",
+        "why": "The current was left out. m = ZIt."
+      },
+      {
+        "id": "o4",
+        "text": "3.96 x 10^-4^ g",
+        "why": "The number is right, but Z is in kg/C, so the mass is in kilograms.",
+        "cast": "units"
+      }
+    ],
+    "answer": "o2",
+    "hint": "Change minutes to seconds.",
+    "calc": {
+      "expr": "3.3e-7*2*10*60",
+      "value": 0.000396,
+      "unit": "kg"
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "phy-0246",
+    "subject": "physics",
+    "topic": "P37",
+    "skill": "electroplating",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "To electroplate a spoon with silver, the spoon should be",
+    "options": [
+      {
+        "id": "o1",
+        "text": "the anode, in a solution of a silver salt",
+        "why": "Silver ions go to the cathode. The silver anode is the one that dissolves."
+      },
+      {
+        "id": "o2",
+        "text": "the cathode, in pure distilled water",
+        "why": "Pure water hardly conducts and has no silver ions."
+      },
+      {
+        "id": "o3",
+        "text": "the anode, in dilute tetraoxosulphate(VI) acid",
+        "why": "There is no silver in this solution, and the spoon must be the cathode."
+      },
+      {
+        "id": "o4",
+        "text": "the cathode, in a solution of a silver salt",
+        "why": "Positive silver ions are drawn to the cathode, where they gain electrons and coat it."
+      }
+    ],
+    "answer": "o4",
+    "hint": "Which electrode do positive ions go to?",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "phy-0247",
+    "subject": "physics",
+    "topic": "P37",
+    "skill": "faradays-second-law",
+    "bank": "practice",
+    "difficulty": 3,
+    "stem": "For how long must a current of 5 A flow to deposit 0.1 mol of copper from Cu^2+^ ions? (F = 96500 C/mol)",
+    "options": [
+      {
+        "id": "o1",
+        "text": "3860 s",
+        "why": "Each Cu^2+^ needs 2 electrons: Q = 0.1 x 2 x 96500 = 19 300 C. t = Q/I = 19 300/5 = 3860 s."
+      },
+      {
+        "id": "o2",
+        "text": "1930 s",
+        "why": "That forgets the 2. Each Cu^2+^ ion needs two electrons."
+      },
+      {
+        "id": "o3",
+        "text": "64.3 s",
+        "why": "3860 s is 64.3 minutes. The unit was changed but not the label.",
+        "cast": "units"
+      },
+      {
+        "id": "o4",
+        "text": "9.65 x 10^4^ s",
+        "why": "That multiplies the charge by the current. t = Q/I."
+      }
+    ],
+    "answer": "o1",
+    "hint": "How many moles of electrons are needed?",
+    "calc": {
+      "expr": "0.1*2*96500/5",
+      "value": 3860,
+      "unit": "s"
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "phy-0248",
+    "subject": "physics",
+    "topic": "P37",
+    "skill": "gas-discharge",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "For a gas in a discharge tube to conduct electricity, which conditions help most?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "High pressure and high voltage",
+        "why": "At high pressure, ions collide too often to gain enough energy."
+      },
+      {
+        "id": "o2",
+        "text": "Low pressure and low voltage",
+        "why": "A low voltage does not give the ions enough energy."
+      },
+      {
+        "id": "o3",
+        "text": "Low pressure and high voltage",
+        "why": "At low pressure, ions travel further between collisions, and a high voltage gives them enough energy to ionise more atoms."
+      },
+      {
+        "id": "o4",
+        "text": "High pressure and low voltage",
+        "why": "Neither condition helps a gas conduct."
+      }
+    ],
+    "answer": "o3",
+    "hint": "Ions need room to speed up.",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  }
+]

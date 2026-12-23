@@ -1,0 +1,190 @@
+[
+  {
+    "id": "chm-0101",
+    "subject": "chemistry",
+    "topic": "C1",
+    "skill": "crystallisation",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "Which method gives well-shaped crystals of hydrated copper(II) tetraoxosulphate(VI) from its solution?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Evaporation to dryness",
+        "why": "Heating to dryness drives off the water of crystallisation, leaving a white powder instead of blue crystals."
+      },
+      {
+        "id": "o2",
+        "text": "Crystallisation",
+        "why": "Heat the solution until it is saturated, then let it cool. Crystals form with their water of crystallisation kept."
+      },
+      {
+        "id": "o3",
+        "text": "Simple distillation",
+        "why": "Distillation collects the water. It is used when the liquid is wanted, not the solid."
+      },
+      {
+        "id": "o4",
+        "text": "Filtration",
+        "why": "The salt is dissolved, so it passes straight through the filter paper with the water."
+      }
+    ],
+    "answer": "o2",
+    "hint": "Hydrated crystals contain water. Which method keeps it?",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "chm-0102",
+    "subject": "chemistry",
+    "topic": "C1",
+    "skill": "sublimation",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "Which method separates a mixture of iodine crystals and sand?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Filtration",
+        "why": "Both are solids and neither dissolves well in water, so filtration cannot split them."
+      },
+      {
+        "id": "o2",
+        "text": "Fractional distillation",
+        "why": "That separates liquids that mix, using their boiling points. Neither substance here is a liquid."
+      },
+      {
+        "id": "o3",
+        "text": "Using a separating funnel",
+        "why": "A separating funnel splits two liquids that do not mix, like kerosene and water."
+      },
+      {
+        "id": "o4",
+        "text": "Sublimation",
+        "why": "On gentle heating iodine turns straight to vapour and collects as solid on a cold surface. Sand stays behind."
+      }
+    ],
+    "answer": "o4",
+    "hint": "One of the two solids turns to vapour without melting.",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "chm-0103",
+    "subject": "chemistry",
+    "topic": "C1",
+    "skill": "fractional-distillation",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "Fractional distillation can separate ethanol from water. Which difference between the two liquids makes this possible?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Their boiling points",
+        "why": "Ethanol boils at about 78 °C and water at 100 °C, so ethanol vapour rises up the column and distils over first."
+      },
+      {
+        "id": "o2",
+        "text": "Their densities",
+        "why": "Density matters when liquids do not mix and form layers, as in a separating funnel. Ethanol and water mix completely."
+      },
+      {
+        "id": "o3",
+        "text": "Their solubility in each other",
+        "why": "They dissolve in each other in any amount. That is exactly why a simple separating funnel will not work."
+      },
+      {
+        "id": "o4",
+        "text": "Their melting points",
+        "why": "Distillation boils liquids and condenses them. Melting points do not come into it."
+      }
+    ],
+    "answer": "o1",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "chm-0104",
+    "subject": "chemistry",
+    "topic": "C1",
+    "skill": "chromatography",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "A spot of black ink on filter paper gives three different coloured spots after water has soaked up the paper. What does this show about the ink?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "It is a pure compound",
+        "why": "A pure substance gives a single spot. Three spots means more than one substance."
+      },
+      {
+        "id": "o2",
+        "text": "It is made of three elements",
+        "why": "Chromatography separates substances in a mixture. It does not break compounds into elements."
+      },
+      {
+        "id": "o3",
+        "text": "It is a mixture of at least three dyes",
+        "why": "Each dye moves at its own speed, depending on how well it dissolves in the solvent and sticks to the paper, so they spread apart."
+      },
+      {
+        "id": "o4",
+        "text": "Water reacted with the ink to make three new substances",
+        "why": "Chromatography is a physical separation. The dyes were already there and have only been spread apart."
+      }
+    ],
+    "answer": "o3",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "chm-0105",
+    "subject": "chemistry",
+    "topic": "C1",
+    "skill": "purity-tests",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "A pure compound melts sharply at 121 °C. A sample of it starts melting at 112 °C and is fully melted only at 118 °C. What does this show?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "The sample is pure, because it melts below 121 °C",
+        "why": "Melting lower than the true value is a sign of impurity, not purity."
+      },
+      {
+        "id": "o2",
+        "text": "Impurities have raised its melting point",
+        "why": "Impurities lower a melting point. They raise a boiling point."
+      },
+      {
+        "id": "o3",
+        "text": "The sample is impure",
+        "why": "Impurities lower the melting point and make a solid melt over a range instead of at one sharp temperature."
+      },
+      {
+        "id": "o4",
+        "text": "It is a different pure compound",
+        "why": "A different pure compound would still melt sharply. Melting over a 6 °C range points to a mixture."
+      }
+    ],
+    "answer": "o3",
+    "hint": "What does a range, instead of one temperature, suggest?",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  }
+]

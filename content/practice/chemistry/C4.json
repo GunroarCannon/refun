@@ -36,5 +36,198 @@
       "syllabus": "2026-10-07"
     },
     "status": "checked"
+  },
+  {
+    "id": "chm-0116",
+    "subject": "chemistry",
+    "topic": "C4",
+    "skill": "ion-configuration",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "What is the electron configuration of the magnesium ion, Mg^2+^? (Mg = 12)",
+    "options": [
+      {
+        "id": "o1",
+        "text": "2,8,2",
+        "why": "That is the neutral atom. The 2+ charge means two electrons have gone.",
+        "cast": "skim"
+      },
+      {
+        "id": "o2",
+        "text": "2,8",
+        "why": "A magnesium atom is 2,8,2. Losing two electrons to form Mg^2+^ leaves 2,8."
+      },
+      {
+        "id": "o3",
+        "text": "2,8,4",
+        "why": "That adds two electrons. A positive ion forms by losing electrons, not gaining them."
+      },
+      {
+        "id": "o4",
+        "text": "2,8,1",
+        "why": "Only one electron was removed. A 2+ charge needs two removed."
+      }
+    ],
+    "answer": "o2",
+    "hint": "Start from the atom, then take away electrons for the positive charge.",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "chm-0117",
+    "subject": "chemistry",
+    "topic": "C4",
+    "skill": "periodic-trends",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "Which statement about first ionisation energy is correct?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "It increases down a group",
+        "why": "Down a group the outer electron is further from the nucleus and better shielded, so it is easier to remove."
+      },
+      {
+        "id": "o2",
+        "text": "It generally increases across a period",
+        "why": "Across a period the nuclear charge rises while the outer shell stays the same, so electrons are held more tightly."
+      },
+      {
+        "id": "o3",
+        "text": "It is highest for group 1 metals",
+        "why": "Group 1 metals lose their single outer electron easily. They have the lowest values in each period."
+      },
+      {
+        "id": "o4",
+        "text": "It generally decreases across a period",
+        "why": "This has the trend backwards. Electrons get harder to remove from left to right.",
+        "cast": "skim"
+      }
+    ],
+    "answer": "o2",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "chm-0118",
+    "subject": "chemistry",
+    "topic": "C4",
+    "skill": "bond-types",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "Which of these contains a coordinate (dative) covalent bond?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Sodium chloride, NaCl",
+        "why": "Sodium chloride is held by ionic bonds only. No shared electron pairs."
+      },
+      {
+        "id": "o2",
+        "text": "Methane, CH~4~",
+        "why": "Each C-H bond in methane is an ordinary covalent bond, with one electron from each atom."
+      },
+      {
+        "id": "o3",
+        "text": "Water, H~2~O",
+        "why": "Water has lone pairs, but in water itself they are not used to bond. Its O-H bonds are ordinary covalent bonds."
+      },
+      {
+        "id": "o4",
+        "text": "Ammonium chloride, NH~4~Cl",
+        "why": "In NH~4~^+^ the nitrogen gives both electrons of its lone pair to bond with H^+^. That bond is dative."
+      }
+    ],
+    "answer": "o4",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "chm-0119",
+    "subject": "chemistry",
+    "topic": "C4",
+    "skill": "molecular-shapes",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "What is the shape of a methane, CH~4~, molecule?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Tetrahedral",
+        "why": "Four bonding pairs around carbon repel each other equally and spread out to 109.5° apart in three dimensions."
+      },
+      {
+        "id": "o2",
+        "text": "Square planar",
+        "why": "That is how methane is often drawn on flat paper. In space the bonds spread out further, to 109.5°."
+      },
+      {
+        "id": "o3",
+        "text": "Pyramidal",
+        "why": "Ammonia is pyramidal because nitrogen has a lone pair. Carbon in methane has none."
+      },
+      {
+        "id": "o4",
+        "text": "Linear",
+        "why": "Linear molecules, like carbon(IV) oxide, have only two groups around the centre atom."
+      }
+    ],
+    "answer": "o1",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "chm-0120",
+    "subject": "chemistry",
+    "topic": "C4",
+    "skill": "nuclear-equations",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "Radium-226, atomic number 88, decays by giving out an alpha particle. What is the atomic number of the nucleus formed?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "84",
+        "why": "That subtracts 4, which is the change in mass number. The atomic number falls by 2."
+      },
+      {
+        "id": "o2",
+        "text": "88",
+        "why": "Losing an alpha particle removes protons, so the atomic number must change."
+      },
+      {
+        "id": "o3",
+        "text": "86",
+        "why": "An alpha particle is a helium nucleus, ^4^~2~He. It takes away 2 protons, so 88 - 2 = 86. The mass number falls by 4."
+      },
+      {
+        "id": "o4",
+        "text": "89",
+        "why": "Atomic number goes up by one in beta decay. Alpha decay lowers it by two."
+      }
+    ],
+    "answer": "o3",
+    "calc": {
+      "expr": "88-2",
+      "value": 86,
+      "unit": ""
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
   }
 ]

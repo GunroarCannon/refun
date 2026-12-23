@@ -1,0 +1,169 @@
+[
+  {
+    "id": "phy-0177",
+    "subject": "physics",
+    "topic": "P20",
+    "skill": "wave-equation",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "A wave has a frequency of 50 Hz and a wavelength of 0.4 m. What is its speed?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "125 m/s",
+        "why": "That divides f by λ. v = fλ."
+      },
+      {
+        "id": "o2",
+        "text": "0.008 m/s",
+        "why": "That divides λ by f. v = fλ."
+      },
+      {
+        "id": "o3",
+        "text": "20 m/s",
+        "why": "v = fλ = 50 x 0.4 = 20 m/s."
+      },
+      {
+        "id": "o4",
+        "text": "50.4 m/s",
+        "why": "That adds them. Multiply instead."
+      }
+    ],
+    "answer": "o3",
+    "hint": "v = fλ",
+    "calc": {
+      "expr": "50*0.4",
+      "value": 20,
+      "unit": "m/s"
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "phy-0178",
+    "subject": "physics",
+    "topic": "P20",
+    "skill": "reading-wavelength",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "On a wave, the distance from a crest to the next trough is 0.3 m. The frequency is 10 Hz. What is the wave speed?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "6 m/s",
+        "why": "Crest to trough is half a wavelength, so λ = 0.6 m. v = fλ = 10 x 0.6 = 6 m/s."
+      },
+      {
+        "id": "o2",
+        "text": "3 m/s",
+        "why": "That uses 0.3 m as the wavelength. Crest to trough is only half a wave."
+      },
+      {
+        "id": "o3",
+        "text": "33.3 m/s",
+        "why": "That divides f by the distance. v = fλ."
+      },
+      {
+        "id": "o4",
+        "text": "0.06 m/s",
+        "why": "That divides λ by f. v = fλ."
+      }
+    ],
+    "answer": "o1",
+    "hint": "Crest to trough is how much of a wave?",
+    "calc": {
+      "expr": "2*0.3*10",
+      "value": 6,
+      "unit": "m/s"
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "phy-0179",
+    "subject": "physics",
+    "topic": "P20",
+    "skill": "polarisation",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "Which property shows that light is a transverse wave?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Interference",
+        "why": "All waves interfere, longitudinal ones too."
+      },
+      {
+        "id": "o2",
+        "text": "Diffraction",
+        "why": "All waves diffract, longitudinal ones too."
+      },
+      {
+        "id": "o3",
+        "text": "Refraction",
+        "why": "All waves refract when their speed changes."
+      },
+      {
+        "id": "o4",
+        "text": "Polarisation",
+        "why": "Only transverse waves can be polarised. Sound, which is longitudinal, cannot."
+      }
+    ],
+    "answer": "o4",
+    "hint": "Which one can sound not do?",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "phy-0180",
+    "subject": "physics",
+    "topic": "P20",
+    "skill": "beats",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "Tuning forks of 256 Hz and 260 Hz are sounded together. What is the beat frequency?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "516 Hz",
+        "why": "That adds the frequencies. Beats come from the difference."
+      },
+      {
+        "id": "o2",
+        "text": "4 Hz",
+        "why": "Beat frequency = difference of the frequencies = 260 - 256 = 4 Hz."
+      },
+      {
+        "id": "o3",
+        "text": "258 Hz",
+        "why": "That is the average, the pitch you hear, not how often it beats."
+      },
+      {
+        "id": "o4",
+        "text": "2 Hz",
+        "why": "That halves the difference. Use the whole difference."
+      }
+    ],
+    "answer": "o2",
+    "hint": "Beats = f~1~ - f~2~",
+    "calc": {
+      "expr": "260-256",
+      "value": 4,
+      "unit": "Hz"
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  }
+]

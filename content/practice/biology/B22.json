@@ -1,0 +1,154 @@
+[
+  {
+    "id": "bio-0188",
+    "subject": "biology",
+    "topic": "B22",
+    "skill": "fermentation-foods",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "Making ogi from soaked maize, or yoghurt from milk, counts as biotechnology because",
+    "options": [
+      {
+        "id": "o1",
+        "text": "the genes of the maize or cow are changed",
+        "why": "No genes are changed. Biotechnology is wider than genetic modification.",
+        "cast": "almost"
+      },
+      {
+        "id": "o2",
+        "text": "preservative chemicals are added to it",
+        "why": "Adding chemicals is not using living things."
+      },
+      {
+        "id": "o3",
+        "text": "living microbes make the product",
+        "why": "Biotechnology is using living things to make useful products. Bacteria sour the maize or the milk."
+      },
+      {
+        "id": "o4",
+        "text": "it is heated to kill every microorganism",
+        "why": "Heating kills microbes. Here the microbes are needed to make the food."
+      }
+    ],
+    "answer": "o3",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "bio-0189",
+    "subject": "biology",
+    "topic": "B22",
+    "skill": "medical-biotechnology",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "Human insulin for people with diabetes is now made in large amounts by",
+    "options": [
+      {
+        "id": "o1",
+        "text": "weakening viruses and injecting them",
+        "why": "That is how some vaccines are made, not insulin.",
+        "cast": "almost"
+      },
+      {
+        "id": "o2",
+        "text": "yeast fermenting sugar into alcohol",
+        "why": "That makes ethanol for brewing, not insulin."
+      },
+      {
+        "id": "o3",
+        "text": "collecting it from the urine of diabetics",
+        "why": "People with diabetes lack insulin. Their urine may carry glucose, not insulin."
+      },
+      {
+        "id": "o4",
+        "text": "bacteria given the human insulin gene",
+        "why": "The human gene is put into bacteria, which multiply and make insulin in fermenters."
+      }
+    ],
+    "answer": "o4",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "bio-0190",
+    "subject": "biology",
+    "topic": "B22",
+    "skill": "medical-biotechnology",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "A vaccine protects a child against a disease because it",
+    "options": [
+      {
+        "id": "o1",
+        "text": "kills germs already in the blood",
+        "why": "That is what antibiotics do to bacteria. A vaccine prepares the body before infection.",
+        "cast": "almost"
+      },
+      {
+        "id": "o2",
+        "text": "trains the body to make antibodies",
+        "why": "A vaccine holds harmless or weakened germs or their parts. The body makes antibodies and memory cells, ready for the real germ."
+      },
+      {
+        "id": "o3",
+        "text": "gives ready-made antibodies from a donor",
+        "why": "That is passive immunity from a serum. A vaccine makes the body produce its own."
+      },
+      {
+        "id": "o4",
+        "text": "makes the child's genes resistant",
+        "why": "A vaccine does not change genes."
+      }
+    ],
+    "answer": "o2",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "bio-0191",
+    "subject": "biology",
+    "topic": "B22",
+    "skill": "fermentation-foods",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "Which microorganism is used to make bread dough rise?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Lactobacillus",
+        "why": "Lactobacillus sours milk into yoghurt and helps ferment ogi. It does not raise dough.",
+        "cast": "almost"
+      },
+      {
+        "id": "o2",
+        "text": "Penicillium",
+        "why": "Penicillium is a mould used to make the antibiotic penicillin."
+      },
+      {
+        "id": "o3",
+        "text": "Yeast",
+        "why": "Yeast ferments sugar in the dough and gives off carbon(IV) oxide, which makes it rise."
+      },
+      {
+        "id": "o4",
+        "text": "Rhizobium",
+        "why": "Rhizobium fixes nitrogen in the root nodules of legumes."
+      }
+    ],
+    "answer": "o3",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  }
+]

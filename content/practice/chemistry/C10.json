@@ -41,5 +41,197 @@
       "syllabus": "2026-10-07"
     },
     "status": "checked"
+  },
+  {
+    "id": "chm-0146",
+    "subject": "chemistry",
+    "topic": "C10",
+    "skill": "oxidising-agents",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "In the reaction Zn + Cu^2+^ → Zn^2+^ + Cu, which species is the oxidising agent?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Cu^2+^",
+        "why": "Cu^2+^ gains two electrons and is reduced. The species that is reduced is the oxidising agent."
+      },
+      {
+        "id": "o2",
+        "text": "Zn",
+        "why": "Zinc loses electrons, so it is oxidised. That makes it the reducing agent."
+      },
+      {
+        "id": "o3",
+        "text": "Zn^2+^",
+        "why": "Zn^2+^ is a product, formed when zinc was oxidised."
+      },
+      {
+        "id": "o4",
+        "text": "Cu",
+        "why": "Copper metal is a product, formed when Cu^2+^ was reduced."
+      }
+    ],
+    "answer": "o1",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "chm-0147",
+    "subject": "chemistry",
+    "topic": "C10",
+    "skill": "oxidation-numbers",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "What is the oxidation number of chromium in K~2~Cr~2~O~7~?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "+12",
+        "why": "That is the total for both chromium atoms. Divide by 2 for one atom.",
+        "cast": "almost"
+      },
+      {
+        "id": "o2",
+        "text": "+7",
+        "why": "That copies the 7 from O~7~. Work it out from the charges instead."
+      },
+      {
+        "id": "o3",
+        "text": "+3",
+        "why": "Chromium is +3 after dichromate has been reduced, as in Cr^3+^. In K~2~Cr~2~O~7~ it is higher."
+      },
+      {
+        "id": "o4",
+        "text": "+6",
+        "why": "2(+1) + 2x + 7(-2) = 0, so 2x = 12 and x = +6."
+      }
+    ],
+    "answer": "o4",
+    "calc": {
+      "expr": "(14-2)/2",
+      "value": 6,
+      "unit": ""
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "chm-0148",
+    "subject": "chemistry",
+    "topic": "C10",
+    "skill": "naming-with-oxidation-numbers",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "What is the systematic name of NaNO~2~?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Sodium trioxonitrate(V)",
+        "why": "That is NaNO~3~, which has three oxygens.",
+        "cast": "skim"
+      },
+      {
+        "id": "o2",
+        "text": "Sodium dioxonitrate(III)",
+        "why": "Two oxygens give \"dioxo\". Nitrogen: +1 + x - 4 = 0, so x = +3."
+      },
+      {
+        "id": "o3",
+        "text": "Sodium dioxonitrate(IV)",
+        "why": "The oxidation number is off. +1 + x + 2(-2) = 0 gives +3, not +4."
+      },
+      {
+        "id": "o4",
+        "text": "Sodium trioxonitrate(III)",
+        "why": "There are only two oxygen atoms, so it is dioxo, not trioxo."
+      }
+    ],
+    "answer": "o2",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "chm-0149",
+    "subject": "chemistry",
+    "topic": "C10",
+    "skill": "redox-tests",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "A gas turns acidified potassium tetraoxomanganate(VII) from purple to colourless. What does this show about the gas?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "It is an oxidising agent",
+        "why": "Tetraoxomanganate(VII) is itself a strong oxidising agent. It loses its colour when something reduces it."
+      },
+      {
+        "id": "o2",
+        "text": "It is a reducing agent",
+        "why": "The gas gives electrons to the MnO~4~^-^ ion, reducing it to almost colourless Mn^2+^."
+      },
+      {
+        "id": "o3",
+        "text": "It is an acid",
+        "why": "The solution was already acidified. Decolourising it is a redox change, not an acid test."
+      },
+      {
+        "id": "o4",
+        "text": "It is a drying agent",
+        "why": "Drying agents take in water. They do not decolourise tetraoxomanganate(VII)."
+      }
+    ],
+    "answer": "o2",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "chm-0150",
+    "subject": "chemistry",
+    "topic": "C10",
+    "skill": "oxidation-as-electron-loss",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "Which change is an oxidation?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Cl~2~ → 2Cl^-^",
+        "why": "Chlorine gains electrons and its oxidation number falls from 0 to -1. That is reduction."
+      },
+      {
+        "id": "o2",
+        "text": "Cu^2+^ → Cu",
+        "why": "Copper ions gain two electrons to become atoms. That is reduction."
+      },
+      {
+        "id": "o3",
+        "text": "MnO~4~^-^ → Mn^2+^",
+        "why": "Manganese falls from +7 to +2, so it is reduced."
+      },
+      {
+        "id": "o4",
+        "text": "Fe^2+^ → Fe^3+^",
+        "why": "Iron loses an electron and its oxidation number rises from +2 to +3. That is oxidation."
+      }
+    ],
+    "answer": "o4",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
   }
 ]

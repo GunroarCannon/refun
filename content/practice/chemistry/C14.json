@@ -1,0 +1,190 @@
+[
+  {
+    "id": "chm-0166",
+    "subject": "chemistry",
+    "topic": "C14",
+    "skill": "catalysts-and-equilibrium",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "A catalyst is added to a reaction already at equilibrium. What happens?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "The position shifts towards the products",
+        "why": "A catalyst cannot change how much product there is at equilibrium."
+      },
+      {
+        "id": "o2",
+        "text": "The equilibrium constant increases",
+        "why": "Only a change in temperature changes the equilibrium constant."
+      },
+      {
+        "id": "o3",
+        "text": "The position shifts towards the reactants",
+        "why": "A catalyst affects both directions equally, so it moves the position neither way."
+      },
+      {
+        "id": "o4",
+        "text": "The position stays the same",
+        "why": "A catalyst speeds up the forward and back reactions equally, so it only helps equilibrium arrive sooner."
+      }
+    ],
+    "answer": "o4",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "chm-0167",
+    "subject": "chemistry",
+    "topic": "C14",
+    "skill": "pressure-and-equilibrium",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "For N~2~(g) + 3H~2~(g) ⇌ 2NH~3~(g), what is the effect of increasing the pressure?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "The position shifts right, giving more ammonia",
+        "why": "The right side has 2 moles of gas against 4 on the left. Higher pressure favours fewer gas molecules."
+      },
+      {
+        "id": "o2",
+        "text": "The position shifts left",
+        "why": "Left has more gas molecules. Raising pressure favours the side with fewer.",
+        "cast": "skim"
+      },
+      {
+        "id": "o3",
+        "text": "There is no effect on the position",
+        "why": "Pressure matters here because the moles of gas differ on the two sides."
+      },
+      {
+        "id": "o4",
+        "text": "The equilibrium constant increases",
+        "why": "Pressure changes the position, not the constant. Only temperature changes the constant."
+      }
+    ],
+    "answer": "o1",
+    "hint": "Count the moles of gas on each side.",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "chm-0168",
+    "subject": "chemistry",
+    "topic": "C14",
+    "skill": "temperature-and-equilibrium",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "For 2SO~2~(g) + O~2~(g) ⇌ 2SO~3~(g), ΔH is negative. What happens to the amount of SO~3~ at equilibrium if the temperature is raised?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "It increases",
+        "why": "Heating speeds up the reaction, but it shifts this equilibrium to the left."
+      },
+      {
+        "id": "o2",
+        "text": "It stays the same",
+        "why": "Temperature always changes an equilibrium position when ΔH is not zero."
+      },
+      {
+        "id": "o3",
+        "text": "It decreases",
+        "why": "The forward reaction is exothermic. Raising the temperature favours the endothermic backward reaction."
+      },
+      {
+        "id": "o4",
+        "text": "It increases at first, then falls to zero",
+        "why": "The system settles at a new equilibrium. SO~3~ does not disappear."
+      }
+    ],
+    "answer": "o3",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "chm-0169",
+    "subject": "chemistry",
+    "topic": "C14",
+    "skill": "equilibrium-constant",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "Which change alters the value of the equilibrium constant, K, for a reaction?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Adding a catalyst",
+        "why": "A catalyst changes neither the position nor K. It only saves time."
+      },
+      {
+        "id": "o2",
+        "text": "Changing the pressure",
+        "why": "Pressure can shift the position for some gas reactions, but K stays the same."
+      },
+      {
+        "id": "o3",
+        "text": "Changing the temperature",
+        "why": "K depends only on temperature. Other changes move the position but leave K the same."
+      },
+      {
+        "id": "o4",
+        "text": "Adding more of a reactant",
+        "why": "The position shifts to use some of it up, but K does not change."
+      }
+    ],
+    "answer": "o3",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "chm-0170",
+    "subject": "chemistry",
+    "topic": "C14",
+    "skill": "concentration-and-equilibrium",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "For Fe^3+^(aq) + SCN^-^(aq) ⇌ FeSCN^2+^(aq), the FeSCN^2+^ ion is blood red. What is seen when more Fe^3+^ ions are added?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "The red colour deepens",
+        "why": "Adding a reactant shifts the position to the right to use it up, making more red FeSCN^2+^."
+      },
+      {
+        "id": "o2",
+        "text": "The red colour fades",
+        "why": "That would happen if a product were added, or a reactant removed.",
+        "cast": "skim"
+      },
+      {
+        "id": "o3",
+        "text": "Nothing, because K stays the same",
+        "why": "K does stay the same, but the position still shifts. Constant K is not the same as no change."
+      },
+      {
+        "id": "o4",
+        "text": "The solution becomes colourless",
+        "why": "More product is made, so the red colour gets stronger, not weaker."
+      }
+    ],
+    "answer": "o1",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  }
+]

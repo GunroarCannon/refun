@@ -1,0 +1,171 @@
+[
+  {
+    "id": "phy-0113",
+    "subject": "physics",
+    "topic": "P4",
+    "skill": "inverse-square",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "The gravitational pull between two masses is 36 N. What does it become if the distance between their centres is tripled?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "12 N",
+        "why": "That divides by 3. The distance is squared, so divide by 9."
+      },
+      {
+        "id": "o2",
+        "text": "324 N",
+        "why": "That multiplies by 9. The force gets weaker as the masses move apart."
+      },
+      {
+        "id": "o3",
+        "text": "4 N",
+        "why": "F depends on 1/r^2^. Tripling r divides the force by 3^2^ = 9. 36/9 = 4 N."
+      },
+      {
+        "id": "o4",
+        "text": "108 N",
+        "why": "That multiplies by 3. A bigger distance means a smaller force."
+      }
+    ],
+    "answer": "o3",
+    "hint": "F = Gm~1~m~2~/r^2^",
+    "calc": {
+      "expr": "36/3**2",
+      "value": 4,
+      "unit": "N"
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "phy-0114",
+    "subject": "physics",
+    "topic": "P4",
+    "skill": "surface-gravity",
+    "bank": "practice",
+    "difficulty": 3,
+    "stem": "A planet has mass 6 x 10^24^ kg and radius 6.4 x 10^6^ m. Taking G = 6.67 x 10^-11^ N m^2^/kg^2^, what is g at its surface?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "9.77 m/s^2^",
+        "why": "g = GM/R^2^ = (6.67 x 10^-11^ x 6 x 10^24^)/(6.4 x 10^6^)^2^ = 4.0 x 10^14^/4.1 x 10^13^ = 9.77 m/s^2^."
+      },
+      {
+        "id": "o2",
+        "text": "6.25 x 10^7^ m/s^2^",
+        "why": "The radius was not squared."
+      },
+      {
+        "id": "o3",
+        "text": "4.0 x 10^14^ m/s^2^",
+        "why": "That is GM. It still has to be divided by R^2^."
+      },
+      {
+        "id": "o4",
+        "text": "9.77 x 10^6^ m/s^2^",
+        "why": "The radius was used in km. Keep it in metres.",
+        "cast": "units"
+      }
+    ],
+    "answer": "o1",
+    "hint": "g = GM/R^2^",
+    "calc": {
+      "expr": "6.67e-11*6e24/(6.4e6)**2",
+      "value": 9.77,
+      "unit": "m/s^2^"
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "phy-0115",
+    "subject": "physics",
+    "topic": "P4",
+    "skill": "escape-velocity",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "Using v = √(2gR) with g = 10 m/s^2^ and R = 6.4 x 10^6^ m, what is the escape velocity from the Earth?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "8.0 km/s",
+        "why": "The 2 was left out. √(gR) is the speed of a low orbit, not escape."
+      },
+      {
+        "id": "o2",
+        "text": "11.3 m/s",
+        "why": "The number is right but it is 11 300 m/s, which is 11.3 km/s.",
+        "cast": "units"
+      },
+      {
+        "id": "o3",
+        "text": "1.28 x 10^8^ m/s",
+        "why": "The square root was not taken."
+      },
+      {
+        "id": "o4",
+        "text": "11.3 km/s",
+        "why": "v = √(2 x 10 x 6.4 x 10^6^) = √(1.28 x 10^8^) = 11 300 m/s = 11.3 km/s."
+      }
+    ],
+    "answer": "o4",
+    "hint": "Work inside the square root first.",
+    "calc": {
+      "expr": "sqrt(2*10*6.4e6)/1000",
+      "value": 11.3,
+      "unit": "km/s"
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "phy-0116",
+    "subject": "physics",
+    "topic": "P4",
+    "skill": "satellite-orbit",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "A communications satellite in a parking orbit stays above the same point on the equator. What is its period?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "About 12 hours",
+        "why": "It would then go round twice a day and drift over the ground."
+      },
+      {
+        "id": "o2",
+        "text": "About 24 hours",
+        "why": "It must turn with the Earth, which spins once in about a day."
+      },
+      {
+        "id": "o3",
+        "text": "About 27 days",
+        "why": "That is roughly the Moon's period, not a parking orbit."
+      },
+      {
+        "id": "o4",
+        "text": "About 90 minutes",
+        "why": "That is a low orbit close to the Earth. It would cross the sky quickly."
+      }
+    ],
+    "answer": "o2",
+    "hint": "It keeps pace with the turning Earth.",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  }
+]

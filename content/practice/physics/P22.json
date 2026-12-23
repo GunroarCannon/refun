@@ -1,0 +1,170 @@
+[
+  {
+    "id": "phy-0185",
+    "subject": "physics",
+    "topic": "P22",
+    "skill": "characteristics-of-sound",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "Two singers sing the same note equally loudly, yet you can tell their voices apart. What is different?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Pitch, set by the frequency",
+        "why": "Same note means same frequency, so the pitch is the same."
+      },
+      {
+        "id": "o2",
+        "text": "Loudness, set by the amplitude",
+        "why": "They sing equally loudly.",
+        "cast": "skim"
+      },
+      {
+        "id": "o3",
+        "text": "Quality, set by the overtones present",
+        "why": "The same note and loudness can carry different overtones. That gives each voice its quality."
+      },
+      {
+        "id": "o4",
+        "text": "The speed at which each sound travels",
+        "why": "All sounds travel at the same speed in the same air."
+      }
+    ],
+    "answer": "o3",
+    "hint": "Same note, same loudness: what is left?",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "phy-0186",
+    "subject": "physics",
+    "topic": "P22",
+    "skill": "string-frequency",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "A stretched string gives a note of 300 Hz. Its vibrating length is halved, with the tension unchanged. What is the new frequency?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "600 Hz",
+        "why": "f = (1/2L)√(T/m), so f is inversely proportional to L. Halving L doubles f."
+      },
+      {
+        "id": "o2",
+        "text": "150 Hz",
+        "why": "A shorter string gives a higher note, not a lower one."
+      },
+      {
+        "id": "o3",
+        "text": "424 Hz",
+        "why": "That uses a square root. The square root is on the tension, not the length."
+      },
+      {
+        "id": "o4",
+        "text": "1200 Hz",
+        "why": "That squares the factor. f depends on 1/L, not 1/L^2^."
+      }
+    ],
+    "answer": "o1",
+    "hint": "Shorter string, higher note.",
+    "calc": {
+      "expr": "300*2",
+      "value": 600,
+      "unit": "Hz"
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "phy-0187",
+    "subject": "physics",
+    "topic": "P22",
+    "skill": "closed-pipe",
+    "bank": "practice",
+    "difficulty": 3,
+    "stem": "A pipe closed at one end is 0.25 m long. The speed of sound is 340 m/s. Ignoring end correction, what is its fundamental frequency?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "680 Hz",
+        "why": "That uses v/2L, which is for a pipe open at each end."
+      },
+      {
+        "id": "o2",
+        "text": "1360 Hz",
+        "why": "That uses v/L. A closed pipe holds only a quarter wave."
+      },
+      {
+        "id": "o3",
+        "text": "85 Hz",
+        "why": "That multiplies v by L. f = v/λ."
+      },
+      {
+        "id": "o4",
+        "text": "340 Hz",
+        "why": "For a closed pipe, L = λ/4, so f = v/4L = 340/(4 x 0.25) = 340 Hz."
+      }
+    ],
+    "answer": "o4",
+    "hint": "A closed pipe holds a quarter of a wavelength.",
+    "calc": {
+      "expr": "340/(4*0.25)",
+      "value": 340,
+      "unit": "Hz"
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "phy-0188",
+    "subject": "physics",
+    "topic": "P22",
+    "skill": "closed-pipe-harmonics",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "A pipe closed at one end has a fundamental frequency of 200 Hz. Which of these can it also sound?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "400 Hz",
+        "why": "That is an even harmonic. Only open pipes give those."
+      },
+      {
+        "id": "o2",
+        "text": "600 Hz",
+        "why": "A closed pipe gives only odd harmonics: 200, 600, 1000 Hz and so on. 600 Hz is the third harmonic."
+      },
+      {
+        "id": "o3",
+        "text": "800 Hz",
+        "why": "That is the fourth harmonic, which is even. A closed pipe cannot sound it."
+      },
+      {
+        "id": "o4",
+        "text": "300 Hz",
+        "why": "300 is not a whole-number multiple of 200."
+      }
+    ],
+    "answer": "o2",
+    "hint": "Closed pipes: odd harmonics only.",
+    "calc": {
+      "expr": "3*200",
+      "value": 600,
+      "unit": "Hz"
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  }
+]

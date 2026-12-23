@@ -36,5 +36,178 @@
       "syllabus": "2026-10-07"
     },
     "status": "checked"
+  },
+  {
+    "id": "phy-0105",
+    "subject": "physics",
+    "topic": "P2",
+    "skill": "resultant-perpendicular",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "Two forces of 6 N and 8 N act on a body at right angles to each other. What is the size of their resultant?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "14 N",
+        "why": "That adds them like ordinary numbers. That works only when they point the same way."
+      },
+      {
+        "id": "o2",
+        "text": "2 N",
+        "why": "That subtracts them. That works only when they point in opposite directions."
+      },
+      {
+        "id": "o3",
+        "text": "10 N",
+        "why": "At right angles, use Pythagoras: R = √(6^2^ + 8^2^) = √100 = 10 N."
+      },
+      {
+        "id": "o4",
+        "text": "100 N",
+        "why": "That is R^2^. The square root was not taken.",
+        "cast": "almost"
+      }
+    ],
+    "answer": "o3",
+    "hint": "Draw the two forces nose to tail.",
+    "calc": {
+      "expr": "sqrt(6**2+8**2)",
+      "value": 10,
+      "unit": "N"
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "phy-0106",
+    "subject": "physics",
+    "topic": "P2",
+    "skill": "vector-components",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "A rope pulls a box with a force of 20 N at 60° above the horizontal. What is the horizontal component of the force?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "10 N",
+        "why": "Horizontal part = F cos θ = 20 x cos 60° = 20 x 0.5 = 10 N."
+      },
+      {
+        "id": "o2",
+        "text": "17.3 N",
+        "why": "That uses sin 60°, which gives the vertical part."
+      },
+      {
+        "id": "o3",
+        "text": "20 N",
+        "why": "That is the whole force. Only part of it acts along the ground."
+      },
+      {
+        "id": "o4",
+        "text": "40 N",
+        "why": "That divides by cos 60°. A component is never bigger than the force."
+      }
+    ],
+    "answer": "o1",
+    "hint": "The component next to the angle uses cos.",
+    "calc": {
+      "expr": "20*cos(radians(60))",
+      "value": 10,
+      "unit": "N"
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "phy-0107",
+    "subject": "physics",
+    "topic": "P2",
+    "skill": "relative-velocity",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "Two danfo buses move the same way along a straight road, one at 20 m/s and the other at 15 m/s. What is the velocity of the faster bus relative to the slower one?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "5 m/s, against their direction of travel",
+        "why": "That is the slower bus as seen from the faster one. The subtraction was done the wrong way round."
+      },
+      {
+        "id": "o2",
+        "text": "35 m/s",
+        "why": "Adding is for buses moving towards each other, in opposite directions."
+      },
+      {
+        "id": "o3",
+        "text": "17.5 m/s",
+        "why": "That is the average speed. Relative velocity is the difference."
+      },
+      {
+        "id": "o4",
+        "text": "5 m/s, in their direction of travel",
+        "why": "Same direction, so subtract: 20 - 15 = 5 m/s. The faster bus pulls ahead, so it points forward."
+      }
+    ],
+    "answer": "o4",
+    "hint": "Same direction: subtract.",
+    "calc": {
+      "expr": "20-15",
+      "value": 5,
+      "unit": "m/s"
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "phy-0108",
+    "subject": "physics",
+    "topic": "P2",
+    "skill": "resultant-angle",
+    "bank": "practice",
+    "difficulty": 3,
+    "stem": "Two forces of 5 N each act at a point with an angle of 120° between them. What is the size of their resultant?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "10 N",
+        "why": "That adds them as if they pointed the same way."
+      },
+      {
+        "id": "o2",
+        "text": "5 N",
+        "why": "R^2^ = 5^2^ + 5^2^ + 2 x 5 x 5 x cos 120° = 50 - 25 = 25, so R = 5 N."
+      },
+      {
+        "id": "o3",
+        "text": "8.66 N",
+        "why": "That uses 60°, the other angle of the parallelogram. Use the angle between the forces."
+      },
+      {
+        "id": "o4",
+        "text": "7.07 N",
+        "why": "That treats them as being at right angles, √(25 + 25)."
+      }
+    ],
+    "answer": "o2",
+    "hint": "cos 120° is negative.",
+    "calc": {
+      "expr": "sqrt(5**2+5**2+2*5*5*cos(radians(120)))",
+      "value": 5,
+      "unit": "N"
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
   }
 ]

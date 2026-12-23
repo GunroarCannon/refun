@@ -1,0 +1,173 @@
+[
+  {
+    "id": "phy-0133",
+    "subject": "physics",
+    "topic": "P9",
+    "skill": "hookes-law",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "A spring of natural length 20 cm stretches to 25 cm when a 10 N weight hangs on it. What is its spring constant?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "40 N/m",
+        "why": "That uses the whole length, 0.25 m. Hooke's law needs the extension."
+      },
+      {
+        "id": "o2",
+        "text": "200 N/m",
+        "why": "Extension = 25 - 20 = 5 cm = 0.05 m. k = F/e = 10/0.05 = 200 N/m."
+      },
+      {
+        "id": "o3",
+        "text": "2 N/m",
+        "why": "10/5 = 2 is in N per cm. In N/m it is 200.",
+        "cast": "units"
+      },
+      {
+        "id": "o4",
+        "text": "50 N/m",
+        "why": "That uses the natural length, 0.20 m, instead of the extension."
+      }
+    ],
+    "answer": "o2",
+    "hint": "Find the extension in metres.",
+    "calc": {
+      "expr": "10/0.05",
+      "value": 200,
+      "unit": "N/m"
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "phy-0134",
+    "subject": "physics",
+    "topic": "P9",
+    "skill": "elastic-energy",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "A force of 40 N stretches a wire by 2 cm, within its elastic limit. How much energy is stored in it?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "0.8 J",
+        "why": "The ½ was left out. The force rises from 0 to 40 N, so use the average."
+      },
+      {
+        "id": "o2",
+        "text": "40 J",
+        "why": "The extension was left in cm. 2 cm = 0.02 m.",
+        "cast": "units"
+      },
+      {
+        "id": "o3",
+        "text": "80 J",
+        "why": "The ½ and the change to metres were each missed."
+      },
+      {
+        "id": "o4",
+        "text": "0.4 J",
+        "why": "E = ½Fe = ½ x 40 x 0.02 = 0.4 J."
+      }
+    ],
+    "answer": "o4",
+    "hint": "Change cm to m.",
+    "calc": {
+      "expr": "0.5*40*0.02",
+      "value": 0.4,
+      "unit": "J"
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "phy-0135",
+    "subject": "physics",
+    "topic": "P9",
+    "skill": "youngs-modulus",
+    "bank": "practice",
+    "difficulty": 3,
+    "stem": "A wire 2 m long with a cross-sectional area of 1 x 10^-6^ m^2^ stretches by 1 mm under a force of 100 N. What is its Young's modulus?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "2 x 10^11^ N/m^2^",
+        "why": "Stress = 100/10^-6^ = 10^8^ N/m^2^. Strain = 0.001/2 = 5 x 10^-4^. E = stress/strain = 2 x 10^11^ N/m^2^."
+      },
+      {
+        "id": "o2",
+        "text": "1 x 10^11^ N/m^2^",
+        "why": "That divides by the extension, not the strain. Strain is extension/length."
+      },
+      {
+        "id": "o3",
+        "text": "2 x 10^8^ N/m^2^",
+        "why": "The extension was left in mm. 1 mm = 0.001 m.",
+        "cast": "units"
+      },
+      {
+        "id": "o4",
+        "text": "1 x 10^8^ N/m^2^",
+        "why": "That is the stress alone. Divide it by the strain.",
+        "cast": "almost"
+      }
+    ],
+    "answer": "o1",
+    "hint": "Work out stress and strain separately.",
+    "calc": {
+      "expr": "(100/1e-6)/(0.001/2)",
+      "value": 200000000000,
+      "unit": "N/m^2^"
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "phy-0136",
+    "subject": "physics",
+    "topic": "P9",
+    "skill": "force-extension-graph",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "On a force-extension graph for a spring, what does the gradient of the straight part give?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "The energy stored in the spring",
+        "why": "Energy is the area under the line, not its slope."
+      },
+      {
+        "id": "o2",
+        "text": "The breaking stress",
+        "why": "Breaking happens at the end of the graph. The slope is not a stress."
+      },
+      {
+        "id": "o3",
+        "text": "The spring constant",
+        "why": "Gradient = force/extension = k."
+      },
+      {
+        "id": "o4",
+        "text": "The Young's modulus",
+        "why": "That is the gradient of a stress-strain graph, not force-extension."
+      }
+    ],
+    "answer": "o3",
+    "hint": "Gradient = y over x.",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  }
+]

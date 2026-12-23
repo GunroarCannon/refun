@@ -76,5 +76,402 @@
       "syllabus": "2026-12-02"
     },
     "status": "checked"
+  },
+  {
+    "id": "eng-0101",
+    "subject": "english",
+    "topic": "E4",
+    "skill": "need-not-have",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "Choose the option that best explains the sentence. Ngozi need not have bought the bread.",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Ngozi did not buy the bread because it was not needed",
+        "why": "That is \"did not need to buy\". \"Need not have bought\" tells us she did buy it.",
+        "cast": "almost"
+      },
+      {
+        "id": "o2",
+        "text": "Ngozi must not buy the bread",
+        "why": "\"Must not\" forbids an action. The sentence is about something already done."
+      },
+      {
+        "id": "o3",
+        "text": "Ngozi bought the bread, but it was not necessary",
+        "why": "\"Need not have\" plus a past participle means the action happened, but it was not needed."
+      },
+      {
+        "id": "o4",
+        "text": "Ngozi had to buy the bread",
+        "why": "That says it was necessary, which is the opposite of the sentence.",
+        "cast": "skim"
+      }
+    ],
+    "answer": "o3",
+    "hint": "Did she buy it or not?",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-12-02"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "eng-0102",
+    "subject": "english",
+    "topic": "E4",
+    "skill": "stop-to-vs-stop-ing",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "Choose the option that best explains the sentence. On his way to class, Musa stopped to greet the principal.",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Musa paused so that he could greet the principal",
+        "why": "\"Stop to\" plus a verb gives the purpose of stopping: he stopped in order to greet."
+      },
+      {
+        "id": "o2",
+        "text": "Musa no longer greets the principal",
+        "why": "That is \"stopped greeting\", which means he gave up the habit.",
+        "cast": "almost"
+      },
+      {
+        "id": "o3",
+        "text": "Musa refused to greet the principal",
+        "why": "Nothing in the sentence suggests a refusal."
+      },
+      {
+        "id": "o4",
+        "text": "Musa greeted the principal without stopping",
+        "why": "The sentence says he stopped, and the greeting was the reason.",
+        "cast": "skim"
+      }
+    ],
+    "answer": "o1",
+    "hint": "Stopped to do something, or stopped doing it?",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-12-02"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "eng-0103",
+    "subject": "english",
+    "topic": "E4",
+    "skill": "hardly-when",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "Choose the option that best explains the sentence. Hardly had the bus left the motor park when the rain started.",
+    "options": [
+      {
+        "id": "o1",
+        "text": "The bus left the park because of the rain",
+        "why": "The sentence gives an order of events, not a cause."
+      },
+      {
+        "id": "o2",
+        "text": "The rain started before the bus left the park",
+        "why": "That reverses the order. The bus left first.",
+        "cast": "skim"
+      },
+      {
+        "id": "o3",
+        "text": "The bus barely moved before the rain stopped it",
+        "why": "That reads \"hardly\" as \"barely moved\". Here it means \"no sooner\".",
+        "cast": "almost"
+      },
+      {
+        "id": "o4",
+        "text": "The rain started immediately after the bus left",
+        "why": "\"Hardly had ... when\" shows that the second event followed the first almost at once."
+      }
+    ],
+    "answer": "o4",
+    "hint": "What happened first, and how soon after came the second?",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-12-02"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "eng-0104",
+    "subject": "english",
+    "topic": "E4",
+    "skill": "too-to",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "Choose the option that best explains the sentence. The bag of rice is too heavy for the boy to lift.",
+    "options": [
+      {
+        "id": "o1",
+        "text": "The boy can lift the bag with some effort",
+        "why": "That would be \"heavy, but he can lift it\". \"Too\" rules it out.",
+        "cast": "almost"
+      },
+      {
+        "id": "o2",
+        "text": "The boy cannot lift the bag",
+        "why": "\"Too ... to\" means the quality goes beyond the limit, so the action is impossible."
+      },
+      {
+        "id": "o3",
+        "text": "The bag is very heavy, so the boy lifted it slowly",
+        "why": "The sentence says he cannot lift it at all, not that he lifted it slowly."
+      },
+      {
+        "id": "o4",
+        "text": "The boy is strong enough to lift the bag",
+        "why": "That is the opposite: \"strong enough to\" means he can.",
+        "cast": "skim"
+      }
+    ],
+    "answer": "o2",
+    "hint": "What does \"too ... to\" say about the result?",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-12-02"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "eng-0105",
+    "subject": "english",
+    "topic": "E4",
+    "skill": "cannot-but",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "Choose the option that best explains the sentence. Hearing the old man's story, the children could not but laugh.",
+    "options": [
+      {
+        "id": "o1",
+        "text": "The children were unable to laugh",
+        "why": "That reads only \"could not\" and ignores \"but\".",
+        "cast": "skim"
+      },
+      {
+        "id": "o2",
+        "text": "The children had no choice but to laugh",
+        "why": "\"Could not but\" means could not do anything except, so they had to laugh."
+      },
+      {
+        "id": "o3",
+        "text": "The children laughed only a little",
+        "why": "The sentence says nothing about how much they laughed."
+      },
+      {
+        "id": "o4",
+        "text": "The children did not find the story funny",
+        "why": "If they had no choice but to laugh, they did find it funny."
+      }
+    ],
+    "answer": "o2",
+    "hint": "\"Could not but\" leaves only one choice.",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-12-02"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "eng-0106",
+    "subject": "english",
+    "topic": "E4",
+    "skill": "idioms",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "Choose the option that best explains the sentence. The fire service arrived in the nick of time.",
+    "options": [
+      {
+        "id": "o1",
+        "text": "They arrived when it was already too late",
+        "why": "That is the opposite. The idiom means they were still in time.",
+        "cast": "skim"
+      },
+      {
+        "id": "o2",
+        "text": "They arrived long before they were needed",
+        "why": "The idiom stresses how close it was, not how early."
+      },
+      {
+        "id": "o3",
+        "text": "They arrived at exactly the time they had planned",
+        "why": "The idiom says nothing about a plan, only about a narrow escape."
+      },
+      {
+        "id": "o4",
+        "text": "They arrived just before it was too late",
+        "why": "\"In the nick of time\" means at the last possible moment, still in time."
+      }
+    ],
+    "answer": "o4",
+    "hint": "Was it early, late or just in time?",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-12-02"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "eng-0107",
+    "subject": "english",
+    "topic": "E4",
+    "skill": "idioms",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "Choose the option that best explains the sentence. The two landlords have been at loggerheads over the fence for months.",
+    "options": [
+      {
+        "id": "o1",
+        "text": "They have been quarrelling about the fence",
+        "why": "To be at loggerheads means to disagree strongly and keep arguing."
+      },
+      {
+        "id": "o2",
+        "text": "They have been building the fence together",
+        "why": "That is the opposite: working together, not fighting.",
+        "cast": "skim"
+      },
+      {
+        "id": "o3",
+        "text": "They have been cutting logs to repair the fence",
+        "why": "That takes \"loggerheads\" word for word."
+      },
+      {
+        "id": "o4",
+        "text": "They have been avoiding each other",
+        "why": "Avoiding someone is not the same as openly arguing with them.",
+        "cast": "almost"
+      }
+    ],
+    "answer": "o1",
+    "hint": "Are they friends or enemies over the fence?",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-12-02"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "eng-0108",
+    "subject": "english",
+    "topic": "E4",
+    "skill": "idioms",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "Choose the option that best explains the sentence. The new clerk followed the manager's instructions to the letter.",
+    "options": [
+      {
+        "id": "o1",
+        "text": "He wrote the instructions down in a letter",
+        "why": "That takes the idiom word for word."
+      },
+      {
+        "id": "o2",
+        "text": "He followed only some of the instructions",
+        "why": "The idiom means every detail, not some.",
+        "cast": "almost"
+      },
+      {
+        "id": "o3",
+        "text": "He obeyed the instructions exactly",
+        "why": "\"To the letter\" means precisely, in every detail."
+      },
+      {
+        "id": "o4",
+        "text": "He ignored the instructions completely",
+        "why": "That is the opposite of following them closely.",
+        "cast": "skim"
+      }
+    ],
+    "answer": "o3",
+    "hint": "How closely did he follow them?",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-12-02"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "eng-0109",
+    "subject": "english",
+    "topic": "E4",
+    "skill": "conditionals",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "Choose the option that best explains the sentence. If I were the governor, I would repair every road in the state.",
+    "options": [
+      {
+        "id": "o1",
+        "text": "The speaker was once the governor and repaired the roads",
+        "why": "That would need \"when I was the governor, I repaired\"."
+      },
+      {
+        "id": "o2",
+        "text": "The speaker will soon become the governor",
+        "why": "\"If I were\" is not a prediction about the future.",
+        "cast": "almost"
+      },
+      {
+        "id": "o3",
+        "text": "The speaker is the governor and plans to repair the roads",
+        "why": "\"Were\" here marks an unreal situation, so the speaker is not the governor."
+      },
+      {
+        "id": "o4",
+        "text": "The speaker is not the governor",
+        "why": "\"If I were\" imagines a situation that is not true now, so the speaker is not the governor."
+      }
+    ],
+    "answer": "o4",
+    "hint": "\"If I were\" describes something real or imagined?",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-12-02"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "eng-0110",
+    "subject": "english",
+    "topic": "E4",
+    "skill": "used-to",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "Choose the option that best explains the sentence. Mama Bisi used to sell akara near the school gate.",
+    "options": [
+      {
+        "id": "o1",
+        "text": "She is now accustomed to selling akara there",
+        "why": "That is \"is used to selling\", which means accustomed, and is about now.",
+        "cast": "almost"
+      },
+      {
+        "id": "o2",
+        "text": "She sells akara there every morning",
+        "why": "The present tense describes a habit now. \"Used to\" is about the past."
+      },
+      {
+        "id": "o3",
+        "text": "She sold akara there regularly in the past but no longer does",
+        "why": "\"Used to\" plus a verb describes a past habit that has ended."
+      },
+      {
+        "id": "o4",
+        "text": "She has never sold akara there",
+        "why": "The sentence says she did sell it there.",
+        "cast": "skim"
+      }
+    ],
+    "answer": "o3",
+    "hint": "\"Used to\" points to the past.",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-12-02"
+    },
+    "status": "checked"
   }
 ]

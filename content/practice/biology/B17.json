@@ -1,0 +1,160 @@
+[
+  {
+    "id": "bio-0167",
+    "subject": "biology",
+    "topic": "B17",
+    "skill": "population-density",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "A survey counts 240 goat weed plants in a field of 60 m^2^. What is the population density?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "14400 per m^2^",
+        "why": "The number was multiplied by the area instead of divided."
+      },
+      {
+        "id": "o2",
+        "text": "4 per m^2^",
+        "why": "Density = number / area = 240 / 60 = 4 plants per square metre."
+      },
+      {
+        "id": "o3",
+        "text": "0.25 per m^2^",
+        "why": "The area was divided by the number. Density is number divided by area.",
+        "cast": "almost"
+      },
+      {
+        "id": "o4",
+        "text": "240 per m^2^",
+        "why": "That is the total count. It still has to be shared over the area."
+      }
+    ],
+    "answer": "o2",
+    "hint": "Density = number / area.",
+    "calc": {
+      "expr": "240 / 60",
+      "value": 4,
+      "unit": "per m^2"
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "bio-0168",
+    "subject": "biology",
+    "topic": "B17",
+    "skill": "succession",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "Primary succession begins on",
+    "options": [
+      {
+        "id": "o1",
+        "text": "a farm left to lie fallow",
+        "why": "The soil and seeds are already there, so this is secondary succession.",
+        "cast": "almost"
+      },
+      {
+        "id": "o2",
+        "text": "a forest burnt by bush fire",
+        "why": "Soil remains after a fire, so regrowth there is secondary succession."
+      },
+      {
+        "id": "o3",
+        "text": "a stable climax forest",
+        "why": "The climax community is where succession ends, not where it starts."
+      },
+      {
+        "id": "o4",
+        "text": "bare rock with no soil",
+        "why": "Primary succession starts where no soil or life has existed, such as bare rock or new volcanic land."
+      }
+    ],
+    "answer": "o4",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "bio-0169",
+    "subject": "biology",
+    "topic": "B17",
+    "skill": "competition",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "Competition between plants of the same species, such as maize plants crowded on one plot, is called",
+    "options": [
+      {
+        "id": "o1",
+        "text": "interspecific competition",
+        "why": "Inter means between. That is competition between different species, such as maize and weeds.",
+        "cast": "almost"
+      },
+      {
+        "id": "o2",
+        "text": "predation",
+        "why": "Predation is one organism killing and eating another."
+      },
+      {
+        "id": "o3",
+        "text": "intraspecific competition",
+        "why": "Intra means within. The plants compete within one species for light, water and nutrients."
+      },
+      {
+        "id": "o4",
+        "text": "commensalism",
+        "why": "Commensalism is a relationship where one gains and the other is unaffected. It is not competition."
+      }
+    ],
+    "answer": "o3",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "bio-0170",
+    "subject": "biology",
+    "topic": "B17",
+    "skill": "population-change",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "Which change would most likely make the rat population in a grain store fall?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "More cats hunting in the store",
+        "why": "More predators means more rats killed, so the population falls."
+      },
+      {
+        "id": "o2",
+        "text": "More grain spilling from the bags",
+        "why": "More food lets more rats survive and breed, so numbers rise."
+      },
+      {
+        "id": "o3",
+        "text": "Rats moving in from a nearby farm",
+        "why": "Immigration adds rats to the population.",
+        "cast": "skim"
+      },
+      {
+        "id": "o4",
+        "text": "A rise in the birth rate",
+        "why": "More births make the population grow."
+      }
+    ],
+    "answer": "o1",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  }
+]

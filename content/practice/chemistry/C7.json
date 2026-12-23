@@ -1,0 +1,202 @@
+[
+  {
+    "id": "chm-0131",
+    "subject": "chemistry",
+    "topic": "C7",
+    "skill": "solubility-mol-per-dm3",
+    "bank": "practice",
+    "difficulty": 3,
+    "stem": "At 30 °C, 20 cm^3^ of a saturated solution of potassium trioxonitrate(V) holds 4.04 g of the salt. What is its solubility in mol/dm^3^? (KNO~3~ = 101)",
+    "options": [
+      {
+        "id": "o1",
+        "text": "0.04 mol/dm^3^",
+        "why": "That is the moles in 20 cm^3^. Solubility in mol/dm^3^ is per 1000 cm^3^, so scale up.",
+        "cast": "almost"
+      },
+      {
+        "id": "o2",
+        "text": "0.8 mol/dm^3^",
+        "why": "That multiplies by 20. To go from 20 cm^3^ to 1000 cm^3^, multiply by 1000/20 = 50."
+      },
+      {
+        "id": "o3",
+        "text": "202 mol/dm^3^",
+        "why": "That is the solubility in g/dm^3^. Divide by the molar mass to get moles.",
+        "cast": "units"
+      },
+      {
+        "id": "o4",
+        "text": "2.0 mol/dm^3^",
+        "why": "Moles = 4.04/101 = 0.04 mol in 20 cm^3^. Scale to 1000 cm^3^: 0.04 x 1000/20 = 2.0 mol/dm^3^."
+      }
+    ],
+    "answer": "o4",
+    "hint": "Find the moles, then ask how many 20 cm^3^ portions make 1 dm^3^.",
+    "calc": {
+      "expr": "4.04/101*1000/20",
+      "value": 2,
+      "unit": "mol/dm^3"
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "chm-0132",
+    "subject": "chemistry",
+    "topic": "C7",
+    "skill": "solubility-curves",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "The solubility of a salt is 80 g per 100 g of water at 60 °C and 30 g per 100 g of water at 20 °C. A saturated solution made with 100 g of water is cooled from 60 °C to 20 °C. What mass of crystals forms?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "30 g",
+        "why": "That is what stays dissolved at 20 °C. The crystals are the difference.",
+        "cast": "skim"
+      },
+      {
+        "id": "o2",
+        "text": "50 g",
+        "why": "At 60 °C it holds 80 g. At 20 °C only 30 g can stay dissolved, so 80 - 30 = 50 g comes out as crystals."
+      },
+      {
+        "id": "o3",
+        "text": "80 g",
+        "why": "Not all of the salt comes out. Some stays in solution at 20 °C."
+      },
+      {
+        "id": "o4",
+        "text": "110 g",
+        "why": "The two solubilities were added. Subtract them to find what comes out."
+      }
+    ],
+    "answer": "o2",
+    "calc": {
+      "expr": "80-30",
+      "value": 50,
+      "unit": "g"
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "chm-0133",
+    "subject": "chemistry",
+    "topic": "C7",
+    "skill": "saturation",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "A solution holds more solute than it normally can at that temperature. A tiny crystal dropped in makes lots of crystals form at once. The solution was",
+    "options": [
+      {
+        "id": "o1",
+        "text": "saturated",
+        "why": "A saturated solution holds exactly its limit. A seed crystal added to it just sits there."
+      },
+      {
+        "id": "o2",
+        "text": "supersaturated",
+        "why": "A supersaturated solution holds more than its normal limit. Any seed crystal sets off crystallisation."
+      },
+      {
+        "id": "o3",
+        "text": "unsaturated",
+        "why": "An unsaturated solution could dissolve more, so an added crystal would dissolve."
+      },
+      {
+        "id": "o4",
+        "text": "a suspension",
+        "why": "A suspension has undissolved particles that settle out on standing. This was a clear solution."
+      }
+    ],
+    "answer": "o2",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "chm-0134",
+    "subject": "chemistry",
+    "topic": "C7",
+    "skill": "colloids-and-suspensions",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "Which of these is a colloid?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Sand stirred into water",
+        "why": "The sand grains are large and settle on standing, so this is a suspension."
+      },
+      {
+        "id": "o2",
+        "text": "Sugar dissolved in water",
+        "why": "The sugar molecules are spread out singly, which makes a true solution."
+      },
+      {
+        "id": "o3",
+        "text": "Chalk dust shaken in water",
+        "why": "Chalk particles settle to the bottom after a while, so this is a suspension."
+      },
+      {
+        "id": "o4",
+        "text": "Milk",
+        "why": "Milk has tiny fat droplets spread through water. They are too small to settle out but large enough to scatter light."
+      }
+    ],
+    "answer": "o4",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "chm-0135",
+    "subject": "chemistry",
+    "topic": "C7",
+    "skill": "gas-solubility",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "Fish in a shallow pond gasp at the surface on very hot afternoons. Why?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Less oxygen stays dissolved in warmer water",
+        "why": "Gases are less soluble in water as the temperature rises, so the warm pond holds less oxygen."
+      },
+      {
+        "id": "o2",
+        "text": "Warm water dissolves too much oxygen for the fish",
+        "why": "This has the trend backwards. Gases dissolve less, not more, in warm water.",
+        "cast": "skim"
+      },
+      {
+        "id": "o3",
+        "text": "Heat splits water into hydrogen and oxygen",
+        "why": "Sunshine on a pond is nowhere near hot enough to decompose water."
+      },
+      {
+        "id": "o4",
+        "text": "Gas solubility depends only on pressure",
+        "why": "Pressure does matter, but so does temperature."
+      }
+    ],
+    "answer": "o1",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  }
+]

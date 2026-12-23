@@ -1,0 +1,154 @@
+[
+  {
+    "id": "bio-0113",
+    "subject": "biology",
+    "topic": "B4",
+    "skill": "root-stem-sections",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "In a transverse section of a young dicot root, the xylem is found",
+    "options": [
+      {
+        "id": "o1",
+        "text": "in a ring of separate vascular bundles",
+        "why": "A ring of bundles is the pattern in a dicot stem, not a root.",
+        "cast": "almost"
+      },
+      {
+        "id": "o2",
+        "text": "scattered through the ground tissue",
+        "why": "Scattered bundles are the pattern in a monocot stem such as maize."
+      },
+      {
+        "id": "o3",
+        "text": "at the centre, in a star shape",
+        "why": "Root xylem forms a central star, with phloem in the spaces between its arms."
+      },
+      {
+        "id": "o4",
+        "text": "in the cortex below the root hairs",
+        "why": "The cortex is mostly packing and storage tissue. Xylem lies inside it, at the centre."
+      }
+    ],
+    "answer": "o3",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "bio-0114",
+    "subject": "biology",
+    "topic": "B4",
+    "skill": "root-stem-sections",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "Which is a feature of the stem of a monocot such as maize?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Vascular bundles scattered, with no cambium",
+        "why": "Monocot stems have bundles spread all over the section and no cambium, so they do not thicken by secondary growth."
+      },
+      {
+        "id": "o2",
+        "text": "Vascular bundles in a ring, with cambium between xylem and phloem",
+        "why": "That describes a dicot stem such as sunflower.",
+        "cast": "almost"
+      },
+      {
+        "id": "o3",
+        "text": "Xylem in a star shape at the centre",
+        "why": "That is the arrangement in a root."
+      },
+      {
+        "id": "o4",
+        "text": "A clear cortex and pith on either side of a ring",
+        "why": "A clear cortex and pith go with the ring of bundles in a dicot stem."
+      }
+    ],
+    "answer": "o1",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "bio-0115",
+    "subject": "biology",
+    "topic": "B4",
+    "skill": "leaf-section",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "In a dicot leaf, most photosynthesis takes place in the",
+    "options": [
+      {
+        "id": "o1",
+        "text": "spongy mesophyll",
+        "why": "Spongy cells have fewer chloroplasts. Their air spaces are mainly for gas exchange.",
+        "cast": "almost"
+      },
+      {
+        "id": "o2",
+        "text": "palisade mesophyll",
+        "why": "Palisade cells are packed with chloroplasts and lie just under the upper surface, where light is strongest."
+      },
+      {
+        "id": "o3",
+        "text": "upper epidermis cells",
+        "why": "Epidermis cells are mostly clear, with few or no chloroplasts. They let light through."
+      },
+      {
+        "id": "o4",
+        "text": "xylem vessels",
+        "why": "Xylem brings water to the leaf. Its cells are dead and do not photosynthesise."
+      }
+    ],
+    "answer": "o2",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "bio-0116",
+    "subject": "biology",
+    "topic": "B4",
+    "skill": "mammal-organs",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "In a mammal, which organ lies just below the diaphragm, mostly on the right side, and is the largest gland in the body?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Stomach",
+        "why": "The stomach lies mainly on the left side, and it is not the largest gland."
+      },
+      {
+        "id": "o2",
+        "text": "Pancreas",
+        "why": "The pancreas lies behind the stomach in the loop of the duodenum. It is much smaller than the liver.",
+        "cast": "almost"
+      },
+      {
+        "id": "o3",
+        "text": "Kidney",
+        "why": "The kidneys sit at the back of the abdomen, one on each side. They are not glands."
+      },
+      {
+        "id": "o4",
+        "text": "Liver",
+        "why": "The liver sits under the diaphragm, mostly on the right, and is the largest gland."
+      }
+    ],
+    "answer": "o4",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  }
+]

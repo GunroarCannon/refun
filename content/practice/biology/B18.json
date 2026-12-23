@@ -37,5 +37,165 @@
       "syllabus": "2026-10-07"
     },
     "status": "checked"
+  },
+  {
+    "id": "bio-0171",
+    "subject": "biology",
+    "topic": "B18",
+    "skill": "soil-types",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "Loam is the best soil for most crops because it",
+    "options": [
+      {
+        "id": "o1",
+        "text": "holds the most water of any soil",
+        "why": "That is clay. It can become waterlogged, leaving roots short of air.",
+        "cast": "almost"
+      },
+      {
+        "id": "o2",
+        "text": "holds water and air in good balance",
+        "why": "Loam mixes sand, silt and clay with humus, so it drains well yet keeps enough water and air."
+      },
+      {
+        "id": "o3",
+        "text": "drains fastest, so roots never get wet",
+        "why": "That is sand. It dries out quickly and loses minerals."
+      },
+      {
+        "id": "o4",
+        "text": "has no living organisms to compete with crops",
+        "why": "Good loam is full of living organisms that turn dead matter into humus."
+      }
+    ],
+    "answer": "o2",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "bio-0172",
+    "subject": "biology",
+    "topic": "B18",
+    "skill": "soil-loss",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "Leaching of soil is",
+    "options": [
+      {
+        "id": "o1",
+        "text": "removal of topsoil by running water or wind",
+        "why": "That is erosion. Leaching takes the dissolved minerals, not the soil itself.",
+        "cast": "almost"
+      },
+      {
+        "id": "o2",
+        "text": "the breaking of rock into small particles",
+        "why": "That is weathering, which forms soil."
+      },
+      {
+        "id": "o3",
+        "text": "the addition of humus from decaying leaves",
+        "why": "That is humus formation, which improves the soil."
+      },
+      {
+        "id": "o4",
+        "text": "minerals washed down below the roots",
+        "why": "Rainwater dissolves mineral salts and carries them down out of reach of the roots."
+      }
+    ],
+    "answer": "o4",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "bio-0173",
+    "subject": "biology",
+    "topic": "B18",
+    "skill": "soil-water-content",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "A 50 g soil sample is dried in an oven until its mass stops changing. It then weighs 40 g. What percentage of the original mass was water?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "20%",
+        "why": "Water lost = 50 - 40 = 10 g. As a percentage of the original 50 g: 10 / 50 x 100 = 20%."
+      },
+      {
+        "id": "o2",
+        "text": "25%",
+        "why": "That divides by the dry mass, 40 g. The question asks about the original mass.",
+        "cast": "almost"
+      },
+      {
+        "id": "o3",
+        "text": "10%",
+        "why": "10 is the mass of water in grams, not the percentage.",
+        "cast": "units"
+      },
+      {
+        "id": "o4",
+        "text": "80%",
+        "why": "That is the dry part of the soil, not the water.",
+        "cast": "skim"
+      }
+    ],
+    "answer": "o1",
+    "hint": "Find the mass lost first, then compare it with the starting mass.",
+    "calc": {
+      "expr": "(50 - 40) / 50 * 100",
+      "value": 20,
+      "unit": "%"
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "bio-0174",
+    "subject": "biology",
+    "topic": "B18",
+    "skill": "soil-fertility",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "Which practice puts nitrogen back into farm soil without chemical fertiliser?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Burning the bush before planting",
+        "why": "Burning destroys humus and soil organisms, so fertility falls.",
+        "cast": "almost"
+      },
+      {
+        "id": "o2",
+        "text": "Growing maize on the same plot year after year",
+        "why": "Growing one crop again and again uses up the same minerals."
+      },
+      {
+        "id": "o3",
+        "text": "Planting groundnut in a crop rotation",
+        "why": "Groundnut is a legume. Bacteria in its root nodules fix nitrogen into the soil."
+      },
+      {
+        "id": "o4",
+        "text": "Ploughing up and down the slope",
+        "why": "This speeds erosion. Ploughing across the slope is better."
+      }
+    ],
+    "answer": "o3",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
   }
 ]

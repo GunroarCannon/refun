@@ -37,5 +37,240 @@
       "syllabus": "2026-12-02"
     },
     "status": "checked"
+  },
+  {
+    "id": "eng-0161",
+    "subject": "english",
+    "topic": "E8",
+    "skill": "vowels",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "Which word has the same vowel sound as the letters in bold? b**oo**k",
+    "options": [
+      {
+        "id": "o1",
+        "text": "food",
+        "why": "Food has the long vowel /uː/, even though it is spelt with oo.",
+        "cast": "almost"
+      },
+      {
+        "id": "o2",
+        "text": "cut",
+        "why": "Cut has /ʌ/, the vowel in cup."
+      },
+      {
+        "id": "o3",
+        "text": "put",
+        "why": "Both have the short vowel /ʊ/."
+      },
+      {
+        "id": "o4",
+        "text": "boat",
+        "why": "Boat has the diphthong /əʊ/."
+      }
+    ],
+    "answer": "o3",
+    "hint": "Say it. Do not trust the spelling.",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-12-02"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "eng-0162",
+    "subject": "english",
+    "topic": "E8",
+    "skill": "vowels",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "Choose the word whose vowel matches the letters in bold. s**ai**d",
+    "options": [
+      {
+        "id": "o1",
+        "text": "bed",
+        "why": "Said is /sed/. Bed has the same short vowel /e/."
+      },
+      {
+        "id": "o2",
+        "text": "paid",
+        "why": "Paid has the diphthong /eɪ/. Said is spelt like it but sounds different.",
+        "cast": "almost"
+      },
+      {
+        "id": "o3",
+        "text": "seed",
+        "why": "Seed has the long vowel /iː/."
+      },
+      {
+        "id": "o4",
+        "text": "sad",
+        "why": "Sad has /æ/, a more open vowel than /e/."
+      }
+    ],
+    "answer": "o1",
+    "hint": "Said does not sound like paid.",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-12-02"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "eng-0163",
+    "subject": "english",
+    "topic": "E8",
+    "skill": "vowels",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "Pick the word with the same vowel sound as the letters in bold. c**au**ght",
+    "options": [
+      {
+        "id": "o1",
+        "text": "cot",
+        "why": "Cot has the short vowel /ɒ/. The pair cot and caught differ in exactly this way.",
+        "cast": "almost"
+      },
+      {
+        "id": "o2",
+        "text": "coat",
+        "why": "Coat has the diphthong /əʊ/."
+      },
+      {
+        "id": "o3",
+        "text": "cart",
+        "why": "Cart has /ɑː/, the vowel in car."
+      },
+      {
+        "id": "o4",
+        "text": "board",
+        "why": "Caught is /kɔːt/ and board is /bɔːd/. Both have the long vowel /ɔː/."
+      }
+    ],
+    "answer": "o4",
+    "hint": "This is a long vowel.",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-12-02"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "eng-0164",
+    "subject": "english",
+    "topic": "E8",
+    "skill": "diphthongs",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "Which of these words contains the diphthong /aɪ/?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "weight",
+        "why": "Weight is /weɪt/, with /eɪ/, though it is spelt like height.",
+        "cast": "almost"
+      },
+      {
+        "id": "o2",
+        "text": "height",
+        "why": "Height is /haɪt/, with the diphthong /aɪ/ as in my."
+      },
+      {
+        "id": "o3",
+        "text": "receipt",
+        "why": "Receipt has /iː/ in its stressed syllable, and the p is silent."
+      },
+      {
+        "id": "o4",
+        "text": "heard",
+        "why": "Heard has the long vowel /ɜː/."
+      }
+    ],
+    "answer": "o2",
+    "hint": "Say each word. Spelling with ei does not decide it.",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-12-02"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "eng-0165",
+    "subject": "english",
+    "topic": "E8",
+    "skill": "vowels",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "Three of these words share one vowel sound. Which word has a **different** vowel sound?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "blood",
+        "why": "Blood is /blʌd/, with the same /ʌ/ as cup, despite the oo spelling.",
+        "cast": "almost"
+      },
+      {
+        "id": "o2",
+        "text": "put",
+        "why": "Put has /ʊ/. Cup, love and blood all have /ʌ/."
+      },
+      {
+        "id": "o3",
+        "text": "love",
+        "why": "Love has /ʌ/, the same vowel as cup."
+      },
+      {
+        "id": "o4",
+        "text": "cup",
+        "why": "Cup has /ʌ/, which it shares with love and blood.",
+        "cast": "skim"
+      }
+    ],
+    "answer": "o2",
+    "hint": "Say all four aloud before choosing.",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-12-02"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "eng-0166",
+    "subject": "english",
+    "topic": "E8",
+    "skill": "vowels",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "Find the word with the same vowel sound as the letters in bold. w**or**d",
+    "options": [
+      {
+        "id": "o1",
+        "text": "sword",
+        "why": "Sword is /sɔːd/, with /ɔː/, even though it is spelt like word.",
+        "cast": "almost"
+      },
+      {
+        "id": "o2",
+        "text": "wood",
+        "why": "Wood has the short vowel /ʊ/."
+      },
+      {
+        "id": "o3",
+        "text": "ward",
+        "why": "Ward has /ɔː/, the vowel in caught."
+      },
+      {
+        "id": "o4",
+        "text": "bird",
+        "why": "Word is /wɜːd/ and bird is /bɜːd/. Both have the long vowel /ɜː/."
+      }
+    ],
+    "answer": "o4",
+    "hint": "Word does not sound like sword.",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-12-02"
+    },
+    "status": "checked"
   }
 ]

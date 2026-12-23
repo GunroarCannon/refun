@@ -36,5 +36,156 @@
       "syllabus": "2026-10-07"
     },
     "status": "checked"
+  },
+  {
+    "id": "bio-0117",
+    "subject": "biology",
+    "topic": "B5",
+    "skill": "photosynthesis",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "During photosynthesis, the oxygen given off comes from",
+    "options": [
+      {
+        "id": "o1",
+        "text": "water",
+        "why": "In the light stage, water is split by light energy. Its oxygen is released as gas."
+      },
+      {
+        "id": "o2",
+        "text": "carbon(IV) oxide",
+        "why": "The carbon and oxygen of carbon(IV) oxide go into the sugar made in the dark stage.",
+        "cast": "almost"
+      },
+      {
+        "id": "o3",
+        "text": "glucose",
+        "why": "Glucose is a product of photosynthesis, not a source of the oxygen."
+      },
+      {
+        "id": "o4",
+        "text": "chlorophyll",
+        "why": "Chlorophyll traps light energy. It is not broken down to release oxygen."
+      }
+    ],
+    "answer": "o1",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "bio-0118",
+    "subject": "biology",
+    "topic": "B5",
+    "skill": "digestive-enzymes",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "Bile helps the digestion of fats by",
+    "options": [
+      {
+        "id": "o1",
+        "text": "breaking them into fatty acids and glycerol",
+        "why": "That is the work of lipase. Bile is not an enzyme.",
+        "cast": "almost"
+      },
+      {
+        "id": "o2",
+        "text": "making the stomach contents more acidic",
+        "why": "Bile is alkaline. It helps neutralise the acid from the stomach."
+      },
+      {
+        "id": "o3",
+        "text": "emulsifying them into tiny droplets",
+        "why": "Bile breaks large fat drops into tiny droplets, giving lipase a bigger surface to work on. Bile has no enzyme."
+      },
+      {
+        "id": "o4",
+        "text": "storing them in the gall bladder",
+        "why": "The gall bladder stores bile, not fat."
+      }
+    ],
+    "answer": "o3",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "bio-0119",
+    "subject": "biology",
+    "topic": "B5",
+    "skill": "deficiency-diseases",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "A child fed mostly on cassava meals has a swollen belly, thin limbs and pale, thin hair. The diet lacks enough",
+    "options": [
+      {
+        "id": "o1",
+        "text": "carbohydrate",
+        "why": "Cassava is rich in carbohydrate. That is not what is missing."
+      },
+      {
+        "id": "o2",
+        "text": "vitamin C",
+        "why": "Lack of vitamin C causes scurvy, with bleeding gums and slow healing."
+      },
+      {
+        "id": "o3",
+        "text": "iodine",
+        "why": "Lack of iodine causes goitre, a swelling in the neck."
+      },
+      {
+        "id": "o4",
+        "text": "protein",
+        "why": "These are signs of kwashiorkor, caused by too little protein. Cassava is mostly starch."
+      }
+    ],
+    "answer": "o4",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "bio-0120",
+    "subject": "biology",
+    "topic": "B5",
+    "skill": "tooth-types",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "The long, pointed teeth a dog uses to grip and pierce its prey are the",
+    "options": [
+      {
+        "id": "o1",
+        "text": "incisors",
+        "why": "Incisors are flat, chisel-like front teeth used for cutting and biting."
+      },
+      {
+        "id": "o2",
+        "text": "canines",
+        "why": "Canines are long and pointed for holding and piercing."
+      },
+      {
+        "id": "o3",
+        "text": "molars",
+        "why": "Molars are broad cheek teeth for crushing and grinding."
+      },
+      {
+        "id": "o4",
+        "text": "carnassials",
+        "why": "Carnassials are cheek teeth that slice flesh like scissors. They are not long and pointed.",
+        "cast": "almost"
+      }
+    ],
+    "answer": "o2",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
   }
 ]

@@ -41,5 +41,173 @@
       "syllabus": "2026-10-07"
     },
     "status": "checked"
+  },
+  {
+    "id": "phy-0193",
+    "subject": "physics",
+    "topic": "P24",
+    "skill": "inclined-mirrors",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "Two plane mirrors are placed at 60° to each other. How many images of an object between them are seen?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "6",
+        "why": "The 1 was not taken away.",
+        "cast": "almost"
+      },
+      {
+        "id": "o2",
+        "text": "3",
+        "why": "That uses 180 in place of 360."
+      },
+      {
+        "id": "o3",
+        "text": "5",
+        "why": "Number of images = 360/θ - 1 = 360/60 - 1 = 5."
+      },
+      {
+        "id": "o4",
+        "text": "7",
+        "why": "That adds 1 instead of taking it away."
+      }
+    ],
+    "answer": "o3",
+    "hint": "n = 360/θ - 1",
+    "calc": {
+      "expr": "360/60-1",
+      "value": 5,
+      "unit": ""
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "phy-0194",
+    "subject": "physics",
+    "topic": "P24",
+    "skill": "concave-virtual-image",
+    "bank": "practice",
+    "difficulty": 3,
+    "stem": "An object stands 10 cm in front of a concave mirror of focal length 15 cm. Where is the image?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "30 cm behind the mirror (virtual)",
+        "why": "1/v = 1/f - 1/u = 1/15 - 1/10 = -1/30, so v = -30 cm. Negative means virtual, behind the mirror."
+      },
+      {
+        "id": "o2",
+        "text": "6 cm in front of the mirror (real)",
+        "why": "That adds 1/15 and 1/10. The formula gives 1/v = 1/f - 1/u."
+      },
+      {
+        "id": "o3",
+        "text": "30 cm in front of the mirror (real)",
+        "why": "The size is right but the sign was dropped. Inside f, the image is virtual."
+      },
+      {
+        "id": "o4",
+        "text": "5 cm in front of the mirror (real)",
+        "why": "That subtracts the distances, 15 - 10. Use the reciprocals."
+      }
+    ],
+    "answer": "o1",
+    "hint": "The object is inside the focal length.",
+    "calc": {
+      "expr": "1/(1/10-1/15)",
+      "value": 30,
+      "unit": "cm"
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "phy-0195",
+    "subject": "physics",
+    "topic": "P24",
+    "skill": "focal-length",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "A concave mirror has a radius of curvature of 40 cm. What is its focal length?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "80 cm",
+        "why": "That doubles r. The focus is halfway to the centre of curvature."
+      },
+      {
+        "id": "o2",
+        "text": "40 cm",
+        "why": "That is the radius itself, the centre of curvature."
+      },
+      {
+        "id": "o3",
+        "text": "10 cm",
+        "why": "That divides by 4. f = r/2."
+      },
+      {
+        "id": "o4",
+        "text": "20 cm",
+        "why": "f = r/2 = 40/2 = 20 cm."
+      }
+    ],
+    "answer": "o4",
+    "hint": "f = r/2",
+    "calc": {
+      "expr": "40/2",
+      "value": 20,
+      "unit": "cm"
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "phy-0196",
+    "subject": "physics",
+    "topic": "P24",
+    "skill": "convex-mirror-use",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "Why are convex mirrors used as driving mirrors?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "They give larger images so cars look closer",
+        "why": "Convex mirrors make images smaller. Concave mirrors can magnify."
+      },
+      {
+        "id": "o2",
+        "text": "They show a wide view with upright images",
+        "why": "A convex mirror gives upright, smaller images over a wide field of view."
+      },
+      {
+        "id": "o3",
+        "text": "They form real images that can be caught on a screen",
+        "why": "Convex mirrors only form virtual images."
+      },
+      {
+        "id": "o4",
+        "text": "They bring sunlight to a focus for brighter images",
+        "why": "That describes a concave mirror, and it is not why drivers use one."
+      }
+    ],
+    "answer": "o2",
+    "hint": "What does a driver need to see?",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
   }
 ]

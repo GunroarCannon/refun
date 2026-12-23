@@ -1,0 +1,160 @@
+[
+  {
+    "id": "phy-0173",
+    "subject": "physics",
+    "topic": "P19",
+    "skill": "sea-breeze",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "Why does a sea breeze blow from the sea to the land during the day?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Sea warms faster, so air rises over it and land air flows out",
+        "why": "The sea warms more slowly, because water has a high specific heat capacity.",
+        "cast": "skim"
+      },
+      {
+        "id": "o2",
+        "text": "Land warms faster, so air rises over it and sea air flows in",
+        "why": "Land heats up faster than the sea. Warm air over the land rises, and cooler air from the sea moves in."
+      },
+      {
+        "id": "o3",
+        "text": "Hot air sinks over the land and pulls sea air in",
+        "why": "Hot air rises. It does not sink."
+      },
+      {
+        "id": "o4",
+        "text": "Radiation from the sun pushes air from the sea",
+        "why": "Radiation heats the ground. It does not push the air."
+      }
+    ],
+    "answer": "o2",
+    "hint": "Which warms faster in sunshine, land or sea?",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "phy-0174",
+    "subject": "physics",
+    "topic": "P19",
+    "skill": "conduction-rate",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "A copper rod 0.5 m long with a cross-sectional area of 2 x 10^-4^ m^2^ has its ends at 100 °C and 20 °C. Its thermal conductivity is 400 W/m K. At what rate does heat flow along it?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "3.2 W",
+        "why": "That multiplies by the length. A longer rod carries less heat, so divide by L."
+      },
+      {
+        "id": "o2",
+        "text": "16 W",
+        "why": "That uses 100 °C, not the difference of 80 °C."
+      },
+      {
+        "id": "o3",
+        "text": "19.2 W",
+        "why": "That adds the temperatures. Use the difference."
+      },
+      {
+        "id": "o4",
+        "text": "12.8 W",
+        "why": "Q/t = kAΔθ/L = 400 x 2 x 10^-4^ x 80/0.5 = 12.8 W."
+      }
+    ],
+    "answer": "o4",
+    "hint": "Use the temperature difference.",
+    "calc": {
+      "expr": "400*2e-4*(100-20)/0.5",
+      "value": 12.8,
+      "unit": "W"
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "phy-0175",
+    "subject": "physics",
+    "topic": "P19",
+    "skill": "vacuum-flask",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "In a vacuum flask, what does the vacuum between the double walls stop?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Conduction and convection",
+        "why": "Each needs particles. A vacuum has none, so they cannot happen."
+      },
+      {
+        "id": "o2",
+        "text": "Radiation",
+        "why": "Radiation can cross a vacuum. The silvered walls cut it down."
+      },
+      {
+        "id": "o3",
+        "text": "Conduction only",
+        "why": "Convection needs a fluid, and the vacuum stops that too."
+      },
+      {
+        "id": "o4",
+        "text": "Evaporation from the drink",
+        "why": "The stopper stops evaporation, not the vacuum."
+      }
+    ],
+    "answer": "o1",
+    "hint": "Which kinds of heat transfer need particles?",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "phy-0176",
+    "subject": "physics",
+    "topic": "P19",
+    "skill": "radiation-surfaces",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "Two identical cans of hot water, one dull black and one shiny silver, cool in the same room. Which statement is right?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "The shiny can cools faster, because it reflects heat away",
+        "why": "Shiny surfaces are poor emitters, so the shiny can stays hot longer."
+      },
+      {
+        "id": "o2",
+        "text": "They cool at the same rate, since colour does not matter",
+        "why": "The surface affects radiation, so the rates differ."
+      },
+      {
+        "id": "o3",
+        "text": "The dull black can cools faster, because it radiates more",
+        "why": "Dull black surfaces are good emitters of radiation. Shiny ones are poor emitters."
+      },
+      {
+        "id": "o4",
+        "text": "The black can cools faster because black paint conducts better",
+        "why": "The difference is in radiation, not conduction."
+      }
+    ],
+    "answer": "o3",
+    "hint": "Good absorbers are good emitters.",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  }
+]

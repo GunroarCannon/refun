@@ -1,0 +1,162 @@
+[
+  {
+    "id": "phy-0117",
+    "subject": "physics",
+    "topic": "P5",
+    "skill": "principle-of-moments",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "A uniform metre rule balances on a pivot at its 50 cm mark. A 4 N weight hangs at the 20 cm mark. At which mark must a 6 N weight hang to balance it?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "20 cm mark",
+        "why": "20 cm is the distance from the pivot, not the mark on the rule.",
+        "cast": "almost"
+      },
+      {
+        "id": "o2",
+        "text": "70 cm mark",
+        "why": "4 N x 30 cm = 6 N x d, so d = 20 cm from the pivot, on the other side: 50 + 20 = 70 cm."
+      },
+      {
+        "id": "o3",
+        "text": "63.3 cm mark",
+        "why": "That measures the 4 N weight's distance from the end of the rule. Measure from the pivot."
+      },
+      {
+        "id": "o4",
+        "text": "95 cm mark",
+        "why": "The ratio is upside down. The heavier weight sits closer to the pivot."
+      }
+    ],
+    "answer": "o2",
+    "hint": "Distances are measured from the pivot.",
+    "calc": {
+      "expr": "50+4*(50-20)/6",
+      "value": 70,
+      "unit": "cm"
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "phy-0118",
+    "subject": "physics",
+    "topic": "P5",
+    "skill": "stability",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "A lorry with heavy goods tied on its roof is more likely to topple on a sharp bend. Why?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Its centre of gravity is lowered",
+        "why": "A lower centre of gravity makes it more stable, not less.",
+        "cast": "skim"
+      },
+      {
+        "id": "o2",
+        "text": "Its base area becomes smaller",
+        "why": "The wheels and base do not change when goods are loaded."
+      },
+      {
+        "id": "o3",
+        "text": "Its total weight is reduced",
+        "why": "Loading goods adds weight. Weight alone does not decide stability."
+      },
+      {
+        "id": "o4",
+        "text": "Its centre of gravity is raised",
+        "why": "A high centre of gravity tips outside the base at a smaller tilt."
+      }
+    ],
+    "answer": "o4",
+    "hint": "Where is the extra mass?",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "phy-0119",
+    "subject": "physics",
+    "topic": "P5",
+    "skill": "lamis-theorem",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "Three forces keep a point in equilibrium. By Lami's theorem, each force is proportional to which of these?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "The sine of the angle between the other two forces",
+        "why": "Lami: F~1~/sin α = F~2~/sin β = F~3~/sin γ, where each angle is opposite its force."
+      },
+      {
+        "id": "o2",
+        "text": "The cosine of the angle between the other two forces",
+        "why": "Lami uses sine, as in the sine rule for a triangle."
+      },
+      {
+        "id": "o3",
+        "text": "The sine of the angle it makes with the horizontal",
+        "why": "The angle is between the other two forces, not with the ground."
+      },
+      {
+        "id": "o4",
+        "text": "The size of the angle between the other two forces",
+        "why": "It is the sine of the angle, not the angle itself."
+      }
+    ],
+    "answer": "o1",
+    "hint": "It looks like the sine rule.",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "phy-0120",
+    "subject": "physics",
+    "topic": "P5",
+    "skill": "equilibrium-conditions",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "A body acted on by several forces stays at rest and does not turn. Which statement must be true?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Resultant force is zero, but moments may be unbalanced",
+        "why": "Unbalanced moments would make it turn.",
+        "cast": "almost"
+      },
+      {
+        "id": "o2",
+        "text": "Clockwise moments are greater than anticlockwise moments",
+        "why": "Then it would turn clockwise. They must be equal."
+      },
+      {
+        "id": "o3",
+        "text": "Resultant force is zero and total moment is zero",
+        "why": "No sliding needs zero resultant force. No turning needs zero total moment."
+      },
+      {
+        "id": "o4",
+        "text": "Every force acting on it is equal in size",
+        "why": "Forces can differ in size and still balance."
+      }
+    ],
+    "answer": "o3",
+    "hint": "Think: no sliding, no turning.",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  }
+]

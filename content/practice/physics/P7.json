@@ -1,0 +1,166 @@
+[
+  {
+    "id": "phy-0125",
+    "subject": "physics",
+    "topic": "P7",
+    "skill": "coefficient-of-friction",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "A 20 kg box needs a horizontal force of 60 N to keep it sliding at steady speed across a level floor. What is the coefficient of kinetic friction? (g = 10 m/s^2^)",
+    "options": [
+      {
+        "id": "o1",
+        "text": "3",
+        "why": "That divides by the mass. μ = F/R, and R is the weight in newtons.",
+        "cast": "units"
+      },
+      {
+        "id": "o2",
+        "text": "0.3",
+        "why": "Steady speed, so friction = 60 N. R = mg = 200 N. μ = 60/200 = 0.3."
+      },
+      {
+        "id": "o3",
+        "text": "3.33",
+        "why": "The fraction is upside down. μ = friction/normal reaction."
+      },
+      {
+        "id": "o4",
+        "text": "0, because it moves at steady speed",
+        "why": "Steady speed means the forces balance, not that friction is zero."
+      }
+    ],
+    "answer": "o2",
+    "hint": "At steady speed, the push equals the friction.",
+    "calc": {
+      "expr": "60/(20*10)",
+      "value": 0.3,
+      "unit": ""
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "phy-0126",
+    "subject": "physics",
+    "topic": "P7",
+    "skill": "friction-on-slope",
+    "bank": "practice",
+    "difficulty": 3,
+    "stem": "A 5 kg block slides down a rough plane inclined at 30° to the horizontal. The coefficient of kinetic friction is 0.4. What friction force acts on it? (g = 10 m/s^2^)",
+    "options": [
+      {
+        "id": "o1",
+        "text": "20 N",
+        "why": "That uses R = mg. On a slope, R = mg cos θ."
+      },
+      {
+        "id": "o2",
+        "text": "10 N",
+        "why": "That uses mg sin θ for R. The sine part acts along the slope."
+      },
+      {
+        "id": "o3",
+        "text": "25 N",
+        "why": "That is mg sin 30°, the pull down the slope, not the friction."
+      },
+      {
+        "id": "o4",
+        "text": "17.3 N",
+        "why": "R = mg cos 30° = 50 x 0.866 = 43.3 N. Friction = 0.4 x 43.3 = 17.3 N."
+      }
+    ],
+    "answer": "o4",
+    "hint": "Find the normal reaction first.",
+    "calc": {
+      "expr": "0.4*5*10*cos(radians(30))",
+      "value": 17.3,
+      "unit": "N"
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "phy-0127",
+    "subject": "physics",
+    "topic": "P7",
+    "skill": "static-and-kinetic",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "Why is it harder to start pushing a heavy cupboard than to keep it moving?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Static friction is greater than kinetic friction",
+        "why": "Before it moves, the surfaces grip more. Once sliding, friction drops."
+      },
+      {
+        "id": "o2",
+        "text": "Kinetic friction is greater than static friction",
+        "why": "That is the wrong way round. Then it would be harder to keep it moving.",
+        "cast": "skim"
+      },
+      {
+        "id": "o3",
+        "text": "The cupboard gets lighter once it starts moving",
+        "why": "Its mass and weight do not change."
+      },
+      {
+        "id": "o4",
+        "text": "Friction disappears once it starts moving",
+        "why": "Friction still acts while sliding. It is just smaller."
+      }
+    ],
+    "answer": "o1",
+    "hint": "Compare friction before and after it moves.",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "phy-0128",
+    "subject": "physics",
+    "topic": "P7",
+    "skill": "terminal-velocity",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "A raindrop falling through air reaches its terminal velocity. What is true at that moment?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Its acceleration is 10 m/s^2^, as in free fall",
+        "why": "Free fall has no air resistance. Here drag balances the weight."
+      },
+      {
+        "id": "o2",
+        "text": "Its velocity is zero for an instant",
+        "why": "It is still falling, at its greatest steady speed."
+      },
+      {
+        "id": "o3",
+        "text": "Its acceleration is zero",
+        "why": "Drag plus upthrust now equal its weight, so the net force and the acceleration are zero."
+      },
+      {
+        "id": "o4",
+        "text": "The drag on it has become zero",
+        "why": "Drag is at its largest. It balances the weight."
+      }
+    ],
+    "answer": "o3",
+    "hint": "Terminal velocity is a steady speed.",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  }
+]

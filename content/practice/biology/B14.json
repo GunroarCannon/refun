@@ -76,5 +76,163 @@
       "syllabus": "2026-10-07"
     },
     "status": "checked"
+  },
+  {
+    "id": "bio-0155",
+    "subject": "biology",
+    "topic": "B14",
+    "skill": "feeding-relationships",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "A tapeworm lives in the intestine of a pig, absorbing its digested food and harming it. This relationship is",
+    "options": [
+      {
+        "id": "o1",
+        "text": "commensalism",
+        "why": "In commensalism one gains and the other is not harmed. Here the pig is harmed.",
+        "cast": "almost"
+      },
+      {
+        "id": "o2",
+        "text": "mutualism",
+        "why": "In mutualism each partner gains. The pig gains nothing."
+      },
+      {
+        "id": "o3",
+        "text": "parasitism",
+        "why": "The tapeworm gains and the pig is harmed, so the tapeworm is a parasite."
+      },
+      {
+        "id": "o4",
+        "text": "predation",
+        "why": "A predator kills and eats its prey. The tapeworm keeps its host alive."
+      }
+    ],
+    "answer": "o3",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "bio-0156",
+    "subject": "biology",
+    "topic": "B14",
+    "skill": "energy-flow",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "Assume 10% of the energy at one level passes to the next. If the grass in a field traps 50000 kJ, how much reaches the secondary consumers?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "500 kJ",
+        "why": "Grass to primary consumer: 10% of 50000 kJ = 5000 kJ. Primary to secondary: 10% of 5000 kJ = 500 kJ."
+      },
+      {
+        "id": "o2",
+        "text": "5000 kJ",
+        "why": "That is what reaches the primary consumers. One more step is needed.",
+        "cast": "almost"
+      },
+      {
+        "id": "o3",
+        "text": "50 kJ",
+        "why": "That takes one step too many. It is what reaches the tertiary consumers."
+      },
+      {
+        "id": "o4",
+        "text": "45000 kJ",
+        "why": "That takes 10% away instead of keeping 10%. Most energy is lost at each step."
+      }
+    ],
+    "answer": "o1",
+    "hint": "Take 10% once for each arrow from the grass.",
+    "calc": {
+      "expr": "50000 * 0.1 * 0.1",
+      "value": 500,
+      "unit": "kJ"
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "bio-0157",
+    "subject": "biology",
+    "topic": "B14",
+    "skill": "food-chains",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "In the food chain maize, grasshopper, lizard, hawk, drawn with arrows, the arrows show the direction in which",
+    "options": [
+      {
+        "id": "o1",
+        "text": "the animals hunt",
+        "why": "The hawk hunts the lizard, but the arrow points to the hawk. Arrows point to the eater.",
+        "cast": "almost"
+      },
+      {
+        "id": "o2",
+        "text": "energy flows",
+        "why": "Each arrow points from the food to the eater, showing energy passing along the chain."
+      },
+      {
+        "id": "o3",
+        "text": "numbers of organisms increase",
+        "why": "Numbers usually fall along a chain, and arrows do not show numbers."
+      },
+      {
+        "id": "o4",
+        "text": "carbon(IV) oxide is released",
+        "why": "Every level releases carbon(IV) oxide in respiration. The arrows show feeding."
+      }
+    ],
+    "answer": "o2",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "bio-0158",
+    "subject": "biology",
+    "topic": "B14",
+    "skill": "carbon-cycle",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "Which process removes carbon(IV) oxide from the air in the carbon cycle?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Respiration",
+        "why": "Respiration returns carbon(IV) oxide to the air.",
+        "cast": "skim"
+      },
+      {
+        "id": "o2",
+        "text": "Burning of firewood",
+        "why": "Burning releases carbon(IV) oxide."
+      },
+      {
+        "id": "o3",
+        "text": "Decay of dead leaves",
+        "why": "Decomposers respire as they break down dead matter, releasing carbon(IV) oxide."
+      },
+      {
+        "id": "o4",
+        "text": "Photosynthesis",
+        "why": "Green plants take in carbon(IV) oxide and build it into sugars."
+      }
+    ],
+    "answer": "o4",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
   }
 ]

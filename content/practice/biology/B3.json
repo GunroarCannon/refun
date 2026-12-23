@@ -1,0 +1,153 @@
+[
+  {
+    "id": "bio-0109",
+    "subject": "biology",
+    "topic": "B3",
+    "skill": "mimicry-camouflage",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "A harmless hoverfly has black and yellow bands like a stinging wasp, so birds leave it alone. This is",
+    "options": [
+      {
+        "id": "o1",
+        "text": "mimicry",
+        "why": "A harmless animal copies the look of a dangerous one and is protected by the copy."
+      },
+      {
+        "id": "o2",
+        "text": "camouflage",
+        "why": "Camouflage helps an animal blend into its background. These bands make the hoverfly stand out.",
+        "cast": "almost"
+      },
+      {
+        "id": "o3",
+        "text": "warning colouration",
+        "why": "The wasp has warning colours backed by a real sting. The hoverfly only copies them."
+      },
+      {
+        "id": "o4",
+        "text": "countershading",
+        "why": "Countershading is a dark back and pale belly that hides an animal's shape. It is not about copying another animal."
+      }
+    ],
+    "answer": "o1",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "bio-0110",
+    "subject": "biology",
+    "topic": "B3",
+    "skill": "social-insects",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "What is the main job of the drones in a honeybee colony?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Collecting nectar and pollen",
+        "why": "Workers collect food. They are sterile females, not drones."
+      },
+      {
+        "id": "o2",
+        "text": "Laying all the eggs",
+        "why": "Only the queen lays eggs in the hive."
+      },
+      {
+        "id": "o3",
+        "text": "Mating with a new queen",
+        "why": "Drones are the male bees. Their job is to mate with a young queen."
+      },
+      {
+        "id": "o4",
+        "text": "Guarding the hive entrance",
+        "why": "Guarding is done by workers, which have stings. Drones have no sting.",
+        "cast": "almost"
+      }
+    ],
+    "answer": "o3",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "bio-0111",
+    "subject": "biology",
+    "topic": "B3",
+    "skill": "beaks-feet-teeth",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "A bird has a strong hooked beak and sharp curved talons. Its food is most likely",
+    "options": [
+      {
+        "id": "o1",
+        "text": "seeds it cracks open",
+        "why": "Seed-eaters have short, thick, cone-shaped beaks for cracking seeds."
+      },
+      {
+        "id": "o2",
+        "text": "small animals it catches and tears",
+        "why": "Talons grip prey and the hooked beak tears flesh, as in a hawk or eagle."
+      },
+      {
+        "id": "o3",
+        "text": "nectar from flowers",
+        "why": "Nectar feeders have long, thin beaks that reach into flowers."
+      },
+      {
+        "id": "o4",
+        "text": "water plants and tiny animals strained from mud",
+        "why": "That needs a broad, flat bill like a duck's, with webbed feet for swimming."
+      }
+    ],
+    "answer": "o2",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "bio-0112",
+    "subject": "biology",
+    "topic": "B3",
+    "skill": "feature-to-job",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "The sunken stomata and thick waxy cuticle of a desert plant help it to",
+    "options": [
+      {
+        "id": "o1",
+        "text": "take in more carbon(IV) oxide",
+        "why": "Sunken stomata slow gas exchange a little. Their job is to save water."
+      },
+      {
+        "id": "o2",
+        "text": "absorb more light for photosynthesis",
+        "why": "A waxy layer reflects some light. It is there to stop water escaping."
+      },
+      {
+        "id": "o3",
+        "text": "store water inside its stem",
+        "why": "Water is stored in fleshy tissue, not in the cuticle or the stomata.",
+        "cast": "almost"
+      },
+      {
+        "id": "o4",
+        "text": "reduce water loss",
+        "why": "These features slow transpiration, so the plant keeps more of the little water it gets."
+      }
+    ],
+    "answer": "o4",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  }
+]

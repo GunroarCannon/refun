@@ -1,0 +1,154 @@
+[
+  {
+    "id": "bio-0163",
+    "subject": "biology",
+    "topic": "B16",
+    "skill": "savanna-types",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "Compared with the Sudan savanna, the Guinea savanna has",
+    "options": [
+      {
+        "id": "o1",
+        "text": "less rainfall and shorter grasses",
+        "why": "That describes the Sudan savanna, which is further north.",
+        "cast": "almost"
+      },
+      {
+        "id": "o2",
+        "text": "only short grass and no trees",
+        "why": "Guinea savanna has tall grasses with scattered trees."
+      },
+      {
+        "id": "o3",
+        "text": "more rainfall and taller grasses",
+        "why": "Guinea savanna lies further south. It gets more rain, so its grasses and trees are taller."
+      },
+      {
+        "id": "o4",
+        "text": "a longer dry season each year",
+        "why": "The dry season grows longer as you go north, so Sudan savanna has the longer one."
+      }
+    ],
+    "answer": "o3",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "bio-0164",
+    "subject": "biology",
+    "topic": "B16",
+    "skill": "nigerian-biomes",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "Which of these is a montane (highland) region in Nigeria?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Obudu Plateau",
+        "why": "Obudu in Cross River State is a highland area, cool enough for montane vegetation."
+      },
+      {
+        "id": "o2",
+        "text": "Niger Delta",
+        "why": "The Niger Delta is low-lying swamp and mangrove."
+      },
+      {
+        "id": "o3",
+        "text": "Lake Chad basin",
+        "why": "The Lake Chad basin is flat, dry and near the desert edge."
+      },
+      {
+        "id": "o4",
+        "text": "Lagos lagoon",
+        "why": "The Lagos lagoon is at sea level on the coast."
+      }
+    ],
+    "answer": "o1",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "bio-0165",
+    "subject": "biology",
+    "topic": "B16",
+    "skill": "nigerian-biomes",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "Which description fits the tropical rainforest of southern Nigeria?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Tall trees in layers, with a closed canopy",
+        "why": "Heavy rain all year supports tall evergreen trees in layers, with their tops meeting overhead."
+      },
+      {
+        "id": "o2",
+        "text": "Scattered trees among tall grasses",
+        "why": "That is Guinea savanna.",
+        "cast": "almost"
+      },
+      {
+        "id": "o3",
+        "text": "Short grass with thorny trees such as acacia",
+        "why": "That is the drier Sudan savanna in the north."
+      },
+      {
+        "id": "o4",
+        "text": "Sand dunes with very few plants",
+        "why": "That is desert."
+      }
+    ],
+    "answer": "o1",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "bio-0166",
+    "subject": "biology",
+    "topic": "B16",
+    "skill": "savanna-types",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "Travelling by road from Lagos north to Sokoto, in which order are the vegetation belts met?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Rainforest, Sudan savanna, Guinea savanna",
+        "why": "Guinea savanna is wetter, so it comes before Sudan savanna going north.",
+        "cast": "almost"
+      },
+      {
+        "id": "o2",
+        "text": "Guinea savanna, rainforest, Sudan savanna",
+        "why": "Lagos is in the forest belt, so the journey starts in rainforest."
+      },
+      {
+        "id": "o3",
+        "text": "Rainforest, Guinea savanna, Sudan savanna",
+        "why": "Rainfall falls as you move north, so forest gives way to Guinea and then Sudan savanna."
+      },
+      {
+        "id": "o4",
+        "text": "Sudan savanna, Guinea savanna, rainforest",
+        "why": "That is the order going south, from Sokoto to Lagos.",
+        "cast": "skim"
+      }
+    ],
+    "answer": "o3",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  }
+]

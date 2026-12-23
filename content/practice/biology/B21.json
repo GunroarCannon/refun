@@ -81,5 +81,221 @@
       "syllabus": "2026-10-07"
     },
     "status": "checked"
+  },
+  {
+    "id": "bio-0183",
+    "subject": "biology",
+    "topic": "B21",
+    "skill": "dihybrid-cross",
+    "bank": "practice",
+    "difficulty": 3,
+    "stem": "In peas, round (R) is dominant to wrinkled (r) and yellow (Y) is dominant to green (y). Two RrYy plants are crossed and give 160 offspring. How many are expected to be wrinkled and green?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "30 plants",
+        "why": "That is 3/16, the share for round green or for wrinkled yellow.",
+        "cast": "almost"
+      },
+      {
+        "id": "o2",
+        "text": "90 plants",
+        "why": "That is 9/16, the share for round yellow.",
+        "cast": "skim"
+      },
+      {
+        "id": "o3",
+        "text": "10 plants",
+        "why": "The ratio is 9:3:3:1. Wrinkled and green is the 1 in 16: 160 / 16 = 10."
+      },
+      {
+        "id": "o4",
+        "text": "40 plants",
+        "why": "That uses 1/4, as if it were a one-gene cross."
+      }
+    ],
+    "answer": "o3",
+    "hint": "Write the 9:3:3:1 ratio. Which class has two recessive traits?",
+    "calc": {
+      "expr": "160 * 1 / 16",
+      "value": 10,
+      "unit": "plants"
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "bio-0184",
+    "subject": "biology",
+    "topic": "B21",
+    "skill": "monohybrid-cross",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "A tall pea plant (Tt) is crossed with a short pea plant (tt). What percentage of the offspring is expected to be tall?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "50%",
+        "why": "Tt x tt gives Tt and tt in equal numbers. Half are tall: 1/2 x 100 = 50%."
+      },
+      {
+        "id": "o2",
+        "text": "75%",
+        "why": "That is the result of Tt x Tt, which gives 3 tall to 1 short.",
+        "cast": "almost"
+      },
+      {
+        "id": "o3",
+        "text": "100%",
+        "why": "Every child would be tall only if the tall parent were TT."
+      },
+      {
+        "id": "o4",
+        "text": "25%",
+        "why": "That is the share of short plants from Tt x Tt."
+      }
+    ],
+    "answer": "o1",
+    "hint": "Draw a Punnett square with T and t across the top.",
+    "calc": {
+      "expr": "1 / 2 * 100",
+      "value": 50,
+      "unit": "%"
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "bio-0185",
+    "subject": "biology",
+    "topic": "B21",
+    "skill": "genotype-cross",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "Two parents with genotype AS already have three children, none of them SS. What is the chance that their fourth child is SS?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "1, since one child in four must be SS",
+        "why": "One in four is a chance for each child, not a promise that one in every four children will be SS.",
+        "cast": "almost"
+      },
+      {
+        "id": "o2",
+        "text": "1/4",
+        "why": "Each child is a fresh cross of AS x AS. The chance of SS is 1/4 every time, whatever happened before."
+      },
+      {
+        "id": "o3",
+        "text": "1/2",
+        "why": "That is the chance of AS, a carrier like the parents."
+      },
+      {
+        "id": "o4",
+        "text": "1/16",
+        "why": "Multiplying 1/4 by 1/4 treats it as two events. Only one child is being asked about."
+      }
+    ],
+    "answer": "o2",
+    "hint": "Earlier children do not change the odds for the next.",
+    "calc": {
+      "expr": "1 / 4",
+      "value": 0.25,
+      "unit": "probability"
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "bio-0186",
+    "subject": "biology",
+    "topic": "B21",
+    "skill": "blood-group-cross",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "A man of blood group AB marries a woman of blood group O. Which blood groups can their children have?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "AB or O",
+        "why": "Those are the parents' groups. A child gets one allele from each parent, so a child cannot be AB or O.",
+        "cast": "almost"
+      },
+      {
+        "id": "o2",
+        "text": "A, B, AB or O",
+        "why": "AB needs I^A^ and I^B^ together, and O needs i from each parent. The father has no i."
+      },
+      {
+        "id": "o3",
+        "text": "O only",
+        "why": "O needs i from the father too, but he has only I^A^ and I^B^."
+      },
+      {
+        "id": "o4",
+        "text": "A or B",
+        "why": "The man gives I^A^ or I^B^ and the woman always gives i. The children are I^A^i (group A) or I^B^i (group B)."
+      }
+    ],
+    "answer": "o4",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "bio-0187",
+    "subject": "biology",
+    "topic": "B21",
+    "skill": "sex-linkage",
+    "bank": "practice",
+    "difficulty": 3,
+    "stem": "A woman who carries the gene for haemophilia (X^H^X^h^) marries a man without it (X^H^Y). What fraction of their sons is expected to have haemophilia?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "1/2",
+        "why": "Sons get their X from the mother. Half her eggs carry X^h^, so half the sons are X^h^Y."
+      },
+      {
+        "id": "o2",
+        "text": "1/4",
+        "why": "That is the fraction of all the children. The question asks only about sons.",
+        "cast": "skim"
+      },
+      {
+        "id": "o3",
+        "text": "No sons at all",
+        "why": "The father passes no X to his sons, but the mother does, and she carries the gene.",
+        "cast": "almost"
+      },
+      {
+        "id": "o4",
+        "text": "All",
+        "why": "Only half of the mother's eggs carry X^h^, so only half the sons are affected."
+      }
+    ],
+    "answer": "o1",
+    "hint": "Sons get their X chromosome from the mother.",
+    "calc": {
+      "expr": "1 / 2",
+      "value": 0.5,
+      "unit": "fraction of sons"
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
   }
 ]

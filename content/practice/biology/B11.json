@@ -1,0 +1,155 @@
+[
+  {
+    "id": "bio-0142",
+    "subject": "biology",
+    "topic": "B11",
+    "skill": "germination-conditions",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "Cowpea seeds on damp cotton wool were kept warm in a sealed flask with all the oxygen removed. They did not germinate. This shows that germination needs",
+    "options": [
+      {
+        "id": "o1",
+        "text": "oxygen",
+        "why": "The seeds had water and warmth. Only oxygen was missing, and it is needed for respiration in the seed."
+      },
+      {
+        "id": "o2",
+        "text": "light",
+        "why": "Most seeds do not need light to germinate. Light was not the factor changed here.",
+        "cast": "almost"
+      },
+      {
+        "id": "o3",
+        "text": "water",
+        "why": "The cotton wool was damp, so the seeds had water.",
+        "cast": "skim"
+      },
+      {
+        "id": "o4",
+        "text": "warmth",
+        "why": "The flask was kept warm, so warmth was present."
+      }
+    ],
+    "answer": "o1",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "bio-0143",
+    "subject": "biology",
+    "topic": "B11",
+    "skill": "epigeal-hypogeal",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "In epigeal germination, as in cowpea, the cotyledons",
+    "options": [
+      {
+        "id": "o1",
+        "text": "stay below the soil surface",
+        "why": "That is hypogeal germination, seen in maize.",
+        "cast": "almost"
+      },
+      {
+        "id": "o2",
+        "text": "are carried above the soil",
+        "why": "Epigeal means above ground. The cotyledons are pushed up into the air."
+      },
+      {
+        "id": "o3",
+        "text": "grow into the first root",
+        "why": "The first root grows from the radicle."
+      },
+      {
+        "id": "o4",
+        "text": "dissolve before germination starts",
+        "why": "The cotyledons feed the seedling during germination, so they are still there."
+      }
+    ],
+    "answer": "o2",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "bio-0144",
+    "subject": "biology",
+    "topic": "B11",
+    "skill": "epigeal-hypogeal",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "In epigeal germination, which part lengthens and lifts the cotyledons out of the soil?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Epicotyl",
+        "why": "The epicotyl lengthens in hypogeal germination, leaving the cotyledons below ground.",
+        "cast": "almost"
+      },
+      {
+        "id": "o2",
+        "text": "Radicle",
+        "why": "The radicle grows downwards to form the root."
+      },
+      {
+        "id": "o3",
+        "text": "Plumule",
+        "why": "The plumule becomes the shoot. It is carried up, but it does not do the lifting."
+      },
+      {
+        "id": "o4",
+        "text": "Hypocotyl",
+        "why": "The hypocotyl, the part below the cotyledons, grows fast and lifts them up."
+      }
+    ],
+    "answer": "o4",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "bio-0145",
+    "subject": "biology",
+    "topic": "B11",
+    "skill": "seed-structure",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "A maize grain stores food for the young seedling mainly in its",
+    "options": [
+      {
+        "id": "o1",
+        "text": "endosperm",
+        "why": "In maize the food store is the endosperm. The single cotyledon absorbs food from it."
+      },
+      {
+        "id": "o2",
+        "text": "cotyledon",
+        "why": "In beans the cotyledons store food. In maize the cotyledon only passes food from the endosperm to the embryo.",
+        "cast": "almost"
+      },
+      {
+        "id": "o3",
+        "text": "plumule",
+        "why": "The plumule is the young shoot. It uses food, it does not store it."
+      },
+      {
+        "id": "o4",
+        "text": "pericarp",
+        "why": "The pericarp is the fruit wall fused to the seed coat. It protects the grain."
+      }
+    ],
+    "answer": "o1",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  }
+]

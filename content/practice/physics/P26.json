@@ -1,0 +1,171 @@
+[
+  {
+    "id": "phy-0201",
+    "subject": "physics",
+    "topic": "P26",
+    "skill": "lens-power",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "A converging lens has a focal length of 25 cm. What is its power?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "+0.04 D",
+        "why": "f was left in cm. Change it to 0.25 m first.",
+        "cast": "units"
+      },
+      {
+        "id": "o2",
+        "text": "+0.25 D",
+        "why": "That is f in metres. Power is 1/f.",
+        "cast": "almost"
+      },
+      {
+        "id": "o3",
+        "text": "+4 D",
+        "why": "Power = 1/f in metres = 1/0.25 = +4 D."
+      },
+      {
+        "id": "o4",
+        "text": "+25 D",
+        "why": "That is f in cm, not its reciprocal."
+      }
+    ],
+    "answer": "o3",
+    "hint": "Change f to metres.",
+    "calc": {
+      "expr": "1/0.25",
+      "value": 4,
+      "unit": "D"
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "phy-0202",
+    "subject": "physics",
+    "topic": "P26",
+    "skill": "eye-defects",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "A student cannot see the board clearly from the back of the class, but can read a book held close. Which lens corrects this?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "A diverging (concave) lens",
+        "why": "This is short sight. A diverging lens spreads the light so the eye focuses it on the retina."
+      },
+      {
+        "id": "o2",
+        "text": "A converging (convex) lens",
+        "why": "That corrects long sight, where near things are blurred."
+      },
+      {
+        "id": "o3",
+        "text": "A plane glass lens",
+        "why": "Plane glass does not bend the light enough to change the focus."
+      },
+      {
+        "id": "o4",
+        "text": "A cylindrical lens",
+        "why": "That corrects astigmatism, not short sight."
+      }
+    ],
+    "answer": "o1",
+    "hint": "Near is clear, far is blurred: what is the defect called?",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "phy-0203",
+    "subject": "physics",
+    "topic": "P26",
+    "skill": "magnifying-glass",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "A magnifying glass of focal length 5 cm forms its final image at the near point, 25 cm from the eye. What is its angular magnification?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "5",
+        "why": "That is D/f, which is for an image at infinity."
+      },
+      {
+        "id": "o2",
+        "text": "0.2",
+        "why": "That is f/D, upside down."
+      },
+      {
+        "id": "o3",
+        "text": "30",
+        "why": "That adds D and f. Use M = 1 + D/f."
+      },
+      {
+        "id": "o4",
+        "text": "6",
+        "why": "With the image at the near point, M = 1 + D/f = 1 + 25/5 = 6."
+      }
+    ],
+    "answer": "o4",
+    "hint": "Image at the near point: M = 1 + D/f.",
+    "calc": {
+      "expr": "1+25/5",
+      "value": 6,
+      "unit": ""
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "phy-0204",
+    "subject": "physics",
+    "topic": "P26",
+    "skill": "telescope",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "An astronomical telescope in normal adjustment has an objective of focal length 100 cm and an eyepiece of focal length 5 cm. What is its angular magnification?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "0.05",
+        "why": "That is f~e~/f~o~, upside down."
+      },
+      {
+        "id": "o2",
+        "text": "20",
+        "why": "M = f~o~/f~e~ = 100/5 = 20."
+      },
+      {
+        "id": "o3",
+        "text": "105",
+        "why": "That adds them. 105 cm is the length of the tube."
+      },
+      {
+        "id": "o4",
+        "text": "500",
+        "why": "That multiplies them. M is a ratio."
+      }
+    ],
+    "answer": "o2",
+    "hint": "M = f~o~/f~e~",
+    "calc": {
+      "expr": "100/5",
+      "value": 20,
+      "unit": ""
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  }
+]

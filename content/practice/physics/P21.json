@@ -1,0 +1,166 @@
+[
+  {
+    "id": "phy-0181",
+    "subject": "physics",
+    "topic": "P21",
+    "skill": "echo-speed",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "A student claps 85 m from a tall wall and hears the echo 0.5 s later. What is the speed of sound in air?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "170 m/s",
+        "why": "That counts only one trip. The echo travels there and back.",
+        "cast": "almost"
+      },
+      {
+        "id": "o2",
+        "text": "340 m/s",
+        "why": "The sound goes to the wall and back: 2 x 85 = 170 m in 0.5 s. v = 170/0.5 = 340 m/s."
+      },
+      {
+        "id": "o3",
+        "text": "42.5 m/s",
+        "why": "That multiplies distance by time. Speed is distance divided by time."
+      },
+      {
+        "id": "o4",
+        "text": "680 m/s",
+        "why": "That doubles the distance and also halves the time. Do only one of them."
+      }
+    ],
+    "answer": "o2",
+    "hint": "How far does the sound really travel?",
+    "calc": {
+      "expr": "2*85/0.5",
+      "value": 340,
+      "unit": "m/s"
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "phy-0182",
+    "subject": "physics",
+    "topic": "P21",
+    "skill": "echo-depth",
+    "bank": "practice",
+    "difficulty": 3,
+    "stem": "A ship sends a sound pulse to the sea bed and hears the echo 2.0 s later. Sound travels at 1500 m/s in sea water. How deep is the sea there?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "3000 m",
+        "why": "That is the total path. Halve it for the depth.",
+        "cast": "almost"
+      },
+      {
+        "id": "o2",
+        "text": "750 m",
+        "why": "That halves twice. 2d = vt, so d = vt/2 once."
+      },
+      {
+        "id": "o3",
+        "text": "340 m",
+        "why": "That uses the speed of sound in air. Sound is much faster in water."
+      },
+      {
+        "id": "o4",
+        "text": "1500 m",
+        "why": "Total path = 1500 x 2.0 = 3000 m. That is there and back, so the depth is 1500 m."
+      }
+    ],
+    "answer": "o4",
+    "hint": "2d = vt",
+    "calc": {
+      "expr": "1500*2/2",
+      "value": 1500,
+      "unit": "m"
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "phy-0183",
+    "subject": "physics",
+    "topic": "P21",
+    "skill": "needs-a-medium",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "An electric bell rings inside a glass jar as the air is pumped out. What do you notice?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "The sound fades though the bell still rings",
+        "why": "Sound needs a medium. With less air there is less to carry it, but the light still shows the bell moving."
+      },
+      {
+        "id": "o2",
+        "text": "The sound gets louder as air is removed",
+        "why": "Less air carries less sound, not more."
+      },
+      {
+        "id": "o3",
+        "text": "The sound stays the same, since sound can cross a vacuum",
+        "why": "Sound cannot cross a vacuum. Light can."
+      },
+      {
+        "id": "o4",
+        "text": "The bell stops ringing because there is no air",
+        "why": "The bell is worked by electricity. It goes on moving."
+      }
+    ],
+    "answer": "o1",
+    "hint": "What carries sound?",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "phy-0184",
+    "subject": "physics",
+    "topic": "P21",
+    "skill": "speed-in-media",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "In which of these does sound travel fastest?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Water",
+        "why": "Sound is faster in water than in air, but slower than in steel."
+      },
+      {
+        "id": "o2",
+        "text": "Air",
+        "why": "Gas particles are far apart, so sound is slowest of the three."
+      },
+      {
+        "id": "o3",
+        "text": "Steel",
+        "why": "Particles in a solid are close and tightly linked, so vibrations pass along fastest."
+      },
+      {
+        "id": "o4",
+        "text": "A vacuum",
+        "why": "Sound cannot travel through a vacuum at all."
+      }
+    ],
+    "answer": "o3",
+    "hint": "Closer particles pass vibrations on faster.",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  }
+]

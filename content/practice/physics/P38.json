@@ -43,5 +43,174 @@
       "syllabus": "2026-10-07"
     },
     "status": "checked"
+  },
+  {
+    "id": "phy-0249",
+    "subject": "physics",
+    "topic": "P38",
+    "skill": "photoelectric-effect",
+    "bank": "practice",
+    "difficulty": 3,
+    "stem": "Light of frequency 1.2 x 10^15^ Hz falls on a metal with a work function of 2.5 eV. What is the greatest kinetic energy of the emitted electrons? (h = 4.1 x 10^-15^ eV s)",
+    "options": [
+      {
+        "id": "o1",
+        "text": "4.92 eV",
+        "why": "That is hf. The work function must be taken off.",
+        "cast": "almost"
+      },
+      {
+        "id": "o2",
+        "text": "7.42 eV",
+        "why": "That adds the work function. It is taken away."
+      },
+      {
+        "id": "o3",
+        "text": "2.42 eV",
+        "why": "hf = 4.1 x 10^-15^ x 1.2 x 10^15^ = 4.92 eV. KE = hf - W~0~ = 4.92 - 2.5 = 2.42 eV."
+      },
+      {
+        "id": "o4",
+        "text": "No electrons are emitted",
+        "why": "hf is bigger than the work function, so electrons do escape."
+      }
+    ],
+    "answer": "o3",
+    "hint": "hf = W~0~ + KE",
+    "calc": {
+      "expr": "4.1e-15*1.2e15-2.5",
+      "value": 2.42,
+      "unit": "eV"
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "phy-0250",
+    "subject": "physics",
+    "topic": "P38",
+    "skill": "radiations",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "Which radiation has no charge and is the most penetrating?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Gamma rays",
+        "why": "Gamma rays are electromagnetic waves. They carry no charge and pass through thick materials."
+      },
+      {
+        "id": "o2",
+        "text": "Alpha particles",
+        "why": "Alpha particles are positive and are stopped by paper."
+      },
+      {
+        "id": "o3",
+        "text": "Beta particles",
+        "why": "Beta particles are negative electrons, stopped by a few mm of aluminium."
+      },
+      {
+        "id": "o4",
+        "text": "Cathode rays",
+        "why": "Cathode rays are streams of electrons, so they are charged."
+      }
+    ],
+    "answer": "o1",
+    "hint": "Which one is not bent by a field?",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "phy-0251",
+    "subject": "physics",
+    "topic": "P38",
+    "skill": "alpha-decay",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "A radium nucleus with mass number 226 and atomic number 88 emits an alpha particle. What is left?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Atomic number 89, mass number 226",
+        "why": "That is the change for beta emission, not alpha."
+      },
+      {
+        "id": "o2",
+        "text": "Atomic number 90, mass number 230",
+        "why": "That adds the alpha particle instead of taking it away."
+      },
+      {
+        "id": "o3",
+        "text": "Atomic number 84, mass number 222",
+        "why": "That takes 4 from the atomic number. An alpha has only 2 protons."
+      },
+      {
+        "id": "o4",
+        "text": "Atomic number 86, mass number 222",
+        "why": "An alpha particle is 2 protons and 2 neutrons. Z falls by 2 and A by 4."
+      }
+    ],
+    "answer": "o4",
+    "hint": "An alpha particle is a helium nucleus.",
+    "calc": {
+      "expr": "88-2",
+      "value": 86,
+      "unit": ""
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "phy-0252",
+    "subject": "physics",
+    "topic": "P38",
+    "skill": "mass-energy",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "If 1 g of matter were changed completely into energy, how much energy would be released? (c = 3 x 10^8^ m/s)",
+    "options": [
+      {
+        "id": "o1",
+        "text": "3 x 10^5^ J",
+        "why": "c was not squared."
+      },
+      {
+        "id": "o2",
+        "text": "9 x 10^13^ J",
+        "why": "E = mc^2^ = 0.001 x (3 x 10^8^)^2^ = 9 x 10^13^ J."
+      },
+      {
+        "id": "o3",
+        "text": "4.5 x 10^13^ J",
+        "why": "That is ½mc^2^. Mass-energy has no ½."
+      },
+      {
+        "id": "o4",
+        "text": "9 x 10^16^ J",
+        "why": "That uses 1 kg. 1 g = 0.001 kg.",
+        "cast": "units"
+      }
+    ],
+    "answer": "o2",
+    "hint": "E = mc^2^, with m in kg.",
+    "calc": {
+      "expr": "0.001*(3e8)**2",
+      "value": 90000000000000,
+      "unit": "J"
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
   }
 ]

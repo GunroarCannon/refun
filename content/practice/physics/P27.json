@@ -1,0 +1,156 @@
+[
+  {
+    "id": "phy-0205",
+    "subject": "physics",
+    "topic": "P27",
+    "skill": "dispersion",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "When white light passes through a glass prism, which colour is bent the most?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Red",
+        "why": "Red bends the least.",
+        "cast": "skim"
+      },
+      {
+        "id": "o2",
+        "text": "Violet",
+        "why": "Violet has the shortest wavelength and the highest refractive index in glass, so it bends most."
+      },
+      {
+        "id": "o3",
+        "text": "Green",
+        "why": "Green is in the middle of the spectrum."
+      },
+      {
+        "id": "o4",
+        "text": "Yellow",
+        "why": "Yellow bends more than red but less than violet."
+      }
+    ],
+    "answer": "o2",
+    "hint": "Remember ROYGBIV.",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "phy-0206",
+    "subject": "physics",
+    "topic": "P27",
+    "skill": "mixing-light",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "Red light and green light overlap on a white screen. What colour is seen?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Brown",
+        "why": "That is what mixing red and green paint can give. Light adds, paint takes away."
+      },
+      {
+        "id": "o2",
+        "text": "White",
+        "why": "White needs blue light as well."
+      },
+      {
+        "id": "o3",
+        "text": "Cyan",
+        "why": "Cyan is green added to blue."
+      },
+      {
+        "id": "o4",
+        "text": "Yellow",
+        "why": "Adding red and green light gives yellow."
+      }
+    ],
+    "answer": "o4",
+    "hint": "Light mixes by adding.",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "phy-0207",
+    "subject": "physics",
+    "topic": "P27",
+    "skill": "em-spectrum-order",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "Which list is in order of increasing wavelength?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Gamma rays, X-rays, ultraviolet, visible light",
+        "why": "Gamma rays have the shortest wavelength, then X-rays, then ultraviolet, then visible light."
+      },
+      {
+        "id": "o2",
+        "text": "Visible light, ultraviolet, X-rays, gamma rays",
+        "why": "That is decreasing wavelength, the reverse.",
+        "cast": "skim"
+      },
+      {
+        "id": "o3",
+        "text": "X-rays, gamma rays, ultraviolet, visible light",
+        "why": "Gamma rays are shorter than X-rays."
+      },
+      {
+        "id": "o4",
+        "text": "Gamma rays, ultraviolet, X-rays, visible light",
+        "why": "X-rays are shorter than ultraviolet."
+      }
+    ],
+    "answer": "o1",
+    "hint": "Gamma is the shortest.",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "phy-0208",
+    "subject": "physics",
+    "topic": "P27",
+    "skill": "em-uses",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "Which kind of radiation does a television remote control use?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Ultraviolet",
+        "why": "Ultraviolet is used to check bank notes and in sterilising, not remotes."
+      },
+      {
+        "id": "o2",
+        "text": "Microwaves",
+        "why": "Microwaves are used in cooking and some communications, not TV remotes."
+      },
+      {
+        "id": "o3",
+        "text": "Infrared",
+        "why": "Remote controls send pulses of infrared, which our eyes cannot see."
+      },
+      {
+        "id": "o4",
+        "text": "X-rays",
+        "why": "X-rays are used to see bones. They would be dangerous in a remote."
+      }
+    ],
+    "answer": "o3",
+    "hint": "It is just beyond red.",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  }
+]

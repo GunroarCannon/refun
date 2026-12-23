@@ -41,5 +41,173 @@
       "syllabus": "2026-10-07"
     },
     "status": "checked"
+  },
+  {
+    "id": "phy-0129",
+    "subject": "physics",
+    "topic": "P8",
+    "skill": "mechanical-advantage",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "A lever lifts a load of 600 N with an effort of 150 N. What is its mechanical advantage?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "0.25",
+        "why": "That is effort/load. MA is load divided by effort."
+      },
+      {
+        "id": "o2",
+        "text": "450",
+        "why": "That subtracts. MA is a ratio, so divide."
+      },
+      {
+        "id": "o3",
+        "text": "4",
+        "why": "MA = load/effort = 600/150 = 4."
+      },
+      {
+        "id": "o4",
+        "text": "750",
+        "why": "That adds the forces. MA = load/effort."
+      }
+    ],
+    "answer": "o3",
+    "hint": "MA = load/effort",
+    "calc": {
+      "expr": "600/150",
+      "value": 4,
+      "unit": ""
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "phy-0130",
+    "subject": "physics",
+    "topic": "P8",
+    "skill": "velocity-ratio",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "In a pulley system, the effort moves 4 m while the load rises 0.5 m. What is the velocity ratio?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "8",
+        "why": "VR = distance moved by effort/distance moved by load = 4/0.5 = 8."
+      },
+      {
+        "id": "o2",
+        "text": "0.125",
+        "why": "That is upside down. The effort moves further, so VR is above 1."
+      },
+      {
+        "id": "o3",
+        "text": "2",
+        "why": "That multiplies the distances. VR is a ratio."
+      },
+      {
+        "id": "o4",
+        "text": "3.5",
+        "why": "That subtracts the distances."
+      }
+    ],
+    "answer": "o1",
+    "hint": "Effort distance over load distance.",
+    "calc": {
+      "expr": "4/0.5",
+      "value": 8,
+      "unit": ""
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "phy-0131",
+    "subject": "physics",
+    "topic": "P8",
+    "skill": "efficiency-from-ma",
+    "bank": "practice",
+    "difficulty": 3,
+    "stem": "A screw jack has a velocity ratio of 50. An effort of 100 N lifts a car weighing 3000 N. What is its efficiency?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "167%",
+        "why": "That is VR/MA. No real machine can be over 100% efficient."
+      },
+      {
+        "id": "o2",
+        "text": "30%",
+        "why": "30 is the mechanical advantage. It still has to be divided by VR."
+      },
+      {
+        "id": "o3",
+        "text": "0.6%",
+        "why": "The fraction 0.6 is right, but it must be multiplied by 100 to give a percentage.",
+        "cast": "units"
+      },
+      {
+        "id": "o4",
+        "text": "60%",
+        "why": "MA = 3000/100 = 30. Efficiency = MA/VR x 100% = 30/50 x 100% = 60%."
+      }
+    ],
+    "answer": "o4",
+    "hint": "Find MA first.",
+    "calc": {
+      "expr": "3000/100/50*100",
+      "value": 60,
+      "unit": "%"
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "phy-0132",
+    "subject": "physics",
+    "topic": "P8",
+    "skill": "real-machines",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "Why is the efficiency of a real machine always less than 100%?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Energy is destroyed as the machine runs",
+        "why": "Energy is never destroyed. It is changed into heat and sound."
+      },
+      {
+        "id": "o2",
+        "text": "Work is wasted against friction and moving parts",
+        "why": "Some input work goes into friction and lifting parts of the machine, so less reaches the load."
+      },
+      {
+        "id": "o3",
+        "text": "Its velocity ratio is always below 1, so output is less",
+        "why": "Many machines have VR well above 1."
+      },
+      {
+        "id": "o4",
+        "text": "The effort is always smaller than the load it lifts",
+        "why": "A smaller effort is the point of a machine. It does not explain wasted work."
+      }
+    ],
+    "answer": "o2",
+    "hint": "Where does the missing work go?",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
   }
 ]

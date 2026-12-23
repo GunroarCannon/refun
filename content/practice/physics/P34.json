@@ -1,0 +1,169 @@
+[
+  {
+    "id": "phy-0233",
+    "subject": "physics",
+    "topic": "P34",
+    "skill": "force-on-conductor",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "A wire 0.5 m long carries a current of 4 A at 30° to a uniform magnetic field of 0.3 T. What force acts on the wire?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "0.6 N",
+        "why": "The angle was ignored. sin 30° = 0.5."
+      },
+      {
+        "id": "o2",
+        "text": "0.52 N",
+        "why": "That uses cos 30°. The rule uses sin θ."
+      },
+      {
+        "id": "o3",
+        "text": "0.3 N",
+        "why": "F = BIL sin θ = 0.3 x 4 x 0.5 x sin 30° = 0.3 N."
+      },
+      {
+        "id": "o4",
+        "text": "2.4 N",
+        "why": "That divides by L. F = BIL sin θ."
+      }
+    ],
+    "answer": "o3",
+    "hint": "F = BIL sin θ",
+    "calc": {
+      "expr": "0.3*4*0.5*sin(radians(30))",
+      "value": 0.3,
+      "unit": "N"
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "phy-0234",
+    "subject": "physics",
+    "topic": "P34",
+    "skill": "flemings-left-hand-rule",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "In Fleming's left-hand rule, what does the thumb show?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "The direction of the force or motion",
+        "why": "Thumb for motion, first finger for field, second finger for current."
+      },
+      {
+        "id": "o2",
+        "text": "The direction of the magnetic field",
+        "why": "The first finger shows the field."
+      },
+      {
+        "id": "o3",
+        "text": "The direction of the conventional current",
+        "why": "The second finger shows the current."
+      },
+      {
+        "id": "o4",
+        "text": "The direction of the induced e.m.f.",
+        "why": "Induced e.m.f. uses the right-hand rule, for generators."
+      }
+    ],
+    "answer": "o1",
+    "hint": "Thumb, first finger, second finger: motion, field, current.",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "phy-0235",
+    "subject": "physics",
+    "topic": "P34",
+    "skill": "ammeter-shunt",
+    "bank": "practice",
+    "difficulty": 3,
+    "stem": "A galvanometer of resistance 20 Ω reads full scale at 50 mA. What must be added to make it read up to 1 A?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "1.05 Ω in series",
+        "why": "A shunt goes in parallel so most of the current goes round the meter."
+      },
+      {
+        "id": "o2",
+        "text": "1.0 Ω in parallel",
+        "why": "That uses the full 1 A. The shunt carries 0.95 A; the meter carries 0.05 A."
+      },
+      {
+        "id": "o3",
+        "text": "380 Ω in series",
+        "why": "That is a large resistor in series, which turns a meter into a voltmeter."
+      },
+      {
+        "id": "o4",
+        "text": "1.05 Ω in parallel",
+        "why": "The shunt carries 1 - 0.05 = 0.95 A at the same voltage, 0.05 x 20 = 1 V. R = 1/0.95 = 1.05 Ω."
+      }
+    ],
+    "answer": "o4",
+    "hint": "Shunt: small and in parallel.",
+    "calc": {
+      "expr": "0.05*20/(1-0.05)",
+      "value": 1.053,
+      "unit": "Ω"
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "phy-0236",
+    "subject": "physics",
+    "topic": "P34",
+    "skill": "charge-in-field",
+    "bank": "practice",
+    "difficulty": 3,
+    "stem": "An electron (charge 1.6 x 10^-19^ C) moves at right angles to a magnetic field of 0.5 T and feels a force of 1.6 x 10^-13^ N. How fast is it moving?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "5 x 10^5^ m/s",
+        "why": "That multiplies by B instead of dividing by it."
+      },
+      {
+        "id": "o2",
+        "text": "2 x 10^6^ m/s",
+        "why": "F = qvB, so v = F/(qB) = 1.6 x 10^-13^/(1.6 x 10^-19^ x 0.5) = 2 x 10^6^ m/s."
+      },
+      {
+        "id": "o3",
+        "text": "1 x 10^6^ m/s",
+        "why": "B was left out. That is only F/q."
+      },
+      {
+        "id": "o4",
+        "text": "5 x 10^-7^ m/s",
+        "why": "That is qB/F, upside down."
+      }
+    ],
+    "answer": "o2",
+    "hint": "F = qvB sin θ, and sin 90° = 1.",
+    "calc": {
+      "expr": "1.6e-13/(1.6e-19*0.5)",
+      "value": 2000000,
+      "unit": "m/s"
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  }
+]

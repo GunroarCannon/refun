@@ -37,5 +37,239 @@
       "syllabus": "2026-12-02"
     },
     "status": "checked"
+  },
+  {
+    "id": "eng-0179",
+    "subject": "english",
+    "topic": "E11",
+    "skill": "stress-suffix",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "In which option is \"scientific\" stressed correctly?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "scienTIFic",
+        "why": "Words ending in -ic stress the syllable just before -ic: scien-TIF-ic."
+      },
+      {
+        "id": "o2",
+        "text": "SCIentific",
+        "why": "That is the stress of science and scientist, but -ic pulls the stress later.",
+        "cast": "almost"
+      },
+      {
+        "id": "o3",
+        "text": "sciENtific",
+        "why": "The second syllable is weak here. The stress comes just before -ic."
+      },
+      {
+        "id": "o4",
+        "text": "scientifIC",
+        "why": "The ending -ic itself is not stressed."
+      }
+    ],
+    "answer": "o1",
+    "hint": "Before -ic, the stress falls on the syllable just before it.",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-12-02"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "eng-0180",
+    "subject": "english",
+    "topic": "E11",
+    "skill": "stress-suffix",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "In which option is \"examination\" stressed correctly?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "exAMination",
+        "why": "That is where examine is stressed, but the noun moves the stress.",
+        "cast": "almost"
+      },
+      {
+        "id": "o2",
+        "text": "EXamination",
+        "why": "The first syllable is not stressed."
+      },
+      {
+        "id": "o3",
+        "text": "examiNAtion",
+        "why": "Words ending in -tion stress the syllable before it: /ɪɡˌzæmɪˈneɪʃn/."
+      },
+      {
+        "id": "o4",
+        "text": "examinaTION",
+        "why": "The ending -tion itself is not stressed."
+      }
+    ],
+    "answer": "o3",
+    "hint": "Before -tion, stress the syllable just before it.",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-12-02"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "eng-0181",
+    "subject": "english",
+    "topic": "E11",
+    "skill": "stress-suffix",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "In which option is \"necessity\" stressed correctly?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "NEcessity",
+        "why": "That is the stress of necessary, not of necessity.",
+        "cast": "almost"
+      },
+      {
+        "id": "o2",
+        "text": "necesSIty",
+        "why": "That stresses the first syllable of -ity, which is weak."
+      },
+      {
+        "id": "o3",
+        "text": "necessiTY",
+        "why": "The final syllable is not stressed."
+      },
+      {
+        "id": "o4",
+        "text": "neCESsity",
+        "why": "Before -ity, the stress falls on the syllable just before it: ne-CES-si-ty."
+      }
+    ],
+    "answer": "o4",
+    "hint": "Before -ity, stress the syllable just before it.",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-12-02"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "eng-0182",
+    "subject": "english",
+    "topic": "E11",
+    "skill": "stress-noun-verb",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "In which sentence is the word in capitals stressed correctly?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "She gave me a lovely preSENT.",
+        "why": "Present is a noun here, so it is stressed on the first syllable: PREsent.",
+        "cast": "almost"
+      },
+      {
+        "id": "o2",
+        "text": "The lawyer will OBject to the question.",
+        "why": "Object is a verb here, so it is stressed on the second syllable: obJECT."
+      },
+      {
+        "id": "o3",
+        "text": "I must preSENT my report.",
+        "why": "Present is a verb here, so the second syllable is stressed."
+      },
+      {
+        "id": "o4",
+        "text": "The choir will REcord a new song.",
+        "why": "Record is a verb here, so it is stressed on the second syllable: reCORD."
+      }
+    ],
+    "answer": "o3",
+    "hint": "Is the word used as a noun or a verb?",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-12-02"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "eng-0183",
+    "subject": "english",
+    "topic": "E11",
+    "skill": "stress-position",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "Which word is stressed on the **first** syllable?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "comfortable",
+        "why": "Comfortable is stressed on the first syllable: COMfortable."
+      },
+      {
+        "id": "o2",
+        "text": "potato",
+        "why": "Potato is stressed on the second syllable: poTAto."
+      },
+      {
+        "id": "o3",
+        "text": "hotel",
+        "why": "Hotel is stressed on the second syllable: hoTEL.",
+        "cast": "almost"
+      },
+      {
+        "id": "o4",
+        "text": "event",
+        "why": "Event is stressed on the second syllable: eVENT."
+      }
+    ],
+    "answer": "o1",
+    "hint": "Tap each syllable as you say the word.",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-12-02"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "eng-0184",
+    "subject": "english",
+    "topic": "E11",
+    "skill": "stress-position",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "Which word is stressed on the **second** syllable?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "carpet",
+        "why": "Carpet is stressed on the first syllable: CARpet."
+      },
+      {
+        "id": "o2",
+        "text": "career",
+        "why": "Career is /kəˈrɪə/, stressed on the second syllable."
+      },
+      {
+        "id": "o3",
+        "text": "college",
+        "why": "College is stressed on the first syllable: COLlege."
+      },
+      {
+        "id": "o4",
+        "text": "colour",
+        "why": "Colour is stressed on the first syllable: COLour.",
+        "cast": "almost"
+      }
+    ],
+    "answer": "o2",
+    "hint": "Say each word as a news reader would.",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-12-02"
+    },
+    "status": "checked"
   }
 ]

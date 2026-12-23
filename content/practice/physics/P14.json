@@ -43,5 +43,176 @@
       "syllabus": "2026-10-07"
     },
     "status": "checked"
+  },
+  {
+    "id": "phy-0153",
+    "subject": "physics",
+    "topic": "P14",
+    "skill": "boyles-law",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "A gas occupies 300 cm^3^ at 100 kPa. At constant temperature, the pressure is raised to 150 kPa. What is the new volume?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "450 cm^3^",
+        "why": "That multiplies by the pressure ratio. More pressure squeezes the gas smaller."
+      },
+      {
+        "id": "o2",
+        "text": "300 cm^3^",
+        "why": "Constant temperature does not mean constant volume."
+      },
+      {
+        "id": "o3",
+        "text": "200 cm^3^",
+        "why": "P~1~V~1~ = P~2~V~2~: 100 x 300 = 150 x V, so V = 200 cm^3^."
+      },
+      {
+        "id": "o4",
+        "text": "50 cm^3^",
+        "why": "The numbers went in the wrong places: 100 x 150/300."
+      }
+    ],
+    "answer": "o3",
+    "hint": "P~1~V~1~ = P~2~V~2~",
+    "calc": {
+      "expr": "100*300/150",
+      "value": 200,
+      "unit": "cm^3^"
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "phy-0154",
+    "subject": "physics",
+    "topic": "P14",
+    "skill": "general-gas-law",
+    "bank": "practice",
+    "difficulty": 3,
+    "stem": "A gas has a volume of 2.0 dm^3^ at 27 °C and 1 atm. What is its volume at 127 °C and 2 atm?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "1.33 dm^3^",
+        "why": "V~2~ = V~1~ x (P~1~/P~2~) x (T~2~/T~1~) = 2.0 x (1/2) x (400/300) = 1.33 dm^3^."
+      },
+      {
+        "id": "o2",
+        "text": "4.70 dm^3^",
+        "why": "That uses Celsius temperatures. Gas laws need kelvin.",
+        "cast": "units"
+      },
+      {
+        "id": "o3",
+        "text": "5.33 dm^3^",
+        "why": "The pressure ratio is upside down. Higher pressure means a smaller volume."
+      },
+      {
+        "id": "o4",
+        "text": "2.67 dm^3^",
+        "why": "The pressure change was left out.",
+        "cast": "almost"
+      }
+    ],
+    "answer": "o1",
+    "hint": "Change to kelvin first.",
+    "calc": {
+      "expr": "2*1*(127+273)/((27+273)*2)",
+      "value": 1.333,
+      "unit": "dm^3^"
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "phy-0155",
+    "subject": "physics",
+    "topic": "P14",
+    "skill": "ideal-gas-equation",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "A cylinder holds gas at 2 x 10^5^ Pa in a volume of 0.025 m^3^ at 27 °C. How many moles of gas does it hold? (R = 8.3 J/mol K)",
+    "options": [
+      {
+        "id": "o1",
+        "text": "22.3 mol",
+        "why": "That uses 27 instead of 300 K. Gas laws need kelvin.",
+        "cast": "units"
+      },
+      {
+        "id": "o2",
+        "text": "0.50 mol",
+        "why": "That is RT/PV, upside down."
+      },
+      {
+        "id": "o3",
+        "text": "0.002 mol",
+        "why": "The pressure was used as 200 kPa without changing kPa to Pa.",
+        "cast": "units"
+      },
+      {
+        "id": "o4",
+        "text": "2.0 mol",
+        "why": "n = PV/RT = (2 x 10^5^ x 0.025)/(8.3 x 300) = 5000/2490 = 2.0 mol."
+      }
+    ],
+    "answer": "o4",
+    "hint": "n = PV/RT",
+    "calc": {
+      "expr": "2e5*0.025/(8.3*(27+273))",
+      "value": 2.008,
+      "unit": "mol"
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "phy-0156",
+    "subject": "physics",
+    "topic": "P14",
+    "skill": "gas-law-graphs",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "For a fixed mass of gas at constant temperature, which graph is a straight line through the origin?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "P against V",
+        "why": "P x V is constant, so this is a curve, not a straight line."
+      },
+      {
+        "id": "o2",
+        "text": "P against 1/V",
+        "why": "Boyle: P = constant x 1/V, a straight line through the origin."
+      },
+      {
+        "id": "o3",
+        "text": "PV against P",
+        "why": "This is a flat line, since PV is constant. It does not pass through the origin."
+      },
+      {
+        "id": "o4",
+        "text": "V against temperature in kelvin",
+        "why": "That is Charles's law, which needs constant pressure, not constant temperature."
+      }
+    ],
+    "answer": "o2",
+    "hint": "Boyle's law: PV = constant.",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
   }
 ]

@@ -1,0 +1,173 @@
+[
+  {
+    "id": "phy-0137",
+    "subject": "physics",
+    "topic": "P10",
+    "skill": "pressure-area",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "A box weighing 200 N rests on a face of area 400 cm^2^. What pressure does it exert on the floor?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "0.5 Pa",
+        "why": "The area was left in cm^2^. Change it to m^2^ first.",
+        "cast": "units"
+      },
+      {
+        "id": "o2",
+        "text": "50 Pa",
+        "why": "400 cm^2^ is 0.04 m^2^, not 4 m^2^. There are 10 000 cm^2^ in 1 m^2^.",
+        "cast": "units"
+      },
+      {
+        "id": "o3",
+        "text": "5000 Pa",
+        "why": "400 cm^2^ = 0.04 m^2^. P = F/A = 200/0.04 = 5000 Pa."
+      },
+      {
+        "id": "o4",
+        "text": "80 000 Pa",
+        "why": "That multiplies force by area. Pressure is force divided by area."
+      }
+    ],
+    "answer": "o3",
+    "hint": "1 m^2^ = 10 000 cm^2^.",
+    "calc": {
+      "expr": "200/(400/10000)",
+      "value": 5000,
+      "unit": "Pa"
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "phy-0138",
+    "subject": "physics",
+    "topic": "P10",
+    "skill": "liquid-pressure",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "What is the pressure due to the water alone at the bottom of a well 12 m deep? (Density of water 1000 kg/m^3^, g = 10 m/s^2^)",
+    "options": [
+      {
+        "id": "o1",
+        "text": "1.2 x 10^5^ Pa",
+        "why": "P = hρg = 12 x 1000 x 10 = 120 000 Pa."
+      },
+      {
+        "id": "o2",
+        "text": "1.2 x 10^4^ Pa",
+        "why": "g was left out of hρg."
+      },
+      {
+        "id": "o3",
+        "text": "120 Pa",
+        "why": "The density was left out of hρg."
+      },
+      {
+        "id": "o4",
+        "text": "2.2 x 10^5^ Pa",
+        "why": "That adds the air pressure above the well. The question asks for the water alone.",
+        "cast": "skim"
+      }
+    ],
+    "answer": "o1",
+    "hint": "P = hρg",
+    "calc": {
+      "expr": "12*1000*10",
+      "value": 120000,
+      "unit": "Pa"
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "phy-0139",
+    "subject": "physics",
+    "topic": "P10",
+    "skill": "hydraulic-press",
+    "bank": "practice",
+    "difficulty": 3,
+    "stem": "In a hydraulic press, the small piston has area 0.01 m^2^ and the large piston 0.5 m^2^. A force of 40 N pushes the small piston. What force acts on the large piston?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "0.8 N",
+        "why": "The area ratio is upside down. The large piston gets the larger force."
+      },
+      {
+        "id": "o2",
+        "text": "20 N",
+        "why": "That multiplies 40 N by 0.5. The pressure, not the force, is passed on."
+      },
+      {
+        "id": "o3",
+        "text": "4000 N",
+        "why": "4000 is the pressure in Pa. It still has to be multiplied by the large area.",
+        "cast": "almost"
+      },
+      {
+        "id": "o4",
+        "text": "2000 N",
+        "why": "Pressure = 40/0.01 = 4000 Pa, the same throughout. Force = 4000 x 0.5 = 2000 N."
+      }
+    ],
+    "answer": "o4",
+    "hint": "The pressure is the same on the two pistons.",
+    "calc": {
+      "expr": "40*0.5/0.01",
+      "value": 2000,
+      "unit": "N"
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "phy-0140",
+    "subject": "physics",
+    "topic": "P10",
+    "skill": "barometer",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "Why is mercury, not water, used in a simple barometer?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Mercury wets the glass, so the level is easy to read",
+        "why": "Mercury does not wet glass. Its surface curves the other way."
+      },
+      {
+        "id": "o2",
+        "text": "Mercury is dense, so its column is only about 76 cm",
+        "why": "Air pressure holds up about 76 cm of mercury but about 10 m of water."
+      },
+      {
+        "id": "o3",
+        "text": "Mercury is less dense, so it rises higher in the tube",
+        "why": "Mercury is much denser than water, so its column is shorter."
+      },
+      {
+        "id": "o4",
+        "text": "Water is too thick to rise up a narrow tube",
+        "why": "Water flows easily. The problem is the 10 m height."
+      }
+    ],
+    "answer": "o2",
+    "hint": "Think about how tall the tube would be.",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  }
+]

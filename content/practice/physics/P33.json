@@ -1,0 +1,155 @@
+[
+  {
+    "id": "phy-0229",
+    "subject": "physics",
+    "topic": "P33",
+    "skill": "soft-iron-and-steel",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "Why is soft iron, not steel, used for the core of an electromagnet?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "It keeps its magnetism long after the current stops",
+        "why": "That is steel, which is used for permanent magnets."
+      },
+      {
+        "id": "o2",
+        "text": "It magnetises easily and loses its magnetism quickly",
+        "why": "The magnet should switch off when the current stops, and soft iron does this."
+      },
+      {
+        "id": "o3",
+        "text": "It conducts electric current far better than steel does",
+        "why": "The current flows in the coil, not the core."
+      },
+      {
+        "id": "o4",
+        "text": "It cannot be magnetised, so it guides the field",
+        "why": "Soft iron is very easily magnetised."
+      }
+    ],
+    "answer": "o2",
+    "hint": "An electromagnet must switch off.",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "phy-0230",
+    "subject": "physics",
+    "topic": "P33",
+    "skill": "dip-and-declination",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "What is the angle of dip?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "The angle between magnetic north and geographic north",
+        "why": "That is the declination."
+      },
+      {
+        "id": "o2",
+        "text": "The angle between a compass needle and the vertical",
+        "why": "Dip is measured from the horizontal."
+      },
+      {
+        "id": "o3",
+        "text": "The angle a compass turns through near a current",
+        "why": "That is a deflection caused by the current, not dip."
+      },
+      {
+        "id": "o4",
+        "text": "The angle the Earth's field makes with the horizontal",
+        "why": "A freely hung magnet tilts down by this angle. It is 90° near the magnetic poles."
+      }
+    ],
+    "answer": "o4",
+    "hint": "Dip tilts down.",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "phy-0231",
+    "subject": "physics",
+    "topic": "P33",
+    "skill": "field-around-wire",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "What shape are the magnetic field lines around a long straight wire carrying a current?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Circles around the wire",
+        "why": "The lines form circles centred on the wire. The right-hand grip rule gives their direction."
+      },
+      {
+        "id": "o2",
+        "text": "Straight lines parallel to the wire",
+        "why": "The field goes round the wire, not along it."
+      },
+      {
+        "id": "o3",
+        "text": "Straight lines going outwards from the wire",
+        "why": "That is like the electric field of a charged wire, not a magnetic field."
+      },
+      {
+        "id": "o4",
+        "text": "Loops from one end of the wire to the other",
+        "why": "That is more like a bar magnet or a solenoid."
+      }
+    ],
+    "answer": "o1",
+    "hint": "Use the right-hand grip rule.",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "phy-0232",
+    "subject": "physics",
+    "topic": "P33",
+    "skill": "demagnetising",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "Which of these does **NOT** demagnetise a bar magnet?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Heating it strongly",
+        "why": "Heat jumbles the tiny magnetic domains, so this does demagnetise it.",
+        "cast": "skim"
+      },
+      {
+        "id": "o2",
+        "text": "Hammering it hard while it lies east to west",
+        "why": "Hammering jumbles the domains, so this does demagnetise it."
+      },
+      {
+        "id": "o3",
+        "text": "Storing it in pairs with keepers across the poles",
+        "why": "Keepers help a magnet keep its magnetism."
+      },
+      {
+        "id": "o4",
+        "text": "Pulling it slowly out of a coil carrying alternating current",
+        "why": "This is the usual way to demagnetise a magnet."
+      }
+    ],
+    "answer": "o3",
+    "hint": "Three of these jumble the domains.",
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  }
+]

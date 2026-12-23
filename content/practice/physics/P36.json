@@ -1,0 +1,174 @@
+[
+  {
+    "id": "phy-0241",
+    "subject": "physics",
+    "topic": "P36",
+    "skill": "rms-values",
+    "bank": "practice",
+    "difficulty": 1,
+    "stem": "The peak voltage of an a.c. supply is 340 V. What is its r.m.s. voltage?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "481 V",
+        "why": "That multiplies by √2. The r.m.s. value is smaller than the peak."
+      },
+      {
+        "id": "o2",
+        "text": "170 V",
+        "why": "That halves the peak. Divide by √2, not by 2."
+      },
+      {
+        "id": "o3",
+        "text": "240 V",
+        "why": "V~rms~ = V~0~/√2 = 340/1.414 = 240 V."
+      },
+      {
+        "id": "o4",
+        "text": "680 V",
+        "why": "That is the peak-to-peak value."
+      }
+    ],
+    "answer": "o3",
+    "hint": "V~rms~ = V~0~/√2",
+    "calc": {
+      "expr": "340/sqrt(2)",
+      "value": 240.4,
+      "unit": "V"
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "phy-0242",
+    "subject": "physics",
+    "topic": "P36",
+    "skill": "inductive-reactance",
+    "bank": "practice",
+    "difficulty": 2,
+    "stem": "An inductor of 0.2 H is connected to a 50 Hz supply. What is its reactance?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "62.8 Ω",
+        "why": "X~L~ = 2πfL = 2 x 3.14 x 50 x 0.2 = 62.8 Ω."
+      },
+      {
+        "id": "o2",
+        "text": "10 Ω",
+        "why": "The 2π was left out."
+      },
+      {
+        "id": "o3",
+        "text": "0.016 Ω",
+        "why": "That is 1/(2πfL), the form of the capacitor rule."
+      },
+      {
+        "id": "o4",
+        "text": "31.4 Ω",
+        "why": "That uses π, not 2π."
+      }
+    ],
+    "answer": "o1",
+    "hint": "X~L~ = 2πfL",
+    "calc": {
+      "expr": "2*pi*50*0.2",
+      "value": 62.83,
+      "unit": "Ω"
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "phy-0243",
+    "subject": "physics",
+    "topic": "P36",
+    "skill": "impedance",
+    "bank": "practice",
+    "difficulty": 3,
+    "stem": "A resistor of 30 Ω, an inductor of reactance 60 Ω and a capacitor of reactance 20 Ω are in series. What is the impedance?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "110 Ω",
+        "why": "That adds all three. Reactances and resistance are out of step and cannot simply add."
+      },
+      {
+        "id": "o2",
+        "text": "70 Ω",
+        "why": "That adds R to X~L~ - X~C~. Use Pythagoras."
+      },
+      {
+        "id": "o3",
+        "text": "85.4 Ω",
+        "why": "That adds X~L~ and X~C~. They work against each other, so subtract."
+      },
+      {
+        "id": "o4",
+        "text": "50 Ω",
+        "why": "Z = √(R^2^ + (X~L~ - X~C~)^2^) = √(900 + 1600) = √2500 = 50 Ω."
+      }
+    ],
+    "answer": "o4",
+    "hint": "Z = √(R^2^ + (X~L~ - X~C~)^2^)",
+    "calc": {
+      "expr": "sqrt(30**2+(60-20)**2)",
+      "value": 50,
+      "unit": "Ω"
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  },
+  {
+    "id": "phy-0244",
+    "subject": "physics",
+    "topic": "P36",
+    "skill": "resonance",
+    "bank": "practice",
+    "difficulty": 3,
+    "stem": "An inductor of 0.1 H and a capacitor of 10 μF are in series. What is the resonant frequency?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "1000 Hz",
+        "why": "The 2π was left out. 1/√(LC) is ω, not f."
+      },
+      {
+        "id": "o2",
+        "text": "159 Hz",
+        "why": "f~0~ = 1/(2π√(LC)) = 1/(2π√(10^-6^)) = 1/(2π x 10^-3^) = 159 Hz."
+      },
+      {
+        "id": "o3",
+        "text": "1.59 x 10^5^ Hz",
+        "why": "The square root was not taken."
+      },
+      {
+        "id": "o4",
+        "text": "6.3 x 10^-3^ Hz",
+        "why": "That is 2π√(LC), upside down."
+      }
+    ],
+    "answer": "o2",
+    "hint": "f~0~ = 1/(2π√(LC))",
+    "calc": {
+      "expr": "1/(2*pi*sqrt(0.1*10e-6))",
+      "value": 159.2,
+      "unit": "Hz"
+    },
+    "source": {
+      "kind": "original",
+      "syllabus": "2026-10-07"
+    },
+    "status": "checked"
+  }
+]
