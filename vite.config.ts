@@ -56,6 +56,9 @@ export default defineConfig({
         maximumFileSizeToCacheInBytes: 4 * 1024 * 1024,
         navigateFallback: 'index.html',
         cleanupOutdatedCaches: true,
+        // A new version takes over as soon as it has downloaded, so a broken copy can never stay stuck on a phone
+        // (decision 47). The page in use is not reloaded: the new version shows the next time she opens the app.
+        skipWaiting: true,
         runtimeCaching: [
           {
             urlPattern: ({ url }) => /\/assets\/mock-[^/]+\.js$/.test(url.pathname),

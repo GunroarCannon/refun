@@ -11,6 +11,8 @@ import { DEFAULT_SETTINGS, PALETTES, type Settings } from '../data/settings';
 
 export interface Store {
   ready: boolean;
+  /** Why the saved progress could not be opened, if it could not. The app then shows help instead of a blank screen. */
+  failed: string | null;
   settings: Settings;
   attempts: Attempt[];
   states: Map<string, SkillState>;
@@ -57,6 +59,7 @@ export function applyLook(s: Settings) {
 
 export function StoreProvider({ children }: { children: ComponentChildren }) {
   const [ready, setReady] = useState(false);
+  const [failed, setFailed] = useState<string | null>(null);
   const [settings, setSettings] = useState<Settings>(DEFAULT_SETTINGS);
   const [attempts, setAttempts] = useState<Attempt[]>([]);
   const [today, setToday] = useState(todayDay());
@@ -70,7 +73,11 @@ export function StoreProvider({ children }: { children: ComponentChildren }) {
   }
 
   useEffect(() => {
-    reload().then(() => setReady(true));
+    // Never wait forever: if storage does not answer, say so (an iPhone that kept loading, December 2026).
+    let settled = false;
+    const slow = setTimeout(() => { if (!settled) setFailed('Opening the saved progress took more than 12 seconds.'); }, 12000);
+    reload().then(() => { settled = true; clearTimeout(slow); setFailed(null); setReady(true); (window as unknown as { __refunReady?: boolean }).__refunReady = true; },
+      (e: unknown) => { settled = true; clearTimeout(slow); const m = e instanceof Error ? `${e.name}: ${e.message}` : String(e); try { localStorage.setItem('refun-last-error', `${new Date().toISOString()} ${m}`); } catch { /* full */ } setFailed(m); });
     const tick = () => setToday(todayDay());
     const t = setInterval(tick, 60000);
     document.addEventListener('visibilitychange', tick);
@@ -84,6 +91,7 @@ export function StoreProvider({ children }: { children: ComponentChildren }) {
 
   const store: Store = {
     ready,
+    failed,
     settings,
     attempts,
     states,

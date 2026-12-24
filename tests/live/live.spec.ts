@@ -4,7 +4,8 @@
 import { expect, test } from '@playwright/test';
 import { writeFileSync, mkdirSync } from 'node:fs';
 
-test('the live site starts, first visit and repeat visits', async ({ page }, info) => {
+for (const homeScreen of [false, true]) test(`the live site starts, first visit and repeat visits${homeScreen ? ', opened from the Home Screen' : ''}`, async ({ page }, info) => {
+  if (homeScreen) await page.addInitScript(() => Object.defineProperty(navigator, 'standalone', { get: () => true }));
   const log: string[] = [];
   const t0 = Date.now();
   const at = () => `${((Date.now() - t0) / 1000).toFixed(1)}s`;
@@ -13,7 +14,7 @@ test('the live site starts, first visit and repeat visits', async ({ page }, inf
   page.on('requestfailed', (r) => log.push(`${at()} REQUEST FAILED: ${r.url()} ${r.failure()?.errorText}`));
   page.on('response', (r) => { if (r.status() >= 300) log.push(`${at()} HTTP ${r.status()}: ${r.url()}`); });
   mkdirSync('test-results/live', { recursive: true });
-  const name = info.project.name;
+  const name = `${info.project.name}${homeScreen ? '-homescreen' : ''}`;
   const state = async () => page.evaluate(async () => ({
     url: location.href,
     started: (window as unknown as { __refunStarted?: boolean }).__refunStarted === true,

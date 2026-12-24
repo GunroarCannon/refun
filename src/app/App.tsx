@@ -33,6 +33,7 @@ export function App() {
   useEffect(() => { getKV('useInBrowser', false).then((v) => setInBrowser(v || !isIPhone())); }, []);
   useEffect(() => { setSound(store.settings.sound); }, [store.settings.sound]);
 
+  if (store.failed && !store.ready) return <StartProblem why={store.failed} />;
   if (!store.ready || inBrowser === null) return <main class="screen bare" aria-busy="true" />;
 
   if (!isInstalled() && !inBrowser) return <Install onUseHere={() => setInBrowser(true)} />;
@@ -67,4 +68,28 @@ export function App() {
     case 'peep': return <PeepEditor />;
     default: return <Home />;
   }
+}
+
+/** Shown instead of a blank screen when the saved progress cannot be opened. Never deletes progress. */
+function StartProblem({ why }: { why: string }) {
+  const fresh = async () => {
+    try {
+      const regs = (await navigator.serviceWorker?.getRegistrations?.()) ?? [];
+      await Promise.all(regs.map((r) => r.unregister()));
+      if (typeof caches !== 'undefined') await Promise.all((await caches.keys()).map((k) => caches.delete(k)));
+    } catch { /* carry on to the reload */ }
+    location.reload();
+  };
+  return (
+    <main class="screen">
+      <h1>Re:Fun is having trouble starting</h1>
+      <p>It could not open the progress saved on this phone. Nothing has been deleted.</p>
+      <p>This can happen in Private Browsing, when the phone is very low on space, or when the browser needs a restart.</p>
+      <div class="stack">
+        <button class="btn main wide" onClick={() => location.reload()}>Try again</button>
+        <button class="btn wide" onClick={() => void fresh()}>Load a fresh copy</button>
+      </div>
+      <p class="small quiet" style={{ marginTop: '18px' }}>Details: {why} {navigator.userAgent.match(/OS ([\d_]+)/)?.[1] ? `iOS ${navigator.userAgent.match(/OS ([\d_]+)/)![1].replace(/_/g, '.')}.` : ''}</p>
+    </main>
+  );
 }
