@@ -162,10 +162,12 @@ export function say(text: string): boolean {
 
 /** Every button and tappable card ticks softly when pressed, except where a screen asks for quiet. */
 export function installTapSounds() {
-  const first = () => { unlockAudio(); document.removeEventListener('pointerdown', first, true); document.removeEventListener('keydown', first, true); };
-  document.addEventListener('pointerdown', first, true);
+  // Safari before iOS 13 has no pointer events, only touch events.
+  const DOWN = typeof window !== 'undefined' && 'PointerEvent' in window ? 'pointerdown' : 'touchstart';
+  const first = () => { unlockAudio(); document.removeEventListener(DOWN, first, true); document.removeEventListener('keydown', first, true); };
+  document.addEventListener(DOWN, first, true);
   document.addEventListener('keydown', first, true);
-  document.addEventListener('pointerdown', (e) => {
+  document.addEventListener(DOWN, (e) => {
     const el = (e.target as HTMLElement | null)?.closest?.('.btn, .chip, .tabs a, .tapcard, .swatch, .heads button, .palette button, .stop, .syl, .door, .ordercard button, .simctl');
     if (!el || el.closest('[data-quiet]') || (el as HTMLButtonElement).disabled) return;
     sound.tap();

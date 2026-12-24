@@ -16,5 +16,6 @@ window.addEventListener('unhandledrejection', (e) => { try { localStorage.setIte
 render(<StoreProvider><App /></StoreProvider>, document.getElementById('app')!);
 (window as unknown as { __refunStarted?: boolean }).__refunStarted = true;
 document.getElementById('boot-fail')?.remove();
+document.getElementById('app')!.style.display = '';
 void registerPWA();
 installTapSounds();

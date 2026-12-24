@@ -30,7 +30,7 @@ jobs:
         run: npm run content:check
       - name: Build
         run: npm run build
-      - name: Older iPhones can load the app code
+      - name: Older iPhones can load the app code (iPhone 6, Safari 12)
         run: node tools/check-bundle.mjs
       - name: Size of the app code
         run: |

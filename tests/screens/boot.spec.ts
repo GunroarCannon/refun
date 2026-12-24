@@ -4,7 +4,7 @@ import { expect, test } from '@playwright/test';
 test('a broken app file shows the "could not start" help, not a blank page', async ({ page }) => {
   await page.route(/\/assets\/index-[^/]*\.js$/, (r) => r.fulfill({ contentType: 'text/javascript', body: 'export const x = }{;' }));
   await page.goto('./');
-  await expect(page.getByRole('heading', { name: 'Re:Fun could not start' })).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'Re:Fun could not start' })).toBeVisible({ timeout: 15000 });
   await expect(page.getByText('Your progress is safe.')).toBeInViewport();
   await expect(page.getByRole('button', { name: 'Load a fresh copy' })).toBeInViewport();
   await page.screenshot({ path: 'screenshots/56-could-not-start.png' });

@@ -80,11 +80,21 @@ export function BringProgress({ onDone }: { onDone?: () => void }) {
     <div class="stack">
       <label class="btn wide">
         Choose a backup file
-        <input type="file" accept=".json,application/json" class="sr-only" onChange={async (e) => { const f = (e.target as HTMLInputElement).files?.[0]; if (f) await apply(parseBackup(await f.text())); }} />
+        <input type="file" accept=".json,application/json" class="sr-only" onChange={async (e) => { const f = (e.target as HTMLInputElement).files?.[0]; if (f) await apply(parseBackup(await readText(f))); }} />
       </label>
       <textarea class="input" rows={3} placeholder="Or paste a transfer code here" value={code} onInput={(e) => setCode((e.target as HTMLTextAreaElement).value)} aria-label="Transfer code" />
       <button class="btn wide" disabled={!code.trim()} onClick={async () => apply(await decodeTransfer(code))}>Bring it in</button>
       {msg && <p role="status"><b>{msg}</b></p>}
     </div>
   );
+}
+
+/** File.text() is missing before iOS 14, so read the file the older way. */
+function readText(f: File): Promise<string> {
+  return new Promise((resolve, reject) => {
+    const r = new FileReader();
+    r.onload = () => resolve(String(r.result ?? ''));
+    r.onerror = () => reject(r.error);
+    r.readAsText(f);
+  });
 }

@@ -38,8 +38,10 @@
           var v = navigator.userAgent.match(/OS (\d+)_(\d+)/);
           document.getElementById('boot-why').textContent = (why || 'It did not start in time.') + (v ? ' iOS ' + v[1] + '.' + v[2] + '.' : '');
         }
-        window.addEventListener('error', function (e) { fail(e && e.message); });
-        setTimeout(function () { fail(); }, 15000);
+        // An error alone is not enough: on older phones the fast copy fails on purpose and the older copy then
+        // starts, so wait and look again before saying anything.
+        window.addEventListener('error', function (e) { var m = e && e.message; setTimeout(function () { fail(m); }, 8000); });
+        setTimeout(function () { fail(); }, 20000);
         document.getElementById('boot-fresh').onclick = function () {
           var done = function () { location.reload(); };
           var jobs = [];

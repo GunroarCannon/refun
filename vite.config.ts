@@ -2,6 +2,7 @@
 import { defineConfig } from 'vite';
 import preact from '@preact/preset-vite';
 import { VitePWA } from 'vite-plugin-pwa';
+import legacy from '@vitejs/plugin-legacy';
 import { readFileSync } from 'node:fs';
 
 const pkg = JSON.parse(readFileSync(new URL('./package.json', import.meta.url), 'utf8'));
@@ -18,6 +19,14 @@ export default defineConfig({
   },
   plugins: [
     preact(),
+    // Older iPhones (owner's iPhone 6: iOS 12, Safari 12, December 2026). The main code is lowered to what
+    // Safari 12 reads, with the missing built-ins added; a fully transpiled copy loads if even that fails.
+    legacy({
+      targets: ['ios >= 12', 'safari >= 12'],
+      modernTargets: ['ios >= 12', 'safari >= 12', 'chrome >= 80', 'firefox >= 78', 'edge >= 80'],
+      modernPolyfills: true,
+      renderLegacyChunks: true,
+    }),
     VitePWA({
       // "prompt": a new version waits and starts the next time she opens the app,
       // never in the middle of a session or a mock (docs/07, Updates).
@@ -58,7 +67,7 @@ export default defineConfig({
     }),
   ],
   build: {
-    target: 'es2020',
+    cssTarget: 'safari12',
   },
   test: {
     include: ['tests/core/**/*.test.ts', 'tests/data/**/*.test.ts', 'tests/tools/**/*.test.ts'],
