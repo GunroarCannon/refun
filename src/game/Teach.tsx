@@ -101,6 +101,8 @@ function TeachTopic({ code, onLeave }: { code: string; onLeave: () => void }) {
 
   const qs = useMemo(() => shuffle(practice.filter((q) => q.topic === code && teachable(q)), `teach|${code}`).slice(0, QUIZ), [code]);
   const lesson = useMemo(() => learn(notes), [notes]);
+  // Wait for her saved notes first, or typing could be wiped when they arrive.
+  if (!loaded) return <main class="screen bare teach" aria-busy="true" />;
 
   return (
     <main class="screen bare teach" style={{ ['--loud' as string]: `var(--${topic.subject})` }}>

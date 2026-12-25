@@ -55,8 +55,8 @@ test('an iPhone 6 (Safari 12) starts the app and can study', async ({ page }) =>
   await expect(page.getByRole('button', { name: 'Stop for now' })).toBeVisible({ timeout: 40000 });
   await page.goto('./#/play/teach');
   await page.getByRole('button', { name: 'Skip it for now' }).click();
-  const peep = page.getByRole('button', { name: 'Skip for now' });
-  if (await peep.isVisible({ timeout: 1500 }).catch(() => false)) await peep.click();
+  await page.getByRole('button', { name: 'Skip for now' }).click({ timeout: 30000 });
+  await expect(page.getByRole('heading', { name: 'Make your Peep' })).toHaveCount(0);
   await page.goto('./#/play/teach');
   await page.getByRole('button', { name: /^Transport/ }).click();
   await page.locator('#teach-notes').fill('Red blood cells carry oxygen using haemoglobin. Phloem carries sugar from the leaves to the roots. Xylem carries water.');

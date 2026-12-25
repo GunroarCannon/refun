@@ -53,6 +53,10 @@ export default defineConfig({
         // Everything she needs offline is saved at first open, the mock papers included,
         // so the Hall works with no data even if she has never opened it online (decision 36).
         globPatterns: ['**/*.{js,css,html,svg,png,woff2}'],
+        // The older-Safari copy is not saved ahead: newer phones never use it, and it would double the first
+        // download, which on slow data could stop a new version ever finishing (decision 49). Older Safari
+        // keeps it as it loads, below.
+        globIgnores: ['**/*-legacy-*.js', '**/polyfills-legacy-*.js'],
         maximumFileSizeToCacheInBytes: 4 * 1024 * 1024,
         navigateFallback: 'index.html',
         cleanupOutdatedCaches: true,
@@ -60,6 +64,11 @@ export default defineConfig({
         // (decision 47). The page in use is not reloaded: the new version shows the next time she opens the app.
         skipWaiting: true,
         runtimeCaching: [
+          {
+            urlPattern: ({ url }) => /-legacy-[^/]+\.js$/.test(url.pathname),
+            handler: 'CacheFirst',
+            options: { cacheName: 'refun-legacy', expiration: { maxEntries: 30 } },
+          },
           {
             urlPattern: ({ url }) => /\/assets\/mock-[^/]+\.js$/.test(url.pathname),
             handler: 'CacheFirst',

@@ -16,7 +16,9 @@ test('opens with no internet after the first load, including the lab and the dra
   await expect(page.getByRole('heading', { name: 'JAMB, a little every day' })).toBeVisible();
   // Every file the app needs is in the offline cache, the drawing code included.
   const missing = await page.evaluate(async () => {
-    const urls = [...document.querySelectorAll('script[src], link[rel=stylesheet]')].map((e) => (e as HTMLScriptElement).src || (e as HTMLLinkElement).href);
+    const urls = [...document.querySelectorAll('script[src], link[rel=stylesheet]')].map((e) => (e as HTMLScriptElement).src || (e as HTMLLinkElement).href)
+      // The older-Safari copy is kept as it is used, not ahead (decision 49); this browser never loads it.
+      .filter((u) => !/-legacy-/.test(u));
     const out: string[] = [];
     for (const u of urls) if (!(await caches.match(u))) out.push(u);
     const keys = (await Promise.all((await caches.keys()).map(async (k) => (await (await caches.open(k)).keys()).map((r) => r.url)))).flat();

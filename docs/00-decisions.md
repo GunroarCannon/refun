@@ -62,6 +62,7 @@ Each is the simplest option that keeps the rules. Change any of them here.
 | 46 | The app runs on Safari 12 (iPhone 6, iOS 12): @vitejs/plugin-legacy builds a transpiled copy with the missing built-ins, which older Safari starts; touch events stand in for pointer events; files are read with FileReader; tools/old-safari-css.mjs writes spacing for browsers without flex gap. tools/check-bundle.mjs and tests/screens/old-iphone.spec.ts keep it so. Some newer looks (colour mixes) are plainer there, and talking to Kiki is not available | The owner studies on an iPhone 6 |
 | 47 | A new version takes over as soon as it has downloaded (service worker skipWaiting); the open page is not reloaded, so it shows on the next open. Replaces the wait-for-a-tap of docs/07 | An iPhone kept loading and a stuck copy could never be replaced without the app running |
 | 48 | Startup never waits forever: if the saved progress does not open within 12 seconds, or fails, the app shows "Re:Fun is having trouble starting" with Try again and Load a fresh copy, and the reason | The owner's iPhone kept loading with no message |
+| 49 | The older-Safari copy is cached as it is used, not saved ahead, which halves the first download (1.6 MB) so a new version finishes downloading on slow data | An iPhone kept loading; a large first download may never finish on mobile data |
 
 ## Questions only you can answer
 
